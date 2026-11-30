@@ -1,28 +1,5 @@
-# Option trading notes (13-19 Nov 2026) - Sufiyan, capital Rs50k, risk Rs500-1000/trade
 
-## Tested results (all honest, with costs; mostly NEGATIVE)
-- VIX/vega reel rule: FAIL. Option buyers overpay on average (straddle ratio 0.82).
-- Strike choice (1 year bhavcopy): ITM has lowest break-even accuracy. 0-2 DTE is far worse; 3-7 DTE best.
-- Indicators: 54 single rules + 2-3 combos + ML (logistic/tree/forest) = no robust edge. Walk-forward ~52%. Combos overfit.
-- Morning/crude/global cues/gap: predict the GAP only, NOT open->close direction.
-- OI max-strike S/R is not special. Writer/PCR signals not predictive.
-- PDH/PDL 5-min close break: ~30% win, 63% stop, z +0.8 vs random levels (not different from random).
-- Strike filter (delta .5-.75, spread<=2%, cost<=25k, OI/vol) is a liquidity/risk filter, NOT an edge.
-
-## Paper record (out/option_paper.csv)
-- 18 Nov: Nifty PE #1 SL, PE #2 SL. 19 Nov: Nifty PE 25200 SL (premium 190 -> 159, SL was 182.3). Total 3 SL, 0 wins.
-- Real loss 18 Nov ~Rs5,000; user said "option band", later asked to be told of setups only.
-
-## Rules used in alerts
-- Alert only 5-min close beyond previous-day high/low, 9:30-14:45, max 2/day, no chase (>40 pts past trigger = late).
-- Premium SL = ask - 500/lot (Nifty lot 65, Sensex 20). Broker SL-L immediately. Entry from 1-min option chart.
-- Never place option orders via Kite unless user asks.
-
-## Sources / tools
-- Kite MCP (live, no lag): token 256265 NIFTY 50, 265 SENSEX. Yahoo ^BSESN lags ~15 min.
-- NSE option-chain-v3 (results_study.nse), bhavcopy F&O archive, Tapetide, NSE live connectors.
-- Kite alerts: CE alerts set (Nifty >=25391, Sensex >=82579, 19 Nov). PE alerts failed ("condition already met" bug on index '<' alerts).
-- Scripts: opt_pick.py, option_paper.py, chain_snap.py, collect_intraday.py, indicator_study.py, indicator_combo.py, level_break_study.py, index_daily.py.
-
-## Stocks (separate)
-- Holdings 19 Nov: SHRINGARMS 47 @248.10 (stop 230.6 daily close, 5-day max), TATASTEEL 50 (exit <170 close), SOBHA 20 @1294.97 (exit <1250 close).
+## Stock pullback backtest (30 Nov 2026) - pullback_backtest.py, 990 liquid stocks, 2019-12..2026-11, cost 0.25%
+- Plain pullback in uptrend (-3..-9% from 10d high, RSI 38-58, near EMA20), 5d exit, 2 ATR stop: avg R -0.02, win 44.9%, n 47,419 -> NO edge (random entry avg R -0.036).
+- DEEP dip in uptrend (-8..-15% from 10d high, RSI<=45, EMA20>EMA50, close>EMA50), 10d exit, 3 ATR stop: avg +1.14%/trade, win 53%, avg R +0.11, n 2,440, t=7.5; years 2020 +1.35, 2021 +2.07, 2022 -0.25, 2023 +3.03, 2024 +0.94, 2025 -0.31, 2026 +0.11. Random same exit +0.25%.
+- Caveats: survivorship bias (today's liquid list), picked from ~18 variants (multiple testing), bull-market sample. Paper trade 4 weeks before real money.

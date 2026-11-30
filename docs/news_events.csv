@@ -1,14 +1,14 @@
 setup,symbol,flags,next_event,last_announcement,headlines
-DIP,APLAPOLLO,NEW_ANNOUNCEMENT IN_NEWS,,2026-11-29 General Updates,"Sebi grants Tata Steel extension till Dec 8 for APL Apollo Tubes open offer | Sebi studying Tata Steel-APL Apollo deal, minority interests key: Pandey"
-DIP,LLOYDSME,none,,,
+DIP,APLAPOLLO,NEW_ANNOUNCEMENT IN_NEWS,,2026-11-29 General Updates,"Retail traders chase APL Apollo-Tata Steel swings with leverage | Retail traders chase leveraged bets on APL Apollo, Tata Steel amid selloff"
+DIP,LLOYDSME,NEW_ANNOUNCEMENT IN_NEWS,,2026-11-30 Acquisition,Lloyds Metals incorporates LT Mineral Research Centre subsidiary | Lloyds Metals promoter pledges 2 lakh shares to meet security cover shortfall
 DIP,IGLSPIRITS,none,,,
 DIP,LEAPIND,none,,,
-DIP,EXIDEIND,none,,,
-DIP,ARTEMISMED,none,,,
-DIP,CMLL,none,,,
-DIP,AWL,none,,,
+DIP,EXIDEIND,IN_NEWS,,,Exide Industries Strengthens Lithium-Ion Battery Subsidiary Investment | Why Defence Stock
+DIP,ARTEMISMED,IN_NEWS,,,Artemis Medicare Q2FY27: Gurugram EBITDA hits record 23.8%
+DIP,CMLL,IN_NEWS,,,Caliber Mining and Logistics Ltd. Share Price Live Today
+DIP,AWL,IN_NEWS,,,"AWL Agri Business Reports FY26 Results: ₹1 Dividend, 54% PAT Growth"
 DIP,AEGISVOPAK,none,,,
-DIP,SBILIFE,none,,,
+DIP,SBILIFE,IN_NEWS,,,SBI Life hosts Grievance Resolution Camp in Ahmedabad; 593 claims worth over INR 11 Crore 
 DIP,DCXINDIA,none,,,
-LOCKED,PASHUPATI,IN_NEWS,,,Craft Emerging Market Fund acquires 3.55% stake in Pashupati Cotspin
+LOCKED,PASHUPATI,none,,,
 LOCKED,AURUM,none,,,

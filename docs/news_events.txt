@@ -1,4 +1,4 @@
-NEWS/EVENTS CHECK 2026-11-30 08:05 IST
+NEWS/EVENTS CHECK 2026-11-30 17:02 IST
 screen data date: - | candidates: 0
 NSE event calendar FAIL: HTTP Error 403: Forbidden
 NSE event calendar (symbol-wise): OK for 13 symbols
@@ -11,25 +11,30 @@ RSS Business Standard: OK, 35 items
 RSS Moneycontrol: OK, 15 items
 RSS Moneycontrol: OK, 4 items
 RSS Mint: OK, 35 items
-Google News: 20 of 20 symbols, 45 headlines
-PDF saar: 0 naye bane, 2 nahi bane, 0 pehle ke reuse (AI key: nahi)
-announcements.json: 2 symbols with announcements in last 3 days
-APLAPOLLO    DIP        NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-11-29 General Updates | Sebi grants Tata Steel extension till Dec 8 for APL Apollo Tubes open offer | Sebi studying Tata Steel-APL Apollo deal, minority interests key: Pandey
-PASHUPATI    LOCKED     IN_NEWS                            |  |  | Craft Emerging Market Fund acquires 3.55% stake in Pashupati Cotspin
-Symbols with no flags: 11. Top market headlines:
-  [ET Markets] Sensex Today | Nifty 50 | Stock Market Live Updates: Gift Nifty hints at positive start; Asian markets rally
-  [ET Markets] Cement companies expect higher H2 growth on housing, infra push
-  [ET Markets] RBI likely to raise rates by 50 bps in December policy: SBI Research
-  [ET Markets] BSE, Hindustan Zinc among 5 stocks with revenue growth of up to 170% in 1 year. Check details
-  [ET Markets] Options show scepticism in world’s best stock market this month
-  [ET Markets] From refiners to hotels: 7 offbeat stocks Jefferies says buy for up to 28% returns
-  [ET Markets] FPIs make record Rs 1.54 lakh cr investment in Indian equities in Nov
-  [ET Markets] Archer Hospitality targets Rs 300 cr revenue, 750 keys by 2031; plans Rs 200 cr investment
-  [ET Markets] India’s defence boom enters its next phase: Why BEL and Solar Industries are in focus
-  [ET Markets] Binance secures in-principle nod to set up Asia hub in Bhutan
-  [ET Markets] Dalal Street Week Ahead: Nifty faces crucial 26,000–26,300 hurdle; eyes further consolidation
-  [ET Markets] Jaiprakash Power Ventures, CarTrade Tech among 11 smallcap stocks that plunged the most in a year, but mutual 
-  [ET Markets] Concurrent Gainers: 9 stocks that gain for 5 days in a row
-  [ET Markets] LIC portfolio stocks! 10 stocks where LIC had the highest stake in Q2. How many do you own?
-  [ET Markets] Microcap winners: Greaves Cotton, Thomas Cook among 10 stocks with gains of up to 50%
+Google News: 20 of 20 symbols, 36 headlines
+PDF saar: 0 naye bane, 3 nahi bane, 0 pehle ke reuse (AI key: nahi)
+announcements.json: 3 symbols with announcements in last 3 days
+APLAPOLLO    DIP        NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-11-29 General Updates | Retail traders chase APL Apollo-Tata Steel swings with leverage | Retail traders chase leveraged bets on APL Apollo, Tata Steel amid selloff
+LLOYDSME     DIP        NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-11-30 Acquisition | Lloyds Metals incorporates LT Mineral Research Centre subsidiary | Lloyds Metals promoter pledges 2 lakh shares to meet security cover shortfall
+EXIDEIND     DIP        IN_NEWS                            |  |  | Exide Industries Strengthens Lithium-Ion Battery Subsidiary Investment | Why Defence Stock
+ARTEMISMED   DIP        IN_NEWS                            |  |  | Artemis Medicare Q2FY27: Gurugram EBITDA hits record 23.8%
+CMLL         DIP        IN_NEWS                            |  |  | Caliber Mining and Logistics Ltd. Share Price Live Today
+AWL          DIP        IN_NEWS                            |  |  | AWL Agri Business Reports FY26 Results: ₹1 Dividend, 54% PAT Growth
+SBILIFE      DIP        IN_NEWS                            |  |  | SBI Life hosts Grievance Resolution Camp in Ahmedabad; 593 claims worth over INR 11 Crore 
+Symbols with no flags: 6. Top market headlines:
+  [ET Markets] Retail traders chase APL Apollo-Tata Steel swings with leverage
+  [ET Markets] AI stocks crash: CoreWeave, SoftBank and SK Hynix plunge up to 69% from peaks
+  [ET Markets] Tech picks: Infosys, 360 One among 5 stocks to buy for up to 35% returns in short term
+  [ET Markets] Smallcap mutual funds score big with old-economy stock bets
+  [ET Markets] HDFC Bank Share Price Live Updates: HDFC Bank Bonus Updates
+  [ET Markets] Grasim Inds Share Price Live Updates: Grasim Inds. Bonus Updates
+  [ET Markets] State Bank of India Share Price Live Updates: Change In Corporate Office Address Of The Bank'S Registrar And S
+  [ET Markets] HDFC Life Share Price Live Updates: HDFC Life Bonus Updates
+  [ET Markets] Trident among 7 stocks showing RSI trending up
+  [ET Markets] Gold, silver futures slip on MCX. Check key levels, estimates: Gold Silver Rates Live Updates
+  [ET Markets] Balrampur Chini Mills among 6 stocks showing White Marubozu pattern
+  [ET Markets] Paytm among 8 stocks that close more than 1.5% below VWAP
+  [ET Markets] FIIs pare stakes in 18 smallcaps for 4 straight quarters, but shares soar up to 98% in 6 months. Here are the 
+  [ET Markets] Negative breakout: These 7 stocks close below their 200 DMAs
+  [ET Markets] Stock Market Highlights: Sensex ends 1,682 pts higher, Nifty surges past 26,150; pharma, IT stocks lead gainer
 Note: flags come from public feeds and can be incomplete. Verify before acting. Not financial advice.

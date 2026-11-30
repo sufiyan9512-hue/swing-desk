@@ -1,77 +1,35 @@
-NEWS/EVENTS CHECK 2026-11-27 16:48 IST
-screen data date: 2026-11-26 | candidates: 47
+NEWS/EVENTS CHECK 2026-11-30 08:05 IST
+screen data date: - | candidates: 0
 NSE event calendar FAIL: HTTP Error 403: Forbidden
-NSE event calendar (symbol-wise): OK for 78 symbols
-locked stocks added for announcements: PASHUPATI,AURUM,SSWL,APLAPOLLO,GLASSWALL,LLOYDSME,IONEXCHANG,BLEL,UTLSOLAR,UTKARSHBNK,MAHSEAMLES,SOTL,GROWWSLVR,SILVER,SILVERCASE,SILVERBETA,SILVERAXIS,SILVER1,TATSILV,SBISILVER,HDFCSILVER,SILVERAG,BBTC,RTNPOWER,UNOMINDA,STYLAMIND,AARTIDRUGS,GPPL,INOXINDIA,BHARATCOAL,THOMASCOOK
-NSE announcements fetched for 78 of 78 symbols
-BSE announcement FAIL (WOCKPHARMA): The read operation timed out
-BSE announcements: 66 symbols checked, 13 naye (NSE me nahi the)
+NSE event calendar (symbol-wise): OK for 13 symbols
+locked stocks added for announcements: PASHUPATI,AURUM,APLAPOLLO,LLOYDSME,IGLSPIRITS,LEAPIND,EXIDEIND,ARTEMISMED,CMLL,AWL,AEGISVOPAK,SBILIFE,DCXINDIA
+NSE announcements fetched for 13 of 13 symbols
+BSE announcement FAIL (PASHUPATI): HTTP Error 403: Forbidden
+BSE announcements: 0 symbols checked, 0 naye (NSE me nahi the)
 RSS ET Markets: OK, 50 items
 RSS Business Standard: OK, 35 items
 RSS Moneycontrol: OK, 15 items
 RSS Moneycontrol: OK, 4 items
 RSS Mint: OK, 35 items
-Google News: 84 of 84 symbols, 193 headlines
-PDF saar: 4 naye bane, 31 nahi bane, 3 pehle ke reuse (AI key: nahi)
-announcements.json: 33 symbols with announcements in last 3 days
-HDFCBANK     BREAKOUT   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-11-25 Change in Director(s) | HDFC Bank, SBI, 8 other stocks JPMorgan is bullish on as markets gear up to enter 2027. Se | SC asks HDFC Bank, three others to ok staff prosecution
-MCX          BREAKOUT   IN_NEWS                            |  | 2026-11-26 Analyst / Investor Meet | Gold jumps 3%, silver hits 6% upper circuit on MCX as bullion rebounds from multi-month lo | MCX market cap hits ₹1 trillion; stock rallies 11% in two days, up 77% YTD
-GREAVESCOT   BREAKOUT   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-11-26 Press Release | Greaves Cotton Ltd (GREAVESCOT-NS) Share Price Today, Live Chart and News
-KFINTECH     BREAKOUT   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-11-25 Action(s) taken or orders passed | GE Power India RTA KFin Technologies shifts corporate office Dec 1 | KFin Technologies shifts corporate office address effective Dec 1
-ACE          BREAKOUT   IN_NEWS                            |  |  | Wipro, MCX, Action Construction: 3 stock recommendations by Anand James | Action Construction Equipment Share Price and Fundamentals
-WOCKPHARMA   BREAKOUT   IN_NEWS                            |  |  | Top stock picks: SBI Securities, Bonanza Portfolio recommend Wockhardt, Infosys, KFin Tech
-LODHA        BREAKOUT   IN_NEWS                            |  |  | Stock to buy today: Lodha Developers (₹1,260) – BUY | Trade Spotlight: How should you trade TCS, Sportking India, Lodha Developers, Torrent Phar
-HMAAGRO      BREAKOUT   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-11-25 General Updates | Top Losers Today 27-Nov-2026: HMA Agro Falls 9.99% as Markets Slide | Below All Moving Averages and Now at Lower Circuit: HMA Agro Industries Ltd Loses 9.99% in
-RUBICON      BREAKOUT   NEW_ANNOUNCEMENT                   |  | 2026-11-27 General Updates | 
-TEXRAIL      BREAKOUT   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-11-26 Bagging/Receiving of orders/contracts | Top stocks to watch today: NSE, Tata Group, Texmaco Rail, Tata Motors shares in focus on F | Texmaco Rail Q2FY27: Net profit up 74%, export order book share hits 54%
-SUNTECK      BREAKOUT   IN_NEWS                            |  |  | Sunteck Realty Ltd is Rated Sell
-PRESTIGE     BREAKOUT   IN_NEWS                            |  |  | Prestige Estates Projects - NSE among 6 stocks hitting 52-week highs; stock rallies up to  | Prestige Estates Projects Ltd. Share Price Today Near Peak
-J&KBANK      BREAKOUT   IN_NEWS                            |  |  | Jammu Kashmir HC Allows Businessman to Repay Rs 4.30-Crore Bank Loan in Monthly Instalment | ED Raids Multiple Locations in Jammu Kashmir, Punjab Over Alleged Investment Fraud
-BELRISE      PREBREAK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-11-27 General | Belrise Industries Q2FY27 Results: Net profit up 25% YoY to ₹1,665 crore
-GLAND        PREBREAK   IN_NEWS                            |  | 2026-11-27 Analysts/Institutional Investor Meet/Con. Call Updates | Gland Pharma NSE:GLAND Franklin Templeton Analyst Meet Dec 2026
-AFFLE        PREBREAK   IN_NEWS                            |  | 2026-11-25 Analysts/Institutional Investor Meet/Con. Call Updates | Affle 3i Ltd (BOM:542752) (Q2 2027) Earnings Call Highlights: $2
-STARHEALTH   PREBREAK   IN_NEWS                            |  |  | Gwalior man undergoes prostate cancer treatment in Delhi, Star Health rejects Rs 26,803 cl
-COFORGE      PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-11-26 Press Release | Coforge Share Price | Coforge shares rebound 3.5% after Advent International dismisses speculation over imminent
-ZYDUSLIFE    PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-11-26 General Updates | Zydus Lifesciences shares decline 3% after USFDA issues Complete Response Letter for sarog | Price Action: Zydus Lifesciences slips on USFDA CRL; Syrma SGS, Avalon Technologies gain a
-VBL          PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-11-26 General Updates | Varun Beverages Share Price Falls 2.15%: Valuation View | Varun Beverages acquires 26% stake in Jager Renewables for solar power
-JSWSTEEL     PULLBACK   IN_NEWS                            |  | 2026-11-25 Analysts/Institutional Investor Meet/Con. Call Updates | India’s rare earnings upgrade: Jefferies names 9 stocks, with Reliance and JSW Steel among
-QPOWER       PULLBACK   NEW_ANNOUNCEMENT                   |  | 2026-11-25 General Updates | 
-GESHIP       PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-11-26 Daily Buy Back of equity shares | Great Eastern Shipping buys 4,064 shares on Nov 26; total hits 50.05 lakh
-BEML         PULLBACK   IN_NEWS                            |  |  | Defence index surges 3%; BEML, Data Patterns, Solar, Paras soar up to 11% | BEML, BEL, HAL, Cochin Shipyard, Bharat Dynamics shares: Defence stocks rise up to 14%; he
-ENGINERSIN   PULLBACK   IN_NEWS                            |  |  | Core4 Engineers Limited Share Price | Winsol Engineers Share Price and valuation after price rise
-BBOX         PULLBACK   IN_NEWS                            |  |  | Not a Black Box Launches TalentOS, the First Talent Harness Operating System | Breaking the Black Box: When Self-Defense Becomes an Existential Necessity
-KSHINTL      PULLBACK   IN_NEWS                            |  | 2026-11-25 Shareholders meeting | KSH International Ltd (NSE:KSHINTL) (Q2 2027) Earnings Call High
-TIPSMUSIC    PULLBACK   IN_NEWS                            |  |  | Prabh Singh Teams Up with LA-Based Producer Sanjoy and Lyricist Rooh Sandhu for ‘Gal Dil D
-UNIMECH      PULLBACK   NEW_ANNOUNCEMENT                   |  | 2026-11-26 Press Release | 
-ALIVUS       PULLBACK   IN_NEWS                            |  | 2026-11-27 Analysts/Institutional Investor Meet/Con. Call Updates | Alivus Life Sciences to host virtual investor meeting with Girik Capital | Alivus Life Sciences ALIVUS Analyst Meet December 2026
-CMLL         PULLBACK   IN_NEWS                            |  |  | Caliber Mining and Logistics Ltd. Share Price Live Today
-APLAPOLLO    DIP        NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-11-27 Disclosures under Reg. 29(2) of SEBI (SAST) Regulations, 2011 | Sebi studying Tata Steel-APL Apollo deal, minority interests key: Pandey | APL Apollo rebounds 4% after 30% crash as Sebi may review Tata Steel deal
-GLASSWALL    DIP        IN_NEWS                            |  |  | Glass Wall Systems (INDIA) (NSEI:GLASSWALL) - Stock Analysis
-LLOYDSME     DIP        NEW_ANNOUNCEMENT                   |  | 2026-11-26 Options to purchase securities | 
-IONEXCHANG   DIP        IN_NEWS                            |  |  | Ion Exchange India among 6 stocks hitting 52-week low; shares slipped up to 20% in a month
-BLEL         DIP        IN_NEWS                            |  | 2026-11-26 Analysts/Institutional Investor Meet/Con. Call Updates | BEHARI LAL ENGINEERING L Share Price - Live NSE: BLEL Stock Price & Chart | Markets Rise, But Behari Lal Engineering Ltd Slides to All-Time Low Amid Stock-Specific Se
-UTLSOLAR     DIP        IN_NEWS                            |  |  | Why did Fujiyama Power shares rally over 4% today? Circuit filter tightened to 5%
-MAHSEAMLES   DIP        IN_NEWS                            |  |  | Maharashtra Seamless Ltd Forms Death Cross, Signalling Bearish Trend Ahead
-RTNPOWER     DIP        IN_NEWS                            |  |  | RattanIndia Power Ltd is Rated Strong Sell
-UNOMINDA     DIP        NEW_ANNOUNCEMENT                   |  | 2026-11-27 Reg. 57 (1) - Certificate of interest payment/Principal in case of NCD | 
-INOXINDIA    DIP        NEW_ANNOUNCEMENT                   |  | 2026-11-27 General Updates | 
-BHARATCOAL   DIP        NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-11-27 General | Bharat Coking Coal among 5 stocks showing RSI trending up | Bharat Coking Coal NSE:BHARATCOAL Volume Surge Clarified
-THOMASCOOK   DIP        NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-11-26 General Updates | Thomas Cook (India) Share Price Fall Streak and Peers | Thomas Cook India sets Dec 21 EGM for Sterling Holiday merger approval
+Google News: 20 of 20 symbols, 45 headlines
+PDF saar: 0 naye bane, 2 nahi bane, 0 pehle ke reuse (AI key: nahi)
+announcements.json: 2 symbols with announcements in last 3 days
+APLAPOLLO    DIP        NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-11-29 General Updates | Sebi grants Tata Steel extension till Dec 8 for APL Apollo Tubes open offer | Sebi studying Tata Steel-APL Apollo deal, minority interests key: Pandey
 PASHUPATI    LOCKED     IN_NEWS                            |  |  | Craft Emerging Market Fund acquires 3.55% stake in Pashupati Cotspin
-Symbols with no flags: 34. Top market headlines:
-  [ET Markets] Ion Exchange India among 6 stocks hitting 52-week low; shares slipped up to 20% in a month
-  [ET Markets] Nestle India Share Price Live Updates: Nestle India Bonus Updates
-  [ET Markets] Tata Motors PV Share Price Live Updates: Tata Motors PV Bonus Updates
-  [ET Markets] Tata Consumer Products Share Price Live Updates: Announcement under Regulation 30 (LODR)-Allotment of ESOP / E
-  [ET Markets] Bharti Airtel Share Price Live Updates: Bharti Airtel Bonus Updates
-  [ET Markets] BPCL Share Price Live Updates: BPCL Bonus Updates
-  [ET Markets] ICICI Bank Share Price Live Updates: ICICI Bank Dividend Updates
-  [ET Markets] Coal India Share Price Live Updates: Coal India Ltd Bonus Updates
-  [ET Markets] Divi's Laboratories Share Price Live Updates: Intimation Regarding Change In The Corporate Office Of The Regis
-  [ET Markets] HDFC Bank, SBI, 8 other stocks JPMorgan is bullish on as markets gear up to enter 2027. See full list
-  [ET Markets] HCL Technologies among 7 stocks showing White Marubozu Pattern
-  [ET Markets] Positive breakout: These 4 stocks close above their 200 DMAs
-  [ET Markets] Sun TV Network among 4 stocks closing above VWAP
-  [ET Markets] Gold jumps 3%, silver hits 6% upper circuit on MCX as bullion rebounds from multi-month lows: Gold Silver Rate
-  [ET Markets] Bharat Coking Coal among 5 stocks showing RSI trending up
+Symbols with no flags: 11. Top market headlines:
+  [ET Markets] Sensex Today | Nifty 50 | Stock Market Live Updates: Gift Nifty hints at positive start; Asian markets rally
+  [ET Markets] Cement companies expect higher H2 growth on housing, infra push
+  [ET Markets] RBI likely to raise rates by 50 bps in December policy: SBI Research
+  [ET Markets] BSE, Hindustan Zinc among 5 stocks with revenue growth of up to 170% in 1 year. Check details
+  [ET Markets] Options show scepticism in world’s best stock market this month
+  [ET Markets] From refiners to hotels: 7 offbeat stocks Jefferies says buy for up to 28% returns
+  [ET Markets] FPIs make record Rs 1.54 lakh cr investment in Indian equities in Nov
+  [ET Markets] Archer Hospitality targets Rs 300 cr revenue, 750 keys by 2031; plans Rs 200 cr investment
+  [ET Markets] India’s defence boom enters its next phase: Why BEL and Solar Industries are in focus
+  [ET Markets] Binance secures in-principle nod to set up Asia hub in Bhutan
+  [ET Markets] Dalal Street Week Ahead: Nifty faces crucial 26,000–26,300 hurdle; eyes further consolidation
+  [ET Markets] Jaiprakash Power Ventures, CarTrade Tech among 11 smallcap stocks that plunged the most in a year, but mutual 
+  [ET Markets] Concurrent Gainers: 9 stocks that gain for 5 days in a row
+  [ET Markets] LIC portfolio stocks! 10 stocks where LIC had the highest stake in Q2. How many do you own?
+  [ET Markets] Microcap winners: Greaves Cotton, Thomas Cook among 10 stocks with gains of up to 50%
 Note: flags come from public feeds and can be incomplete. Verify before acting. Not financial advice.

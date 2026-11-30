@@ -1,79 +1,14 @@
 setup,symbol,flags,next_event,last_announcement,headlines
-BREAKOUT,HDFCBANK,NEW_ANNOUNCEMENT IN_NEWS,,2026-11-25 Change in Director(s),"HDFC Bank, SBI, 8 other stocks JPMorgan is bullish on as markets gear up to enter 2027. Se | SC asks HDFC Bank, three others to ok staff prosecution"
-BREAKOUT,MCX,IN_NEWS,,2026-11-26 Analyst / Investor Meet,"Gold jumps 3%, silver hits 6% upper circuit on MCX as bullion rebounds from multi-month lo | MCX market cap hits ₹1 trillion; stock rallies 11% in two days, up 77% YTD"
-BREAKOUT,GREAVESCOT,NEW_ANNOUNCEMENT IN_NEWS,,2026-11-26 Press Release,"Greaves Cotton Ltd (GREAVESCOT-NS) Share Price Today, Live Chart and News"
-BREAKOUT,KFINTECH,NEW_ANNOUNCEMENT IN_NEWS,,2026-11-25 Action(s) taken or orders passed,GE Power India RTA KFin Technologies shifts corporate office Dec 1 | KFin Technologies shifts corporate office address effective Dec 1
-BREAKOUT,ACE,IN_NEWS,,,"Wipro, MCX, Action Construction: 3 stock recommendations by Anand James | Action Construction Equipment Share Price and Fundamentals"
-BREAKOUT,WOCKPHARMA,IN_NEWS,,,"Top stock picks: SBI Securities, Bonanza Portfolio recommend Wockhardt, Infosys, KFin Tech"
-BREAKOUT,LODHA,IN_NEWS,,,"Stock to buy today: Lodha Developers (₹1,260) – BUY | Trade Spotlight: How should you trade TCS, Sportking India, Lodha Developers, Torrent Phar"
-BREAKOUT,HMAAGRO,NEW_ANNOUNCEMENT IN_NEWS,,2026-11-25 General Updates,Top Losers Today 27-Nov-2026: HMA Agro Falls 9.99% as Markets Slide | Below All Moving Averages and Now at Lower Circuit: HMA Agro Industries Ltd Loses 9.99% in
-BREAKOUT,OBEROIRLTY,none,,,
-BREAKOUT,RUBICON,NEW_ANNOUNCEMENT,,2026-11-27 General Updates,
-BREAKOUT,TEXRAIL,NEW_ANNOUNCEMENT IN_NEWS,,2026-11-26 Bagging/Receiving of orders/contracts,"Top stocks to watch today: NSE, Tata Group, Texmaco Rail, Tata Motors shares in focus on F | Texmaco Rail Q2FY27: Net profit up 74%, export order book share hits 54%"
-BREAKOUT,SUDEEPPHRM,none,,,
-BREAKOUT,MOREALTY,none,,,
-BREAKOUT,DOMS,none,,,
-BREAKOUT,SUNTECK,IN_NEWS,,,Sunteck Realty Ltd is Rated Sell
-BREAKOUT,PRESTIGE,IN_NEWS,,,Prestige Estates Projects - NSE among 6 stocks hitting 52-week highs; stock rallies up to  | Prestige Estates Projects Ltd. Share Price Today Near Peak
-BREAKOUT,HUBTOWN,none,,,
-BREAKOUT,J&KBANK,IN_NEWS,,,"Jammu Kashmir HC Allows Businessman to Repay Rs 4.30-Crore Bank Loan in Monthly Instalment | ED Raids Multiple Locations in Jammu Kashmir, Punjab Over Alleged Investment Fraud"
-PREBREAK,BELRISE,NEW_ANNOUNCEMENT IN_NEWS,,2026-11-27 General,"Belrise Industries Q2FY27 Results: Net profit up 25% YoY to ₹1,665 crore"
-PREBREAK,GLAND,IN_NEWS,,2026-11-27 Analysts/Institutional Investor Meet/Con. Call Updates,Gland Pharma NSE:GLAND Franklin Templeton Analyst Meet Dec 2026
-PREBREAK,AFFLE,IN_NEWS,,2026-11-25 Analysts/Institutional Investor Meet/Con. Call Updates,Affle 3i Ltd (BOM:542752) (Q2 2027) Earnings Call Highlights: $2
-PREBREAK,STARHEALTH,IN_NEWS,,,"Gwalior man undergoes prostate cancer treatment in Delhi, Star Health rejects Rs 26,803 cl"
-PULLBACK,COFORGE,NEW_ANNOUNCEMENT IN_NEWS,,2026-11-26 Press Release,Coforge Share Price | Coforge shares rebound 3.5% after Advent International dismisses speculation over imminent
-PULLBACK,PAYTM,none,,,
-PULLBACK,ZYDUSLIFE,NEW_ANNOUNCEMENT IN_NEWS,,2026-11-26 General Updates,"Zydus Lifesciences shares decline 3% after USFDA issues Complete Response Letter for sarog | Price Action: Zydus Lifesciences slips on USFDA CRL; Syrma SGS, Avalon Technologies gain a"
-PULLBACK,APOLLO,none,,2026-11-25 Analysts/Institutional Investor Meet/Con. Call Updates,
-PULLBACK,VBL,NEW_ANNOUNCEMENT IN_NEWS,,2026-11-26 General Updates,Varun Beverages Share Price Falls 2.15%: Valuation View | Varun Beverages acquires 26% stake in Jager Renewables for solar power
-PULLBACK,JSWSTEEL,IN_NEWS,,2026-11-25 Analysts/Institutional Investor Meet/Con. Call Updates,"India’s rare earnings upgrade: Jefferies names 9 stocks, with Reliance and JSW Steel among"
-PULLBACK,KARURVYSYA,none,,2026-11-25 Analysts/Institutional Investor Meet/Con. Call Updates,
-PULLBACK,NYKAA,none,,,
-PULLBACK,QPOWER,NEW_ANNOUNCEMENT,,2026-11-25 General Updates,
-PULLBACK,GESHIP,NEW_ANNOUNCEMENT IN_NEWS,,2026-11-26 Daily Buy Back of equity shares,"Great Eastern Shipping buys 4,064 shares on Nov 26; total hits 50.05 lakh"
-PULLBACK,JINDALSTEL,none,,,
-PULLBACK,NHPC,none,,,
-PULLBACK,BEML,IN_NEWS,,,"Defence index surges 3%; BEML, Data Patterns, Solar, Paras soar up to 11% | BEML, BEL, HAL, Cochin Shipyard, Bharat Dynamics shares: Defence stocks rise up to 14%; he"
-PULLBACK,ENGINERSIN,IN_NEWS,,,Core4 Engineers Limited Share Price | Winsol Engineers Share Price and valuation after price rise
-PULLBACK,BBOX,IN_NEWS,,,"Not a Black Box Launches TalentOS, the First Talent Harness Operating System | Breaking the Black Box: When Self-Defense Becomes an Existential Necessity"
-PULLBACK,STLNETWORK,none,,,
-PULLBACK,KSHINTL,IN_NEWS,,2026-11-25 Shareholders meeting,KSH International Ltd (NSE:KSHINTL) (Q2 2027) Earnings Call High
-PULLBACK,ENTERO,none,,,
-PULLBACK,ROLEXRINGS,none,,2026-11-26 Analysts/Institutional Investor Meet/Con. Call Updates,
-PULLBACK,TIPSMUSIC,IN_NEWS,,,Prabh Singh Teams Up with LA-Based Producer Sanjoy and Lyricist Rooh Sandhu for ‘Gal Dil D
-PULLBACK,UNIMECH,NEW_ANNOUNCEMENT,,2026-11-26 Press Release,
-PULLBACK,ALIVUS,IN_NEWS,,2026-11-27 Analysts/Institutional Investor Meet/Con. Call Updates,Alivus Life Sciences to host virtual investor meeting with Girik Capital | Alivus Life Sciences ALIVUS Analyst Meet December 2026
-PULLBACK,ALGOQUANT,none,,,
-PULLBACK,CMLL,IN_NEWS,,,Caliber Mining and Logistics Ltd. Share Price Live Today
-PULLBACK,ELECON,none,,2026-11-25 Analysts/Institutional Investor Meet/Con. Call Updates,
-DIP,SSWL,none,,,
-DIP,APLAPOLLO,NEW_ANNOUNCEMENT IN_NEWS,,"2026-11-27 Disclosures under Reg. 29(2) of SEBI (SAST) Regulations, 2011","Sebi studying Tata Steel-APL Apollo deal, minority interests key: Pandey | APL Apollo rebounds 4% after 30% crash as Sebi may review Tata Steel deal"
-DIP,GLASSWALL,IN_NEWS,,,Glass Wall Systems (INDIA) (NSEI:GLASSWALL) - Stock Analysis
-DIP,LLOYDSME,NEW_ANNOUNCEMENT,,2026-11-26 Options to purchase securities,
-DIP,IONEXCHANG,IN_NEWS,,,Ion Exchange India among 6 stocks hitting 52-week low; shares slipped up to 20% in a month
-DIP,BLEL,IN_NEWS,,2026-11-26 Analysts/Institutional Investor Meet/Con. Call Updates,"BEHARI LAL ENGINEERING L Share Price - Live NSE: BLEL Stock Price & Chart | Markets Rise, But Behari Lal Engineering Ltd Slides to All-Time Low Amid Stock-Specific Se"
-DIP,UTLSOLAR,IN_NEWS,,,Why did Fujiyama Power shares rally over 4% today? Circuit filter tightened to 5%
-DIP,UTKARSHBNK,none,,,
-DIP,MAHSEAMLES,IN_NEWS,,,"Maharashtra Seamless Ltd Forms Death Cross, Signalling Bearish Trend Ahead"
-DIP,SOTL,none,,,
-DIP,GROWWSLVR,none,,,
-DIP,SILVER,none,,,
-DIP,SILVERCASE,none,,,
-DIP,SILVERBETA,none,,,
-DIP,SILVERAXIS,none,,,
-DIP,SILVER1,none,,,
-DIP,TATSILV,none,,,
-DIP,SBISILVER,none,,,
-DIP,HDFCSILVER,none,,,
-DIP,SILVERAG,none,,,
-DIP,BBTC,none,,,
-DIP,RTNPOWER,IN_NEWS,,,RattanIndia Power Ltd is Rated Strong Sell
-DIP,UNOMINDA,NEW_ANNOUNCEMENT,,2026-11-27 Reg. 57 (1) - Certificate of interest payment/Principal in case of NCD,
-DIP,STYLAMIND,none,,,
-DIP,AARTIDRUGS,none,,2026-11-25 Analysts/Institutional Investor Meet/Con. Call Updates,
-DIP,GPPL,none,,,
-DIP,INOXINDIA,NEW_ANNOUNCEMENT,,2026-11-27 General Updates,
-DIP,BHARATCOAL,NEW_ANNOUNCEMENT IN_NEWS,,2026-11-27 General,Bharat Coking Coal among 5 stocks showing RSI trending up | Bharat Coking Coal NSE:BHARATCOAL Volume Surge Clarified
-DIP,THOMASCOOK,NEW_ANNOUNCEMENT IN_NEWS,,2026-11-26 General Updates,Thomas Cook (India) Share Price Fall Streak and Peers | Thomas Cook India sets Dec 21 EGM for Sterling Holiday merger approval
+DIP,APLAPOLLO,NEW_ANNOUNCEMENT IN_NEWS,,2026-11-29 General Updates,"Sebi grants Tata Steel extension till Dec 8 for APL Apollo Tubes open offer | Sebi studying Tata Steel-APL Apollo deal, minority interests key: Pandey"
+DIP,LLOYDSME,none,,,
+DIP,IGLSPIRITS,none,,,
+DIP,LEAPIND,none,,,
+DIP,EXIDEIND,none,,,
+DIP,ARTEMISMED,none,,,
+DIP,CMLL,none,,,
+DIP,AWL,none,,,
+DIP,AEGISVOPAK,none,,,
+DIP,SBILIFE,none,,,
+DIP,DCXINDIA,none,,,
 LOCKED,PASHUPATI,IN_NEWS,,,Craft Emerging Market Fund acquires 3.55% stake in Pashupati Cotspin
 LOCKED,AURUM,none,,,

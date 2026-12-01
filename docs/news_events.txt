@@ -1,40 +1,67 @@
-NEWS/EVENTS CHECK 2026-11-30 17:02 IST
-screen data date: - | candidates: 0
+NEWS/EVENTS CHECK 2026-12-01 09:01 IST
+screen data date: 2026-11-30 | candidates: 58
 NSE event calendar FAIL: HTTP Error 403: Forbidden
-NSE event calendar (symbol-wise): OK for 13 symbols
-locked stocks added for announcements: PASHUPATI,AURUM,APLAPOLLO,LLOYDSME,IGLSPIRITS,LEAPIND,EXIDEIND,ARTEMISMED,CMLL,AWL,AEGISVOPAK,SBILIFE,DCXINDIA
-NSE announcements fetched for 13 of 13 symbols
-BSE announcement FAIL (PASHUPATI): HTTP Error 403: Forbidden
+NSE event calendar (symbol-wise): OK for 72 symbols
+locked stocks added for announcements: PASHUPATI,AURUM,DCAL,COLPAL,BANKBETA,SHANKESH,BPCL,KOTAKBANK,MINDACORP,ASHOKA,PRIVISCL,MANOMAY,CIPLA,GODREJIND
+NSE announcements fetched for 72 of 72 symbols
+BSE announcement FAIL (HAL): HTTP Error 403: Forbidden
 BSE announcements: 0 symbols checked, 0 naye (NSE me nahi the)
 RSS ET Markets: OK, 50 items
 RSS Business Standard: OK, 35 items
 RSS Moneycontrol: OK, 15 items
 RSS Moneycontrol: OK, 4 items
 RSS Mint: OK, 35 items
-Google News: 20 of 20 symbols, 36 headlines
-PDF saar: 0 naye bane, 3 nahi bane, 0 pehle ke reuse (AI key: nahi)
-announcements.json: 3 symbols with announcements in last 3 days
-APLAPOLLO    DIP        NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-11-29 General Updates | Retail traders chase APL Apollo-Tata Steel swings with leverage | Retail traders chase leveraged bets on APL Apollo, Tata Steel amid selloff
-LLOYDSME     DIP        NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-11-30 Acquisition | Lloyds Metals incorporates LT Mineral Research Centre subsidiary | Lloyds Metals promoter pledges 2 lakh shares to meet security cover shortfall
-EXIDEIND     DIP        IN_NEWS                            |  |  | Exide Industries Strengthens Lithium-Ion Battery Subsidiary Investment | Why Defence Stock
-ARTEMISMED   DIP        IN_NEWS                            |  |  | Artemis Medicare Q2FY27: Gurugram EBITDA hits record 23.8%
-CMLL         DIP        IN_NEWS                            |  |  | Caliber Mining and Logistics Ltd. Share Price Live Today
-AWL          DIP        IN_NEWS                            |  |  | AWL Agri Business Reports FY26 Results: ₹1 Dividend, 54% PAT Growth
-SBILIFE      DIP        IN_NEWS                            |  |  | SBI Life hosts Grievance Resolution Camp in Ahmedabad; 593 claims worth over INR 11 Crore 
-Symbols with no flags: 6. Top market headlines:
+Google News: 79 of 79 symbols, 143 headlines
+PDF saar: 0 naye bane, 13 nahi bane, 0 pehle ke reuse (AI key: nahi)
+announcements.json: 15 symbols with announcements in last 3 days
+HAL          BREAKOUT   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-11-30 Change in Director(s) | Defence index surges 5% in two days; HAL, Dynamatic Tech hit 52-week highs | Trade Spotlight: How should you trade Larsen and Toubro, Hindustan Aeronautics, Mankind Ph
+ANGELONE     BREAKOUT   IN_NEWS                            |  |  | New highs: Cupid, Meesho, Radico, MCX, Angel One among 16 Nifty 500 stocks | Angel One Ltd Sees Significant Open Interest Surge Amid Strong Market Momentum
+SUNPHARMA    BREAKOUT   IN_NEWS                            |  |  | Sun Pharmaceutical Industries rises Monday, outperforms market
+MANKIND      BREAKOUT   IN_NEWS                            |  |  | Trade Spotlight: How should you trade Larsen and Toubro, Hindustan Aeronautics, Mankind Ph | Coca-Cola Enters India’s Men’s Wellness Market With Mankind Pharma Partnership
+PHOENIXLTD   BREAKOUT   IN_NEWS                            |  |  | Phoenix Mills plans 18-month transformation of Kurla office district
+SBILIFE      BREAKOUT   IN_NEWS                            |  |  | SBI Life hosts Grievance Resolution Camp in Ahmedabad; 593 claims worth over INR 11 Crore 
+OBEROIRLTY   BREAKOUT   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-11-30 Resignation of Director/KMP/SMP | Divis Lab, ICICI Bk, Oberoi Realty shares: Top 3 stocks to buy on 1 Dec; check expected re | Oberoi Realty Limited Announces Resignation of Chintan Sanghavi as Senior Executive Vice P
+IGIL         BREAKOUT   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-11-30 Updates | International Gemological Institute shares hit 10% upper circuit after seven institutions 
+GLAND        BREAKOUT   IN_NEWS                            |  |  | Gland Pharma Limited Appoints Deepak Sapra as Chief Executive Officer
+SANSERA      BREAKOUT   IN_NEWS                            |  |  | Sansera Engineering Ltd Hits All-Time High of Rs 4,886 as Momentum Builds Across Timeframe | Broad-Based Technical Strength Lifts Sansera Engineering Ltd to 52-Week High of Rs 4904.4
+TIMETECHNO   BREAKOUT   IN_NEWS                            |  |  | Time Technoplast Share Price Today: Rs 211.90 After Rise
+MOMSBELIEF   BREAKOUT   IN_NEWS                            |  |  | Rays of Sunshine Gala raises vital funds for seriously ill children
+SOBHA        BREAKOUT   IN_NEWS                            |  |  | Trade Spotlight: How should you trade Larsen and Toubro, Hindustan Aeronautics, Mankind Ph | E2E Networks, ITC Hotels, Uno Minda, Sobha Share में क्या करें? | Anshul Jain | Rachit Kha
+SRF          BREAKOUT   IN_NEWS                            |  |  | SRF Ltd. (SRF) Share Price Rises in Second Straight Session
+ANTHEM       BREAKOUT   IN_NEWS                            |  |  | Anthem Biosciences Ltd Upgraded to Buy on Strong Technical and Financial Performance | Anthem Biosciences Ltd Hits All-Time High of Rs 1008.9 as Momentum Builds Across Timeframe
+ABDL         BREAKOUT   IN_NEWS                            |  |  | Tilaknagar, Radico to Allied Blenders: Motilal Oswal sees 17% to 44% upside in 3 spirits s | Tilaknagar Industries, Allied Blenders: Motilal Oswal Bets On Premium Liquor Boom, Initiat
+SPORTKING    BREAKOUT   IN_NEWS                            |  |  | Textile Stocks Rally Today: Kitex, PDS, Indo Count, Sportking Surge
+ACMESOLAR    BREAKOUT   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-01 Updates | ACME Solar commissions 217 MW, signs 370 MW PPAs in November | ACME Solar commissions a further 50.01 MW of solar capacity in India
+JKCEMENT     PREBREAK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-11-30 Updates | JK Cement (NSE:JKCEMENT) Board Meeting Outcome October 2026 | JK Cement Board Meeting on October 24, 2026: Approvals on Q2 & H1 FY27 Results, New Paint 
+ZYDUSLIFE    PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-11-30 Outcome of Board Meeting | Zydus Lifesciences gains 2% on inking deal to acquire Swiss-based Sintetica | Zydus Lifesciences’ US ambition faces a clearance test for saroglitazar
+CUB          PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-11-29 Change in Management | City Union Bank - FIIs pare stakes in 18 smallcaps for 4 straight quarters, but shares soa
+BANDHANBNK   PULLBACK   IN_NEWS                            |  | 2026-11-30 Analysts/Institutional Investor Meet/Con. Call Updates | Bulk deals: Societe Generale, Marshall Wace active in Bandhan Bank, BoB and Manappuram Fin | Bandhan Bank to host analyst meet at Antique's BFSI Conference
+CEMPRO       PULLBACK   IN_NEWS                            |  |  | Cemindia Projects Limited (CEMPRO.BO) Seasonal Returns Chart | Cemindia Projects - FIIs pare stakes in 18 smallcaps for 4 straight quarters, but shares s
+PATANJALI    PULLBACK   IN_NEWS                            |  |  | Patanjali Foods declares ₹1.25 per share second interim dividend for FY27 | Patanjali Foods: Interim Dividend Record Date
+SSWL         PULLBACK   IN_NEWS                            |  |  | Steel Strips Wheels Ltd is Rated Strong Buy
+KOPRAN       PULLBACK   IN_NEWS                            |  |  | Sarvamangal Mercantile raises stake in Kopran to 6.77% via market buy
+BOROLTD      PULLBACK   IN_NEWS                            |  |  | Borosil Renewables to host virtual investor meet on Dec 2, 2026
+DCAL         DIP        IN_NEWS                            |  |  | Dishman Carbogen Amcis Share Price Today: Market Cap View
+SHANKESH     DIP        IN_NEWS                            |  |  | SHANKESH JEWELLERS LTD Share Price
+BPCL         DIP        IN_NEWS                            |  |  | Stocks to Watch Today, December 1, 2026: Puravankara, Bharat Petroleum, NCC, Jain Resource | Bharat Petroleum Plans INR823 Billion Debt Raise for New Refinery
+KOTAKBANK    DIP        NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-11-30 General Updates | Kotak Mahindra Mutual Fund lifts Jammu & Kashmir Bank stake to 5.2327% | Kotak Mahindra Bank rises Monday, outperforms market
+MINDACORP    DIP        IN_NEWS                            |  |  | Amit Srivastava Appointed Chief Executive Officer – SSD & ASEAN Business at Minda Corporat
+MANOMAY      DIP        IN_NEWS                            |  |  | Manomay Tex India to invest INR 486 million in a 13.20 MW solar plant in Rajasthan
+CIPLA        DIP        IN_NEWS                            |  |  | Cipla Share Price Highlights: Cipla Stock Price History | Cipla stock gets U.S. FDA approval for generic Flovent HFA
+Symbols with no flags: 38. Top market headlines:
+  [ET Markets] Stock Market Live Updates: GIFT Nifty signals a negative start; Asian shares trade higher
+  [ET Markets] British American Tobacco exits ITC Hotels, offloads 6.3% stake for Rs 2,340 crore
+  [ET Markets] Ultratopcolux sells Urban Company shares worth Rs 122 crore
+  [ET Markets] Market Trading Guide: Eternal, Airtel among 5 stock recommendations to buy for Tuesday
+  [ET Markets] Bajaj Holdings and Investments among 6 stocks hitting 52-week highs; stock rallies up to 24% in a month
   [ET Markets] Retail traders chase APL Apollo-Tata Steel swings with leverage
+  [ET Markets] HUL Share Price Live Updates: HUL Stock Price History
   [ET Markets] AI stocks crash: CoreWeave, SoftBank and SK Hynix plunge up to 69% from peaks
   [ET Markets] Tech picks: Infosys, 360 One among 5 stocks to buy for up to 35% returns in short term
   [ET Markets] Smallcap mutual funds score big with old-economy stock bets
-  [ET Markets] HDFC Bank Share Price Live Updates: HDFC Bank Bonus Updates
-  [ET Markets] Grasim Inds Share Price Live Updates: Grasim Inds. Bonus Updates
-  [ET Markets] State Bank of India Share Price Live Updates: Change In Corporate Office Address Of The Bank'S Registrar And S
-  [ET Markets] HDFC Life Share Price Live Updates: HDFC Life Bonus Updates
-  [ET Markets] Trident among 7 stocks showing RSI trending up
-  [ET Markets] Gold, silver futures slip on MCX. Check key levels, estimates: Gold Silver Rates Live Updates
-  [ET Markets] Balrampur Chini Mills among 6 stocks showing White Marubozu pattern
-  [ET Markets] Paytm among 8 stocks that close more than 1.5% below VWAP
-  [ET Markets] FIIs pare stakes in 18 smallcaps for 4 straight quarters, but shares soar up to 98% in 6 months. Here are the 
-  [ET Markets] Negative breakout: These 7 stocks close below their 200 DMAs
-  [ET Markets] Stock Market Highlights: Sensex ends 1,682 pts higher, Nifty surges past 26,150; pharma, IT stocks lead gainer
+  [ET Markets] Coal India Share Price Highlights: Coal India Ltd Stock Price History
+  [ET Markets] ITC Share Price Live Updates: ITC Stock Price History
+  [ET Markets] HDFC Bank Share Price Highlights: HDFC Bank Stock Price History
+  [ET Markets] Dr Reddys Share Price Highlights: Dr. Reddys Stock Price History
+  [ET Markets] TCS Share Price Highlights: TCS Stock Price History
 Note: flags come from public feeds and can be incomplete. Verify before acting. Not financial advice.

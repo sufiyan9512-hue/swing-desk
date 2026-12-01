@@ -1,73 +1,73 @@
 setup,symbol,flags,next_event,last_announcement,headlines
-BREAKOUT,HAL,NEW_ANNOUNCEMENT IN_NEWS,,2026-11-30 Change in Director(s),"Defence index surges 5% in two days; HAL, Dynamatic Tech hit 52-week highs | Trade Spotlight: How should you trade Larsen and Toubro, Hindustan Aeronautics, Mankind Ph"
-BREAKOUT,ANGELONE,IN_NEWS,,,"New highs: Cupid, Meesho, Radico, MCX, Angel One among 16 Nifty 500 stocks | Angel One Ltd Sees Significant Open Interest Surge Amid Strong Market Momentum"
-BREAKOUT,SUNPHARMA,IN_NEWS,,,"Sun Pharmaceutical Industries rises Monday, outperforms market"
-BREAKOUT,MANKIND,IN_NEWS,,,"Trade Spotlight: How should you trade Larsen and Toubro, Hindustan Aeronautics, Mankind Ph | Coca-Cola Enters India’s Men’s Wellness Market With Mankind Pharma Partnership"
-BREAKOUT,PHOENIXLTD,IN_NEWS,,,Phoenix Mills plans 18-month transformation of Kurla office district
-BREAKOUT,SBILIFE,IN_NEWS,,,SBI Life hosts Grievance Resolution Camp in Ahmedabad; 593 claims worth over INR 11 Crore 
+BREAKOUT,HAL,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-01 General Updates,Hindustan Aeronautics share price surges 10% in 2 days; hits over 2-yr high | HAL CMD Kota Ravi takes additional charge of ER&D director
+BREAKOUT,ANGELONE,IN_NEWS,,,Angel One Share Price - Live NSE: ANGELONE Stock Price & Chart
+BREAKOUT,SUNPHARMA,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-01 Resignation of Director/KMP/SMP,Sun Pharmaceutical Industries Ltd is Rated Sell | Sun Pharmaceutical Industries announces resignation of senior executive Mr. S. Damodharan
+BREAKOUT,MANKIND,IN_NEWS,,,"Trade Spotlight: How should you trade Larsen and Toubro, Hindustan Aeronautics, Mankind Ph | Mankind Pharma proposed wellness beverage partnership"
+BREAKOUT,PHOENIXLTD,IN_NEWS,,,"Phoenix Mills plans 18-month transformation of Kurla office district | Phoenix Mills Ltd Spikes 6.15%, BSE 500 Realty index Rises 2.27%"
+BREAKOUT,SBILIFE,none,,,
 BREAKOUT,OBEROIRLTY,NEW_ANNOUNCEMENT IN_NEWS,,2026-11-30 Resignation of Director/KMP/SMP,"Divis Lab, ICICI Bk, Oberoi Realty shares: Top 3 stocks to buy on 1 Dec; check expected re | Oberoi Realty Limited Announces Resignation of Chintan Sanghavi as Senior Executive Vice P"
-BREAKOUT,IGIL,NEW_ANNOUNCEMENT IN_NEWS,,2026-11-30 Updates,International Gemological Institute shares hit 10% upper circuit after seven institutions 
-BREAKOUT,GLAND,IN_NEWS,,,Gland Pharma Limited Appoints Deepak Sapra as Chief Executive Officer
-BREAKOUT,SANSERA,IN_NEWS,,,"Sansera Engineering Ltd Hits All-Time High of Rs 4,886 as Momentum Builds Across Timeframe | Broad-Based Technical Strength Lifts Sansera Engineering Ltd to 52-Week High of Rs 4904.4"
-BREAKOUT,TIMETECHNO,IN_NEWS,,,Time Technoplast Share Price Today: Rs 211.90 After Rise
-BREAKOUT,MOMSBELIEF,IN_NEWS,,,Rays of Sunshine Gala raises vital funds for seriously ill children
+BREAKOUT,IGIL,NEW_ANNOUNCEMENT,,2026-11-30 Updates,
+BREAKOUT,GLAND,IN_NEWS,,2026-12-01 Analysts/Institutional Investor Meet/Con. Call Updates,Gland Pharma Ltd. 52 Week High Streak: What It Shows Now | Gland Pharma to Host Investor Meeting with North Rock Capital on December 4
+BREAKOUT,SANSERA,none,,,
+BREAKOUT,TIMETECHNO,none,,,
+BREAKOUT,MOMSBELIEF,IN_NEWS,,,Rays Of Belief Ltd. 52 Week High Streak and Sector View | Rays of Sunshine Gala raises vital funds for seriously ill children
 BREAKOUT,LTTS,none,,,
-BREAKOUT,SOBHA,IN_NEWS,,,"Trade Spotlight: How should you trade Larsen and Toubro, Hindustan Aeronautics, Mankind Ph | E2E Networks, ITC Hotels, Uno Minda, Sobha Share में क्या करें? | Anshul Jain | Rachit Kha"
-BREAKOUT,SRF,IN_NEWS,,,SRF Ltd. (SRF) Share Price Rises in Second Straight Session
-BREAKOUT,ANTHEM,IN_NEWS,,,Anthem Biosciences Ltd Upgraded to Buy on Strong Technical and Financial Performance | Anthem Biosciences Ltd Hits All-Time High of Rs 1008.9 as Momentum Builds Across Timeframe
-BREAKOUT,ABDL,IN_NEWS,,,"Tilaknagar, Radico to Allied Blenders: Motilal Oswal sees 17% to 44% upside in 3 spirits s | Tilaknagar Industries, Allied Blenders: Motilal Oswal Bets On Premium Liquor Boom, Initiat"
+BREAKOUT,SOBHA,IN_NEWS,,,"Trade Spotlight: How should you trade Larsen and Toubro, Hindustan Aeronautics, Mankind Ph"
+BREAKOUT,SRF,IN_NEWS,,,SRF Ltd. is Rated Sell by MarketsMOJO
+BREAKOUT,ANTHEM,IN_NEWS,,,Broad-Based Technical Strength Lifts Anthem Biosciences Ltd to 52-Week High of Rs 1041 | Strong Momentum Meets Stretched Valuations as Anthem Biosciences Ltd Reaches All-Time High
+BREAKOUT,ABDL,none,,,
 BREAKOUT,SEDEMAC,none,,,
 BREAKOUT,SPORTKING,IN_NEWS,,,"Textile Stocks Rally Today: Kitex, PDS, Indo Count, Sportking Surge"
 BREAKOUT,THELEELA,none,,,
-BREAKOUT,EIHOTEL,none,,,
-BREAKOUT,BALKRISIND,none,,,
-BREAKOUT,ACMESOLAR,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-01 Updates,"ACME Solar commissions 217 MW, signs 370 MW PPAs in November | ACME Solar commissions a further 50.01 MW of solar capacity in India"
+BREAKOUT,EIHOTEL,none,,2026-12-01 Copy of Newspaper Publication,
+BREAKOUT,BALKRISIND,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-01 General Updates,Balkrishna Industries faces ₹54.94 lakh tax demand over input credit issue
+BREAKOUT,ACMESOLAR,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-01 Updates,"ACME Solar Adds 217 MW Capacity; Shares Rise 1.75% | ACME Solar Holdings raises ₹10,697 cr for project financing in FY27"
 BREAKOUT,AGARWALEYE,none,,,
-BREAKOUT,FINEORG,none,,,
-PREBREAK,M&M,none,,,
+BREAKOUT,FINEORG,NEW_ANNOUNCEMENT,,2026-12-01 Updates,
+PREBREAK,M&M,IN_NEWS,,,"M&M shares tank 4%, turn top Sensex loser after Nov auto sales disappoint | Mahindra & Mahindra Share Price - Live NSE: M&M Stock Price & Chart"
 PREBREAK,BELRISE,none,,,
-PREBREAK,INDGN,none,,,
+PREBREAK,INDGN,none,,2026-12-01 Allotment of Securities,
 PREBREAK,GICRE,none,,,
-PREBREAK,TIMEX,none,,,
+PREBREAK,TIMEX,IN_NEWS,,,Broad-Based Technical Strength Lifts Timex Group India Ltd to 52-Week High of Rs 784.4
 PREBREAK,JKCEMENT,NEW_ANNOUNCEMENT IN_NEWS,,2026-11-30 Updates,"JK Cement (NSE:JKCEMENT) Board Meeting Outcome October 2026 | JK Cement Board Meeting on October 24, 2026: Approvals on Q2 & H1 FY27 Results, New Paint "
-PREBREAK,STARHEALTH,none,,,
+PREBREAK,STARHEALTH,IN_NEWS,,2026-12-01 Analysts/Institutional Investor Meet/Con. Call Updates,"Vijayawada: 2016 heart record cannot deny insurance claim, Vijayawada consumer panel tells"
 PREBREAK,POWERMECH,none,,,
-PULLBACK,ZYDUSLIFE,NEW_ANNOUNCEMENT IN_NEWS,,2026-11-30 Outcome of Board Meeting,Zydus Lifesciences gains 2% on inking deal to acquire Swiss-based Sintetica | Zydus Lifesciences’ US ambition faces a clearance test for saroglitazar
-PULLBACK,MPHASIS,none,,,
-PULLBACK,CUB,NEW_ANNOUNCEMENT IN_NEWS,,2026-11-29 Change in Management,"City Union Bank - FIIs pare stakes in 18 smallcaps for 4 straight quarters, but shares soa"
-PULLBACK,BANDHANBNK,IN_NEWS,,2026-11-30 Analysts/Institutional Investor Meet/Con. Call Updates,"Bulk deals: Societe Generale, Marshall Wace active in Bandhan Bank, BoB and Manappuram Fin | Bandhan Bank to host analyst meet at Antique's BFSI Conference"
-PULLBACK,CEMPRO,IN_NEWS,,,"Cemindia Projects Limited (CEMPRO.BO) Seasonal Returns Chart | Cemindia Projects - FIIs pare stakes in 18 smallcaps for 4 straight quarters, but shares s"
+PULLBACK,ZYDUSLIFE,NEW_ANNOUNCEMENT IN_NEWS,,2026-11-30 Outcome of Board Meeting,"Zydus Lifesciences to participate in DAM Capital Pharma conference | Zydus Lifesciences eyes 50% revenue from specialty products, Rs 2,110 crore Swiss acquisit"
+PULLBACK,MPHASIS,IN_NEWS,,,"Mphasis employees pay the price for weak margins | Infosys, TCS, HCL Tech, Wipro, Coforge, Mphasis, Persistent Systems shares: Target prices"
+PULLBACK,CUB,NEW_ANNOUNCEMENT,,2026-11-29 Change in Management,
+PULLBACK,BANDHANBNK,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-01 General Updates,"Bulk deals: Societe Generale, Marshall Wace active in Bandhan Bank, BoB and Manappuram Fin | Bandhan Bank (NSE:BANDHANBNK) Assigned ESG Rating of 66 for FY 2026"
+PULLBACK,CEMPRO,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-01 Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company,Cemindia Projects Faces DMRC Challenge to ₹212.54 Crore Award
 PULLBACK,SUNTV,none,,,
-PULLBACK,PATANJALI,IN_NEWS,,,Patanjali Foods declares ₹1.25 per share second interim dividend for FY27 | Patanjali Foods: Interim Dividend Record Date
+PULLBACK,PATANJALI,IN_NEWS,,,Patanjali Foods declares ₹1.25 per share second interim dividend for FY27
 PULLBACK,ZENSARTECH,none,,2026-11-29 Copy of Newspaper Publication,
-PULLBACK,NUVAMA,none,,,
+PULLBACK,NUVAMA,IN_NEWS,,2026-12-01 Analysts/Institutional Investor Meet/Con. Call Updates,Nuvama Wealth to host analyst meet in Mumbai on December 8
 PULLBACK,GPPL,none,,,
 PULLBACK,STLNETWORK,none,,,
 PULLBACK,VEDPOWER,none,,,
-PULLBACK,SSWL,IN_NEWS,,,Steel Strips Wheels Ltd is Rated Strong Buy
+PULLBACK,SSWL,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-01 Monthly Business Updates,Top Losers Today 01-Dec-2026: Steel Strips Wheels Drops 11.49% | Steel Strips Wheels Latest Results: Net turnover up 33.8% to ₹586 crore
 PULLBACK,KROSS,none,,,
 PULLBACK,WESTLIFE,none,,,
-PULLBACK,KOPRAN,IN_NEWS,,,Sarvamangal Mercantile raises stake in Kopran to 6.77% via market buy
+PULLBACK,KOPRAN,none,,,
 PULLBACK,ARFIN,none,,,
 PULLBACK,TVSSCS,none,,,
 PULLBACK,BBL,none,,,
-PULLBACK,CORONA,none,,,
+PULLBACK,CORONA,IN_NEWS,,,Buzzing Stocks: Indigo Paints jumps 6% as board to consider share buyback; Corona Remedies | Indigo Paints surges on buyback plan; Corona Remedies dips after news
 PULLBACK,HIKAL,none,,,
 PULLBACK,SMSPHARMA,none,,,
-PULLBACK,BOROLTD,IN_NEWS,,,"Borosil Renewables to host virtual investor meet on Dec 2, 2026"
+PULLBACK,BOROLTD,IN_NEWS,,,"Borosil Renewables Share Price today: price action view | Borosil Renewables to host virtual investor meet on Dec 2, 2026"
 PULLBACK,KNACK,none,,,
 PULLBACK,EASEMYTRIP,none,,,
-DIP,DCAL,IN_NEWS,,,Dishman Carbogen Amcis Share Price Today: Market Cap View
-DIP,COLPAL,none,,,
+DIP,DCAL,IN_NEWS,,,Dishman Carbogen Amcis Share Price News and Fundamentals | Dishman Carbogen Amcis Ltd Falls to 52-Week Low of Rs 106.25 as Sell-Off Deepens
+DIP,COLPAL,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-01 Shareholders meeting,COLPAL Share Price Today - Colgate Palmolive on NSE/BSE | Colgate-Palmolive (India) (COLPAL) Share Price Rises 2.16% Today
 DIP,BANKBETA,none,,,
-DIP,SHANKESH,IN_NEWS,,,SHANKESH JEWELLERS LTD Share Price
-DIP,BPCL,IN_NEWS,,,"Stocks to Watch Today, December 1, 2026: Puravankara, Bharat Petroleum, NCC, Jain Resource | Bharat Petroleum Plans INR823 Billion Debt Raise for New Refinery"
-DIP,KOTAKBANK,NEW_ANNOUNCEMENT IN_NEWS,,2026-11-30 General Updates,"Kotak Mahindra Mutual Fund lifts Jammu & Kashmir Bank stake to 5.2327% | Kotak Mahindra Bank rises Monday, outperforms market"
-DIP,MINDACORP,IN_NEWS,,,Amit Srivastava Appointed Chief Executive Officer – SSD & ASEAN Business at Minda Corporat
+DIP,SHANKESH,IN_NEWS,,,SHANKESH JEWELLERS LTD Share Price | SHANKESH Share Price Today - SHANKESH JEWELLERS LTD Stock Price Live NSE/BSE
+DIP,BPCL,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-01 Change in Management,BPCL dips 2% on ₹1.27-trn refinery project: What does it mean for PSU firm? | Bharat Petroleum ED Pankaj Kumar superannuates on Nov 30
+DIP,KOTAKBANK,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-01 General Updates,Kotak Mahindra Bank pays ₹114.45 crore interest on senior unsecured bonds | Broad-Based Technical Strength Lifts Kotak Mahindra Bank Ltd to 52-Week High of Rs 521.7
+DIP,MINDACORP,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-01 Credit Rating- New,Minda Corporation ESG Rating 69 FY2026-27 NSE:MINDACORP | Minda Corporation (NSE:MINDACORP) Receives Independent ESG Score of 69 for FY2026-27
 DIP,ASHOKA,none,,,
-DIP,PRIVISCL,none,,,
+DIP,PRIVISCL,IN_NEWS,,,Privi Speciality Chemicals (PRIVISCL) Share Price near 52-week high as stock trades at Rs  | Privi Speciality Chemicals: The Next Growth Phase Depends on Specialty Molecules
 DIP,MANOMAY,IN_NEWS,,,Manomay Tex India to invest INR 486 million in a 13.20 MW solar plant in Rajasthan
-DIP,CIPLA,IN_NEWS,,,Cipla Share Price Highlights: Cipla Stock Price History | Cipla stock gets U.S. FDA approval for generic Flovent HFA
+DIP,CIPLA,IN_NEWS,,,Cipla stock gets U.S. FDA approval for generic Flovent HFA
 DIP,GODREJIND,none,,,
 LOCKED,PASHUPATI,none,,,
 LOCKED,AURUM,none,,,

@@ -1,73 +1,66 @@
 setup,symbol,flags,next_event,last_announcement,headlines
-BREAKOUT,HAL,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-01 General Updates,Hindustan Aeronautics share price surges 10% in 2 days; hits over 2-yr high | HAL CMD Kota Ravi takes additional charge of ER&D director
-BREAKOUT,ANGELONE,IN_NEWS,,,Angel One Share Price - Live NSE: ANGELONE Stock Price & Chart
-BREAKOUT,SUNPHARMA,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-01 Resignation of Director/KMP/SMP,Sun Pharmaceutical Industries Ltd is Rated Sell | Sun Pharmaceutical Industries announces resignation of senior executive Mr. S. Damodharan
-BREAKOUT,MANKIND,IN_NEWS,,,"Trade Spotlight: How should you trade Larsen and Toubro, Hindustan Aeronautics, Mankind Ph | Mankind Pharma proposed wellness beverage partnership"
-BREAKOUT,PHOENIXLTD,IN_NEWS,,,"Phoenix Mills plans 18-month transformation of Kurla office district | Phoenix Mills Ltd Spikes 6.15%, BSE 500 Realty index Rises 2.27%"
-BREAKOUT,SBILIFE,none,,,
-BREAKOUT,OBEROIRLTY,NEW_ANNOUNCEMENT IN_NEWS,,2026-11-30 Resignation of Director/KMP/SMP,"Divis Lab, ICICI Bk, Oberoi Realty shares: Top 3 stocks to buy on 1 Dec; check expected re | Oberoi Realty Limited Announces Resignation of Chintan Sanghavi as Senior Executive Vice P"
-BREAKOUT,IGIL,NEW_ANNOUNCEMENT,,2026-11-30 Updates,
-BREAKOUT,GLAND,IN_NEWS,,2026-12-01 Analysts/Institutional Investor Meet/Con. Call Updates,Gland Pharma Ltd. 52 Week High Streak: What It Shows Now | Gland Pharma to Host Investor Meeting with North Rock Capital on December 4
-BREAKOUT,SANSERA,none,,,
-BREAKOUT,TIMETECHNO,none,,,
-BREAKOUT,MOMSBELIEF,IN_NEWS,,,Rays Of Belief Ltd. 52 Week High Streak and Sector View | Rays of Sunshine Gala raises vital funds for seriously ill children
-BREAKOUT,LTTS,none,,,
-BREAKOUT,SOBHA,IN_NEWS,,,"Trade Spotlight: How should you trade Larsen and Toubro, Hindustan Aeronautics, Mankind Ph"
-BREAKOUT,SRF,IN_NEWS,,,SRF Ltd. is Rated Sell by MarketsMOJO
-BREAKOUT,ANTHEM,IN_NEWS,,,Broad-Based Technical Strength Lifts Anthem Biosciences Ltd to 52-Week High of Rs 1041 | Strong Momentum Meets Stretched Valuations as Anthem Biosciences Ltd Reaches All-Time High
+BREAKOUT,HEGAM,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-01 Press Release,"HEG Advanced Materials zooms 15%, hits new high; here's why | HEG Advanced Materials shares hit 20% upper circuit, gains 49% in 2026: What's brewing beh"
+BREAKOUT,HAL,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-01 General Updates,"Hindustan Aeronautics share price surges 10% in 2 days; hits over 2-yr high | HAL Stock Price Hits Fresh 52-Week High of ₹5,430.50 Amid Defence Order Prospects and Manu"
+BREAKOUT,CUPID,IN_NEWS,,,"Cupid Share Price Rallies 405% as FIIs Raise Stake to 4.69% in September 2026 Quarter | Cupid Share Price: Gains 2% intraday, surges nearly 300% in 2026"
+BREAKOUT,TATACHEM,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-01 Credit Rating,"Tata group stocks rally: Tata Chemicals, Tata Investment surge up to 10% | Why Tata Chemicals Share Price Is Rising"
+BREAKOUT,JYOTICNC,IN_NEWS,,,"Stock to buy today: Jyoti CNC Automation (₹1,132) – BUY | JYOTICNC: Capacity Still Anchors The Story, Fair Value Edges Higher"
+BREAKOUT,SBC,IN_NEWS,,,SBC Exports Ltd is Rated Buy by MarketsMOJO
+BREAKOUT,SHYAMMETL,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-01 General Updates,"Shyam Metalics & Energy Ltd Hits All-Time High of Rs 1,381.40 as Momentum Builds Across Ti | Shyam Metalics and Energy announces ESG rating of 58"
 BREAKOUT,ABDL,none,,,
-BREAKOUT,SEDEMAC,none,,,
-BREAKOUT,SPORTKING,IN_NEWS,,,"Textile Stocks Rally Today: Kitex, PDS, Indo Count, Sportking Surge"
-BREAKOUT,THELEELA,none,,,
 BREAKOUT,EIHOTEL,none,,2026-12-01 Copy of Newspaper Publication,
-BREAKOUT,BALKRISIND,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-01 General Updates,Balkrishna Industries faces ₹54.94 lakh tax demand over input credit issue
-BREAKOUT,ACMESOLAR,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-01 Updates,"ACME Solar Adds 217 MW Capacity; Shares Rise 1.75% | ACME Solar Holdings raises ₹10,697 cr for project financing in FY27"
-BREAKOUT,AGARWALEYE,none,,,
-BREAKOUT,FINEORG,NEW_ANNOUNCEMENT,,2026-12-01 Updates,
-PREBREAK,M&M,IN_NEWS,,,"M&M shares tank 4%, turn top Sensex loser after Nov auto sales disappoint | Mahindra & Mahindra Share Price - Live NSE: M&M Stock Price & Chart"
-PREBREAK,BELRISE,none,,,
+BREAKOUT,KRISHNADEF,IN_NEWS,,,Krishna Defence & Allied Industries Ltd is Rated Buy | Strong Momentum Meets Stretched Valuations as Krishna Defence & Allied Industries Ltd Reac
+BREAKOUT,AEGISVOPAK,none,,,
+BREAKOUT,SUBEXLTD,none,,,
+BREAKOUT,KITEX,NEW_ANNOUNCEMENT IN_NEWS,,2026-11-30 Spurt in Volume,Kitex Garments Explains Share Volume Spurt Citing 80% US Export Reliance And Tariff Impact
+BREAKOUT,WOCKPHARMA,IN_NEWS,,,Wockhardt Ltd. Share Price Rise Streak: Price Action Check | Pharma Stocks Today: Wockhardt Gains 5.72% on Dec 1
+BREAKOUT,SYNCOMF,IN_NEWS,,,Syncom Formulations (India) Ltd is Rated Buy | Broad-Based Technical Strength Lifts Syncom Formulations (India) Ltd to 52-Week High of Rs
+BREAKOUT,GMMPFAUDLR,none,,,
+BREAKOUT,ZENTEC,IN_NEWS,,,Zen Technologies Ltd Upgraded to Buy on Strong Financial and Technical Momentum | Zen Technologies Ltd Technical Momentum Shifts Signal Bullish Outlook
+BREAKOUT,SHARDAMOTR,IN_NEWS,,,Sharda Motor Industries Ltd Surges 7.11% to Day's High of... | Broad-Based Technical Strength Lifts Sharda Motor Industries Ltd to 52-Week High of Rs 109
+PREBREAK,IDFCFIRSTB,EVENT_7D IN_NEWS,2026-12-04 Fund Raising,,"Top stocks to watch today: Tata Steel, APL Apollo Tubes, Emcure Pharma, Paytm, IDFC First  | IDFC First Bank board to meet Dec 4 on fund raising via securities"
+PREBREAK,AARTIPHARM,none,,,
 PREBREAK,INDGN,none,,2026-12-01 Allotment of Securities,
-PREBREAK,GICRE,none,,,
-PREBREAK,TIMEX,IN_NEWS,,,Broad-Based Technical Strength Lifts Timex Group India Ltd to 52-Week High of Rs 784.4
-PREBREAK,JKCEMENT,NEW_ANNOUNCEMENT IN_NEWS,,2026-11-30 Updates,"JK Cement (NSE:JKCEMENT) Board Meeting Outcome October 2026 | JK Cement Board Meeting on October 24, 2026: Approvals on Q2 & H1 FY27 Results, New Paint "
-PREBREAK,STARHEALTH,IN_NEWS,,2026-12-01 Analysts/Institutional Investor Meet/Con. Call Updates,"Vijayawada: 2016 heart record cannot deny insurance claim, Vijayawada consumer panel tells"
+PREBREAK,PRIVISCL,IN_NEWS,,,Privi Speciality Chemicals (PRIVISCL) Share Price near 52-week high as stock trades at Rs  | Privi Speciality Chemicals: The Next Growth Phase Depends on Specialty Molecules
+PREBREAK,JKCEMENT,NEW_ANNOUNCEMENT IN_NEWS,,2026-11-30 Updates,"J.K. Cement Limited (NSE:JKCEMENT) Q2 FY27 Results: Revenue ₹3,733.42 Crore"
+PREBREAK,JKTYRE,IN_NEWS,,2026-12-01 Copy of Newspaper Publication,JK Tyre & Industries Ltd is Rated Sell | JK Tyre Enters Lifestyle Merchandising With Limited-edition Sneaker Collaboration With Lud
+PREBREAK,ELECON,none,,2026-11-30 Analysts/Institutional Investor Meet/Con. Call Updates,
 PREBREAK,POWERMECH,none,,,
-PULLBACK,ZYDUSLIFE,NEW_ANNOUNCEMENT IN_NEWS,,2026-11-30 Outcome of Board Meeting,"Zydus Lifesciences to participate in DAM Capital Pharma conference | Zydus Lifesciences eyes 50% revenue from specialty products, Rs 2,110 crore Swiss acquisit"
+PULLBACK,ADANIPORTS,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-02 Monthly Business Updates,"Adani Ports SEZ Share Price Highlights: Adani Ports SEZ Stock Price History | Best Gautam Adani stock to buy: Adani Green Energy, Adani Power to Adani Ports — which is "
+PULLBACK,HEROMOTOCO,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-01 Credit Rating- Revision,"Buzzing Stocks: Wipro, Reliance, PSP Projects, Bajaj Electricals, Hero MotoCorp, TCP, Mahi | Hero MotoCorp Shares Slide 3% Ahead of November Sales Data"
+PULLBACK,BAJAJFINSV,IN_NEWS,,,Bajaj Finserv Share Price Highlights: Bajaj Finserv Stock Price History
+PULLBACK,CUB,none,,,
+PULLBACK,TATACAP,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-01 General Updates,Tata Capital takes cautious approach to gold loans amid bullion price slump | Tata Capital gets RBI green light to buy 88.6% stake in Yogakshemam Loans
 PULLBACK,MPHASIS,IN_NEWS,,,"Mphasis employees pay the price for weak margins | Infosys, TCS, HCL Tech, Wipro, Coforge, Mphasis, Persistent Systems shares: Target prices"
-PULLBACK,CUB,NEW_ANNOUNCEMENT,,2026-11-29 Change in Management,
-PULLBACK,BANDHANBNK,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-01 General Updates,"Bulk deals: Societe Generale, Marshall Wace active in Bandhan Bank, BoB and Manappuram Fin | Bandhan Bank (NSE:BANDHANBNK) Assigned ESG Rating of 66 for FY 2026"
-PULLBACK,CEMPRO,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-01 Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company,Cemindia Projects Faces DMRC Challenge to ₹212.54 Crore Award
-PULLBACK,SUNTV,none,,,
-PULLBACK,PATANJALI,IN_NEWS,,,Patanjali Foods declares ₹1.25 per share second interim dividend for FY27
-PULLBACK,ZENSARTECH,none,,2026-11-29 Copy of Newspaper Publication,
-PULLBACK,NUVAMA,IN_NEWS,,2026-12-01 Analysts/Institutional Investor Meet/Con. Call Updates,Nuvama Wealth to host analyst meet in Mumbai on December 8
-PULLBACK,GPPL,none,,,
-PULLBACK,STLNETWORK,none,,,
-PULLBACK,VEDPOWER,none,,,
-PULLBACK,SSWL,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-01 Monthly Business Updates,Top Losers Today 01-Dec-2026: Steel Strips Wheels Drops 11.49% | Steel Strips Wheels Latest Results: Net turnover up 33.8% to ₹586 crore
+PULLBACK,ONESOURCE,none,,,
+PULLBACK,SAGILITY,IN_NEWS,,,Sagility India Share Price Fall Streak: Key Update | SAGILITY LIMITED Option Chain
+PULLBACK,ASTERDM,IN_NEWS,,,Aster DM Healthcare Share Price: Price Fall and Valuation
+PULLBACK,ROLEXRINGS,none,,,
+PULLBACK,ALIVUS,none,,,
+PULLBACK,GABRIEL,IN_NEWS,,,Phoenix Children's helps 11-year-old Gabriel find hope after years of seizures | Observer-Dispatch Events - Gabriel: A New Musical
+PULLBACK,MARINE,NEW_ANNOUNCEMENT,,2026-11-30 Awarding of order(s)/contract(s),
+PULLBACK,SAREGAMA,IN_NEWS,,,Saregama India Ltd is Rated Buy
 PULLBACK,KROSS,none,,,
-PULLBACK,WESTLIFE,none,,,
-PULLBACK,KOPRAN,none,,,
-PULLBACK,ARFIN,none,,,
-PULLBACK,TVSSCS,none,,,
-PULLBACK,BBL,none,,,
-PULLBACK,CORONA,IN_NEWS,,,Buzzing Stocks: Indigo Paints jumps 6% as board to consider share buyback; Corona Remedies | Indigo Paints surges on buyback plan; Corona Remedies dips after news
-PULLBACK,HIKAL,none,,,
-PULLBACK,SMSPHARMA,none,,,
-PULLBACK,BOROLTD,IN_NEWS,,,"Borosil Renewables Share Price today: price action view | Borosil Renewables to host virtual investor meet on Dec 2, 2026"
-PULLBACK,KNACK,none,,,
+PULLBACK,BECTORFOOD,none,,,
+PULLBACK,JAGRAN,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-01 Change in Director(s),"Jagran Prakashan: SC settles JMNIPL dispute, sets aside NCLAT order | Jagran Prakashan: Supreme Court Sets Aside NCLAT Order"
+PULLBACK,KRBL,none,,,
+PULLBACK,KSHINTL,IN_NEWS,,,KSH International Ltd Upgraded to Buy on Strong Financial and Technical Performance
+PULLBACK,TIPSMUSIC,none,,,
+PULLBACK,IXIGO,none,,,
+PULLBACK,KANSAINER,NEW_ANNOUNCEMENT,,2026-11-30 General Updates,
 PULLBACK,EASEMYTRIP,none,,,
-DIP,DCAL,IN_NEWS,,,Dishman Carbogen Amcis Share Price News and Fundamentals | Dishman Carbogen Amcis Ltd Falls to 52-Week Low of Rs 106.25 as Sell-Off Deepens
-DIP,COLPAL,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-01 Shareholders meeting,COLPAL Share Price Today - Colgate Palmolive on NSE/BSE | Colgate-Palmolive (India) (COLPAL) Share Price Rises 2.16% Today
-DIP,BANKBETA,none,,,
-DIP,SHANKESH,IN_NEWS,,,SHANKESH JEWELLERS LTD Share Price | SHANKESH Share Price Today - SHANKESH JEWELLERS LTD Stock Price Live NSE/BSE
-DIP,BPCL,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-01 Change in Management,BPCL dips 2% on ₹1.27-trn refinery project: What does it mean for PSU firm? | Bharat Petroleum ED Pankaj Kumar superannuates on Nov 30
-DIP,KOTAKBANK,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-01 General Updates,Kotak Mahindra Bank pays ₹114.45 crore interest on senior unsecured bonds | Broad-Based Technical Strength Lifts Kotak Mahindra Bank Ltd to 52-Week High of Rs 521.7
-DIP,MINDACORP,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-01 Credit Rating- New,Minda Corporation ESG Rating 69 FY2026-27 NSE:MINDACORP | Minda Corporation (NSE:MINDACORP) Receives Independent ESG Score of 69 for FY2026-27
-DIP,ASHOKA,none,,,
-DIP,PRIVISCL,IN_NEWS,,,Privi Speciality Chemicals (PRIVISCL) Share Price near 52-week high as stock trades at Rs  | Privi Speciality Chemicals: The Next Growth Phase Depends on Specialty Molecules
-DIP,MANOMAY,IN_NEWS,,,Manomay Tex India to invest INR 486 million in a 13.20 MW solar plant in Rajasthan
-DIP,CIPLA,IN_NEWS,,,Cipla stock gets U.S. FDA approval for generic Flovent HFA
-DIP,GODREJIND,none,,,
+PULLBACK,PRINCEPIPE,none,,,
+PULLBACK,KNACK,IN_NEWS,,,Knack Packaging Ltd. Share Price Today - Knack Packaging Ltd. Stock Price Live NSE/BSE
+DIP,SMT,IN_NEWS,,,"Sahajanand Medical Technologies Ltd Share Price Today,, SMT Share Price NSE, BSE"
+DIP,GRMOVER,none,,,
+DIP,SSWL,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-01 Monthly Business Updates,Top Losers Today 01-Dec-2026: Steel Strips Wheels Drops 11.49% | Steel Strips Wheels Latest Results: Net turnover up 33.8% to ₹586 crore
+DIP,FREDUN,none,,,
+DIP,CROMPTON,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-01 Press Release,Crompton Greaves Consumer Electricals launches Super Premium Fans with IoT features | Crompton Greaves launches Star Aura and Nova Pro COB downlighters
+DIP,DABUR,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-01 General Updates,Dabur Takes Direct Control of Sesa Care Bangladesh: Can Small Bolt-Ons Lift a 22% Stock Sl | Dabur India acquires Sesa Care Bangladesh as subsidiary via merger
+DIP,IONEXCHANG,none,,,
+DIP,CHALET,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-01 General Updates,"Chalet Hotels vs ITDC Share: Which Is Better? P/E, ROE, Q2 | Chalet Hotels' stake in Pro-zeal Green Power Fourteen reduced to 10.59%"
+DIP,M&MFIN,none,,,
+DIP,IGL,none,,,
+DIP,ITI,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-01 Credit Rating,ITI Limited (NSE:ITI) ICRA Credit Rating Reaffirmed 2026 | Todd Kreter ITI insider trades and holdings
+DIP,JAYBARMARU,none,,,
 LOCKED,PASHUPATI,none,,,
 LOCKED,AURUM,none,,,

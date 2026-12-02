@@ -1,0 +1,24 @@
+days analysed 576 2024-08-01 -> 2026-11-30
+
+=== A. Resistance (call wall) vs aas-paas ke strikes ===
+CALL wall (resistance)
+  touch  rate  wall   : 14.1% (+-2.8, 81/576)
+  touch  rate  control: 11.9% (+-1.3, 266/2227)
+  reject | touch wall   : 39.5% (+-10.6, 32/81)
+  reject | touch control: 41.0% (+-5.9, 109/266)
+PUT wall (support)
+  touch  rate  wall   : 21.0% (+-3.3, 121/576)
+  touch  rate  control: 17.8% (+-1.6, 379/2132)
+  reject | touch wall   : 32.2% (+-8.3, 39/121)
+  reject | touch control: 38.5% (+-4.9, 146/379)
+
+=== B. PCR (nearest expiry OI) vs agla din ka return ===
+  low PCR (call-heavy)   PCR 0.38-0.74  n=192  avg ret -0.037% (se 0.063)  up-days 46%
+  mid PCR                PCR 0.75-0.97  n=192  avg ret -0.025% (se 0.061)  up-days 46%
+  high PCR (put-heavy)   PCR 0.97-1.74  n=192  avg ret +0.091% (se 0.060)  up-days 58%
+  all days avg +0.010%  up-days 50%
+
+=== C. Spot kis wall ke paas (put wall paas = bullish idea) vs agla din ===
+  put wall ke paas   pos 0.00-0.37 n=192 avg ret -0.026% (se 0.061) up-days 46%
+  beech              pos 0.37-0.56 n=192 avg ret +0.061% (se 0.062) up-days 54%
+  call wall ke paas  pos 0.56-1.00 n=192 avg ret -0.007% (se 0.061) up-days 50%

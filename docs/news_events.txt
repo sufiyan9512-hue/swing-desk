@@ -1,4 +1,4 @@
-NEWS/EVENTS CHECK 2026-12-02 09:16 IST
+NEWS/EVENTS CHECK 2026-12-02 18:08 IST
 screen data date: 2026-12-01 | candidates: 51
 NSE event calendar FAIL: HTTP Error 403: Forbidden
 NSE event calendar (symbol-wise): OK for 65 symbols
@@ -11,60 +11,53 @@ RSS Business Standard: OK, 35 items
 RSS Moneycontrol: OK, 15 items
 RSS Moneycontrol: OK, 4 items
 RSS Mint: OK, 35 items
-Google News: 72 of 72 symbols, 164 headlines
-PDF saar: 0 naye bane, 31 nahi bane, 0 pehle ke reuse (AI key: nahi)
-announcements.json: 23 symbols with announcements in last 3 days
-HEGAM        BREAKOUT   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-01 Press Release | HEG Advanced Materials zooms 15%, hits new high; here's why | HEG Advanced Materials shares hit 20% upper circuit, gains 49% in 2026: What's brewing beh
-HAL          BREAKOUT   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-01 General Updates | Hindustan Aeronautics share price surges 10% in 2 days; hits over 2-yr high | HAL Stock Price Hits Fresh 52-Week High of ₹5,430.50 Amid Defence Order Prospects and Manu
-CUPID        BREAKOUT   IN_NEWS                            |  |  | Cupid Share Price Rallies 405% as FIIs Raise Stake to 4.69% in September 2026 Quarter | Cupid Share Price: Gains 2% intraday, surges nearly 300% in 2026
-TATACHEM     BREAKOUT   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-01 Credit Rating | Tata group stocks rally: Tata Chemicals, Tata Investment surge up to 10% | Why Tata Chemicals Share Price Is Rising
-JYOTICNC     BREAKOUT   IN_NEWS                            |  |  | Stock to buy today: Jyoti CNC Automation (₹1,132) – BUY | JYOTICNC: Capacity Still Anchors The Story, Fair Value Edges Higher
-SBC          BREAKOUT   IN_NEWS                            |  |  | SBC Exports Ltd is Rated Buy by MarketsMOJO
-SHYAMMETL    BREAKOUT   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-01 General Updates | Shyam Metalics & Energy Ltd Hits All-Time High of Rs 1,381.40 as Momentum Builds Across Ti | Shyam Metalics and Energy announces ESG rating of 58
-KRISHNADEF   BREAKOUT   IN_NEWS                            |  |  | Krishna Defence & Allied Industries Ltd is Rated Buy | Strong Momentum Meets Stretched Valuations as Krishna Defence & Allied Industries Ltd Reac
-KITEX        BREAKOUT   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-11-30 Spurt in Volume | Kitex Garments Explains Share Volume Spurt Citing 80% US Export Reliance And Tariff Impact
-WOCKPHARMA   BREAKOUT   IN_NEWS                            |  |  | Wockhardt Ltd. Share Price Rise Streak: Price Action Check | Pharma Stocks Today: Wockhardt Gains 5.72% on Dec 1
-SYNCOMF      BREAKOUT   IN_NEWS                            |  |  | Syncom Formulations (India) Ltd is Rated Buy | Broad-Based Technical Strength Lifts Syncom Formulations (India) Ltd to 52-Week High of Rs
-ZENTEC       BREAKOUT   IN_NEWS                            |  |  | Zen Technologies Ltd Upgraded to Buy on Strong Financial and Technical Momentum | Zen Technologies Ltd Technical Momentum Shifts Signal Bullish Outlook
-SHARDAMOTR   BREAKOUT   IN_NEWS                            |  |  | Sharda Motor Industries Ltd Surges 7.11% to Day's High of... | Broad-Based Technical Strength Lifts Sharda Motor Industries Ltd to 52-Week High of Rs 109
-IDFCFIRSTB   PREBREAK   EVENT_7D IN_NEWS                   | 2026-12-04 Fund Raising |  | Top stocks to watch today: Tata Steel, APL Apollo Tubes, Emcure Pharma, Paytm, IDFC First  | IDFC First Bank board to meet Dec 4 on fund raising via securities
-PRIVISCL     PREBREAK   IN_NEWS                            |  |  | Privi Speciality Chemicals (PRIVISCL) Share Price near 52-week high as stock trades at Rs  | Privi Speciality Chemicals: The Next Growth Phase Depends on Specialty Molecules
-JKCEMENT     PREBREAK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-11-30 Updates | J.K. Cement Limited (NSE:JKCEMENT) Q2 FY27 Results: Revenue ₹3,733.42 Crore
-JKTYRE       PREBREAK   IN_NEWS                            |  | 2026-12-01 Copy of Newspaper Publication | JK Tyre & Industries Ltd is Rated Sell | JK Tyre Enters Lifestyle Merchandising With Limited-edition Sneaker Collaboration With Lud
-ADANIPORTS   PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-02 Monthly Business Updates | Adani Ports SEZ Share Price Highlights: Adani Ports SEZ Stock Price History | Best Gautam Adani stock to buy: Adani Green Energy, Adani Power to Adani Ports — which is 
-HEROMOTOCO   PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-01 Credit Rating- Revision | Buzzing Stocks: Wipro, Reliance, PSP Projects, Bajaj Electricals, Hero MotoCorp, TCP, Mahi | Hero MotoCorp Shares Slide 3% Ahead of November Sales Data
-BAJAJFINSV   PULLBACK   IN_NEWS                            |  |  | Bajaj Finserv Share Price Highlights: Bajaj Finserv Stock Price History
-TATACAP      PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-01 General Updates | Tata Capital takes cautious approach to gold loans amid bullion price slump | Tata Capital gets RBI green light to buy 88.6% stake in Yogakshemam Loans
-MPHASIS      PULLBACK   IN_NEWS                            |  |  | Mphasis employees pay the price for weak margins | Infosys, TCS, HCL Tech, Wipro, Coforge, Mphasis, Persistent Systems shares: Target prices
-SAGILITY     PULLBACK   IN_NEWS                            |  |  | Sagility India Share Price Fall Streak: Key Update | SAGILITY LIMITED Option Chain
-ASTERDM      PULLBACK   IN_NEWS                            |  |  | Aster DM Healthcare Share Price: Price Fall and Valuation
-GABRIEL      PULLBACK   IN_NEWS                            |  |  | Phoenix Children's helps 11-year-old Gabriel find hope after years of seizures | Observer-Dispatch Events - Gabriel: A New Musical
-MARINE       PULLBACK   NEW_ANNOUNCEMENT                   |  | 2026-11-30 Awarding of order(s)/contract(s) | 
-SAREGAMA     PULLBACK   IN_NEWS                            |  |  | Saregama India Ltd is Rated Buy
-JAGRAN       PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-01 Change in Director(s) | Jagran Prakashan: SC settles JMNIPL dispute, sets aside NCLAT order | Jagran Prakashan: Supreme Court Sets Aside NCLAT Order
-KSHINTL      PULLBACK   IN_NEWS                            |  |  | KSH International Ltd Upgraded to Buy on Strong Financial and Technical Performance
+Google News FAIL (JKCEMENT): HTTP Error 429: Too Many Requests
+Google News: 71 of 72 symbols, 161 headlines
+PDF saar: 0 naye bane, 34 nahi bane, 0 pehle ke reuse (AI key: nahi)
+announcements.json: 25 symbols with announcements in last 3 days
+HEGAM        BREAKOUT   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-01 Press Release | HEG Share Price - Live NSE: HEGAM Stock Price & Chart
+HAL          BREAKOUT   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-01 General Updates | HAL, SAIL among 10 PSU stocks that saw biggest rise in govt holding in Q2. How many do you
+TATACHEM     BREAKOUT   NEW_ANNOUNCEMENT                   |  | 2026-12-01 Credit Rating | 
+JYOTICNC     BREAKOUT   IN_NEWS                            |  |  | Jyoti CNC Automation 52 Week High Streak: Key Takeaways | Stock to buy today: Jyoti CNC Automation (₹1,132) – BUY
+SHYAMMETL    BREAKOUT   NEW_ANNOUNCEMENT                   |  | 2026-12-01 General Updates | 
+AEGISVOPAK   BREAKOUT   IN_NEWS                            |  | 2026-12-02 Shareholders meeting | Aegis Vopak seeks shareholder nod for ₹3,000 crore related party loans
+KITEX        BREAKOUT   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-02 Spurt in Volume | Kitex Garments NSE:KITEX Volume Surge Clarification Dec 2026
+WOCKPHARMA   BREAKOUT   IN_NEWS                            |  |  | Wockhardt Ltd. Share Price Near 52-Week High, Valuation
+SYNCOMF      BREAKOUT   IN_NEWS                            |  |  | Strong Momentum Meets Stretched Valuations as Syncom Formulations Reaches All-Time High | Broad-Based Technical Strength Lifts Syncom Formulations (India) Ltd to 52-Week High of Rs
+GMMPFAUDLR   BREAKOUT   IN_NEWS                            |  |  | GMM Pfaudler Ltd. Share Price Rise Streak After 6.08% Gain
+IDFCFIRSTB   PREBREAK   EVENT_7D IN_NEWS                   | 2026-12-04 Fund Raising |  | Top stocks to watch today: Tata Steel, APL Apollo Tubes, Emcure Pharma, Paytm, IDFC First  | IDFC First Bank Board Meets Dec 4 on a Fundraise. Sources Say Rs 6,000-7,000 Crore Is Like
+JKCEMENT     PREBREAK   NEW_ANNOUNCEMENT                   |  | 2026-11-30 Updates | 
+ADANIPORTS   PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-02 Monthly Business Updates | Adani Ports SEZ Share Price Live Updates: Adani Ports SEZ Bonus Updates | Adani Ports SEZ Share Price Highlights: Adani Ports SEZ Stock Price History
+HEROMOTOCO   PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-01 Credit Rating- Revision | Buzzing Stocks: Wipro, Reliance, PSP Projects, Bajaj Electricals, Hero MotoCorp, TCP, Mahi | Hero MotoCorp Crosses 1 Million in Festive Retail Sales as November Registrations Rise 33%
+CUB          PULLBACK   IN_NEWS                            |  |  | Small-Cap Stocks To Buy: Minda Corporation, Kalpataru Projects, City Union Bank Among Top 
+TATACAP      PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-01 General Updates | Tata Capital takes cautious approach to gold loans amid bullion price slump | Tata Capital turns cautious on gold loan push months after acquiring Yagakshemam Loans
+SAGILITY     PULLBACK   IN_NEWS                            |  |  | SAGILITY LIMITED Option Chain
+GABRIEL      PULLBACK   IN_NEWS                            |  |  | Gabriel Landeskog, Avs pull away from Bruins to run win streak to 5 | Roth Canada Expands Metals & Mining Research with Appointment of Gabriel Gonzalez in Toron
+MARINE       PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-02 Bagging/Receiving of orders/contracts | Marine Electricals Secures ₹83.97 Crore Electrical System Orders; Shares Rise 4.29% | Marine Electricals MARINE: Rs 83.97 Crore Order Win Dec 2026
+JAGRAN       PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-02 General Updates | Jagran Prakashan Ltd. Discloses Supreme Court Promoter Settlement | Jagran Prakashan: SC settles JMNIPL dispute, sets aside NCLAT order
+KSHINTL      PULLBACK   IN_NEWS                            |  |  | KSH International Ltd Technical Momentum Shifts Amid Strong Year-to-Date Gains | KSH International Ltd Upgraded to Buy on Strong Financial and Technical Performance
 KANSAINER    PULLBACK   NEW_ANNOUNCEMENT                   |  | 2026-11-30 General Updates | 
-KNACK        PULLBACK   IN_NEWS                            |  |  | Knack Packaging Ltd. Share Price Today - Knack Packaging Ltd. Stock Price Live NSE/BSE
-SMT          DIP        IN_NEWS                            |  |  | Sahajanand Medical Technologies Ltd Share Price Today,, SMT Share Price NSE, BSE
-SSWL         DIP        NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-01 Monthly Business Updates | Top Losers Today 01-Dec-2026: Steel Strips Wheels Drops 11.49% | Steel Strips Wheels Latest Results: Net turnover up 33.8% to ₹586 crore
-CROMPTON     DIP        NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-01 Press Release | Crompton Greaves Consumer Electricals launches Super Premium Fans with IoT features | Crompton Greaves launches Star Aura and Nova Pro COB downlighters
-DABUR        DIP        NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-01 General Updates | Dabur Takes Direct Control of Sesa Care Bangladesh: Can Small Bolt-Ons Lift a 22% Stock Sl | Dabur India acquires Sesa Care Bangladesh as subsidiary via merger
-CHALET       DIP        NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-01 General Updates | Chalet Hotels vs ITDC Share: Which Is Better? P/E, ROE, Q2 | Chalet Hotels' stake in Pro-zeal Green Power Fourteen reduced to 10.59%
-ITI          DIP        NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-01 Credit Rating | ITI Limited (NSE:ITI) ICRA Credit Rating Reaffirmed 2026 | Todd Kreter ITI insider trades and holdings
-Symbols with no flags: 28. Top market headlines:
-  [ET Markets] Gold, silver slip as dollar strengthens, Fed rate hike bets rise: Gold Silver Rates Live Updates
+KNACK        PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-02 General Updates | Knack Packaging begins construction of new manufacturing facility in Gujarat
+SSWL         DIP        NEW_ANNOUNCEMENT                   |  | 2026-12-01 Monthly Business Updates | 
+CROMPTON     DIP        NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-01 Press Release | Crompton Greaves Consumer Electricals Limited (NSE:CROMPTON) Expands COB Lighting Range | Crompton Greaves Consumer Electricals launches Super Premium Fans with IoT features
+DABUR        DIP        NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-01 General Updates | Dabur India gains full control of Bangladesh unit
+IONEXCHANG   DIP        IN_NEWS                            |  |  | Inorganic Ion Exchange Materials Market in Australia: Size, Trends and Forecast to 2035
+CHALET       DIP        NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-01 General Updates | Chalet Hotels plans 50% boost to workforce by 2030 in India expansion: CEO | Chalet Hotels plans 50% boost to workforce by 2030 in India expansion, CEO says
+ITI          DIP        NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-02 Press Release | ITI Share Price Today - ITI on NSE/BSE | ITI Limited wins Rs 284.93 crore KPTCL infrastructure order
+Symbols with no flags: 36. Top market headlines:
+  [ET Markets] Warren Buffett’s biggest investing mistakes and a winning contrarian bet
+  [ET Markets] Kaynes Technology among 5 stocks hitting 52-week low; shares slipped up to 16% in a month
+  [ET Markets] Aditya Birla Sun Life AMC and Apollo Tyres among 15 smallcap stocks down over 20% from their 52-week high
+  [ET Markets] L&amp;T Share Price Live Updates: L&amp;T Bonus Updates
+  [ET Markets] Power Grid Share Price Live Updates: Power Grid Bonus Updates
+  [ET Markets] HAL, SAIL among 10 PSU stocks that saw biggest rise in govt holding in Q2. How many do you own?
+  [ET Markets] Swiggy among 4 Nifty500 stocks flashing RSI Trending Up signals
+  [ET Markets] 4 Nifty200 stocks show White Marubozu pattern
+  [ET Markets] Gold, silver gain up to 0.5% on MCX despite stronger US dollar, Red rate hike bets: Gold Silver Rates Live Upd
+  [ET Markets] Adani Ports SEZ Share Price Live Updates: Adani Ports SEZ Bonus Updates
   [ET Markets] December opens with a market correction, some lock in November gains
-  [ET Markets] Stock Market Live Updates: Sensex drops over 400 pts in pre-open session, Nifty below 25,850
+  [ET Markets] Stock Market Highlights: Sensex sinks 852 pts, Nifty ends below 25,700; IndiGo, BSE drop 3% each
   [ET Markets] Market Trading Guide: Castrol India, Signature Global among 4 stocks to buy for Wednesday
   [ET Markets] Sebi extends technology governance, cybersecurity framework to MII subsidiaries from April 2027
   [ET Markets] Transparent margin models crucial for market participants to plan liquidity: SEBI Chairman
-  [ET Markets] Varun Beverages settles disclosure violation case with Sebi; pays Rs 22 lakh
-  [ET Markets] Foreign inflows to India stocks should stretch into 2027, BlackRock Investment Institute says
-  [ET Markets] HEG among 3 stocks hitting 52-week low; slipped up to 13% in a month
-  [ET Markets] Top of the money pile! In and out of $1 trillion club, Elon Musk still dwarfs everyone
-  [ET Markets] Beyond dividends: 7 stocks that offer shareholders exclusive discounts and other perks
-  [ET Markets] Currency Comeback! Rupee strengthens past 92 against USD after best monthly gain in eight years
-  [ET Markets] Adani Ent Share Price Live Updates: Adani Ent. Stock Price History
-  [ET Markets] Eicher Motors Share Price Highlights: Eicher Motors Stock Price History
-  [ET Markets] NTPC Share Price Highlights: NTPC Stock Price History
 Note: flags come from public feeds and can be incomplete. Verify before acting. Not financial advice.

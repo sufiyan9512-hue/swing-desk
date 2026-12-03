@@ -1,66 +1,62 @@
 setup,symbol,flags,next_event,last_announcement,headlines
-BREAKOUT,HEGAM,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-01 Press Release,HEG Share Price - Live NSE: HEGAM Stock Price & Chart
-BREAKOUT,HAL,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-01 General Updates,"HAL, SAIL among 10 PSU stocks that saw biggest rise in govt holding in Q2. How many do you"
-BREAKOUT,CUPID,none,,,
-BREAKOUT,TATACHEM,NEW_ANNOUNCEMENT,,2026-12-01 Credit Rating,
-BREAKOUT,JYOTICNC,IN_NEWS,,,"Jyoti CNC Automation 52 Week High Streak: Key Takeaways | Stock to buy today: Jyoti CNC Automation (₹1,132) – BUY"
-BREAKOUT,SBC,none,,,
-BREAKOUT,SHYAMMETL,NEW_ANNOUNCEMENT,,2026-12-01 General Updates,
-BREAKOUT,ABDL,none,,,
-BREAKOUT,EIHOTEL,none,,2026-12-01 Copy of Newspaper Publication,
-BREAKOUT,KRISHNADEF,none,,,
-BREAKOUT,AEGISVOPAK,IN_NEWS,,2026-12-02 Shareholders meeting,"Aegis Vopak seeks shareholder nod for ₹3,000 crore related party loans"
-BREAKOUT,SUBEXLTD,none,,,
-BREAKOUT,KITEX,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-02 Spurt in Volume,Kitex Garments NSE:KITEX Volume Surge Clarification Dec 2026
-BREAKOUT,WOCKPHARMA,IN_NEWS,,,"Wockhardt Ltd. Share Price Near 52-Week High, Valuation"
+BREAKOUT,HUBTOWN,IN_NEWS,,,Hubtown Ltd Surges 7.74% to Day's High of Rs 234.3 — Outperforms Realty Sector by 7.54 Per
 BREAKOUT,SYNCOMF,IN_NEWS,,,Strong Momentum Meets Stretched Valuations as Syncom Formulations Reaches All-Time High | Broad-Based Technical Strength Lifts Syncom Formulations (India) Ltd to 52-Week High of Rs
-BREAKOUT,GMMPFAUDLR,IN_NEWS,,,GMM Pfaudler Ltd. Share Price Rise Streak After 6.08% Gain
 BREAKOUT,ZENTEC,none,,,
-BREAKOUT,SHARDAMOTR,none,,,
-PREBREAK,IDFCFIRSTB,EVENT_7D IN_NEWS,2026-12-04 Fund Raising,,"Top stocks to watch today: Tata Steel, APL Apollo Tubes, Emcure Pharma, Paytm, IDFC First  | IDFC First Bank Board Meets Dec 4 on a Fundraise. Sources Say Rs 6,000-7,000 Crore Is Like"
-PREBREAK,AARTIPHARM,none,,,
+BREAKOUT,AETHER,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-02 General Updates,Aether Industries among 4 stocks showing White Marubozu pattern | Multibagger stock: Why are Aether Industries shares up 5% in trade?
+BREAKOUT,GMMPFAUDLR,IN_NEWS,,,InvestingPro’s Fair Value called GMM Pfaudler’s 64% surge By Investing.com | GMM Pfaudler Ltd. (GMMPFAUDLR) Share Price Rise Streak Continues in Second Straight Sessio
+BREAKOUT,IGIL,none,,,
+BREAKOUT,GESHIP,IN_NEWS,,,Great Eastern Shipping records nil buyback on Dec 2; total stays 50.05 lakh | The Great Eastern Shipping Company Ltd. (GESHIP) Share Price Rise Streak extends in second
+BREAKOUT,TIMETECHNO,IN_NEWS,,,"Time Technoplast Share Price: Price Action and Valuation | Time Technoplast Share Price Near 52-Week High, Valuation"
+BREAKOUT,STEAMHOUSE,EVENT_7D NEW_ANNOUNCEMENT IN_NEWS,2026-12-05 Other business matters,2026-12-01 Bagging/Receiving of orders/contracts,Steamhouse India shares jump 9% on ₹409-crore GIDC order win | STEAMHOUSE INDIA LIMITED Share Price - Live NSE: STEAMHOUSE Stock Price & Chart
+BREAKOUT,GATEWAY,NEW_ANNOUNCEMENT,,2026-12-01 Press Release,
+BREAKOUT,MACPOWER,none,,,
+BREAKOUT,AEGISVOPAK,IN_NEWS,,2026-12-02 Shareholders meeting,"Aegis Vopak seeks shareholder nod for ₹3,000 crore related party loans | Aegis Vopak Terminals Ltd is Rated Hold"
+BREAKOUT,ORCHPHARMA,IN_NEWS,,,Orchid Pharma Ltd. Share Price Rise Streak and Valuation
+BREAKOUT,AVADHSUGAR,IN_NEWS,,,Avadh Sugar & Energy Ltd Technical Momentum Shifts Amid Mixed Indicator Signals
+BREAKOUT,HEGAM,NEW_ANNOUNCEMENT,,2026-12-01 Press Release,
+BREAKOUT,TRENT,IN_NEWS,,2026-12-01 Analysts/Institutional Investor Meet/Con. Call Updates,"Market Trading Guide: Trent among 3 stocks to buy on Thursday for healthy returns | Trent jumps 4% in weak market, hits new high; stock up 32% in two months"
+PREBREAK,HDFCBANK,IN_NEWS,,,HDFC Bank Share Price Live Updates: HDFC Bank Stock Price History | HDFC Bank Records ₹60.11 Crore Block Trade on NSE
+PREBREAK,KALYANKJIL,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-01 Appointment,"Kalyan Jewellers, TVS Motor Company, BHEL: Ajit Mishra's 3 stock ideas"
+PREBREAK,SANSERA,IN_NEWS,,2026-12-02 ESOP/ESOS/ESPS,Broad-Based Technical Strength Lifts Sansera Engineering Ltd to 52-Week High of Rs 5000.4
 PREBREAK,INDGN,none,,2026-12-01 Allotment of Securities,
-PREBREAK,PRIVISCL,none,,,
-PREBREAK,JKCEMENT,NEW_ANNOUNCEMENT,,2026-11-30 Updates,
+PREBREAK,AARTIPHARM,none,,,
+PREBREAK,PRIVISCL,IN_NEWS,,,"Privi Speciality Chemicals 52 Week High Streak, Key View"
+PREBREAK,JKCEMENT,none,,,
+PREBREAK,BELRISE,IN_NEWS,,,Belrise Industries completes Indian tipper body deal
+PREBREAK,LEMONTREE,none,,,
+PREBREAK,UBL,none,,,
 PREBREAK,JKTYRE,none,,2026-12-01 Copy of Newspaper Publication,
-PREBREAK,ELECON,none,,2026-11-30 Analysts/Institutional Investor Meet/Con. Call Updates,
 PREBREAK,POWERMECH,none,,,
-PULLBACK,ADANIPORTS,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-02 Monthly Business Updates,Adani Ports SEZ Share Price Live Updates: Adani Ports SEZ Bonus Updates | Adani Ports SEZ Share Price Highlights: Adani Ports SEZ Stock Price History
-PULLBACK,HEROMOTOCO,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-01 Credit Rating- Revision,"Buzzing Stocks: Wipro, Reliance, PSP Projects, Bajaj Electricals, Hero MotoCorp, TCP, Mahi | Hero MotoCorp Crosses 1 Million in Festive Retail Sales as November Registrations Rise 33%"
-PULLBACK,BAJAJFINSV,none,,,
-PULLBACK,CUB,IN_NEWS,,,"Small-Cap Stocks To Buy: Minda Corporation, Kalpataru Projects, City Union Bank Among Top "
-PULLBACK,TATACAP,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-01 General Updates,Tata Capital takes cautious approach to gold loans amid bullion price slump | Tata Capital turns cautious on gold loan push months after acquiring Yagakshemam Loans
-PULLBACK,MPHASIS,none,,,
-PULLBACK,ONESOURCE,none,,,
-PULLBACK,SAGILITY,IN_NEWS,,,SAGILITY LIMITED Option Chain
-PULLBACK,ASTERDM,none,,,
-PULLBACK,ROLEXRINGS,none,,,
+PREBREAK,NEPHROPLUS,none,,,
+PREBREAK,MAXESTATES,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-02 Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company,"Max Estates Ltd. Share Price Today - Max Estates Ltd. Stock Price Live NSE/BSE | Max Estates gets BSE, NSE nod for Rs 420-cr share swap to acquire Delhi land"
+PULLBACK,BHARTIARTL,IN_NEWS,,,Bharti Airtel Share Price Highlights: Bharti Airtel Stock Price History | Best telecom stock to buy: Vodafone Idea vs Jio Platforms vs Bharti Airtel — which is a be
+PULLBACK,TVSMOTOR,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-02 Press Release,"Kalyan Jewellers, TVS Motor Company, BHEL: Ajit Mishra's 3 stock ideas"
+PULLBACK,CHOLAFIN,none,,,
+PULLBACK,POWERGRID,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-02 General Updates,Power Grid Share Price Highlights: Power Grid Stock Price History | Power Grid Corp Share Price - Live NSE: POWERGRID Stock Price & Chart
+PULLBACK,HCLTECH,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-02 Updates,HCL Technologies Share Price Today: Price Fall Explained
+PULLBACK,IOC,IN_NEWS,,,"Crude Oil Price Crosses $95 per Barrel as HPCL, BPCL, Indian Oil and IndiGo Shares Come Un"
+PULLBACK,GRASIM,IN_NEWS,,,Grasim Industries Share Price
+PULLBACK,INDUSINDBK,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-01 General Updates,"IndusInd Bank Share Price Highlights: IndusInd Bank Stock Price History | Buzzing Stocks: Wipro, Reliance, PSP Projects, Bajaj Electricals, Hero MotoCorp, TCP, Mahi"
+PULLBACK,FEDERALBNK,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-02 General Updates,Federal Bank FEDERALBNK ESOS Equity Share Allotment Dec 2026 | Federal Bank Ltd is Rated Buy by MarketsMOJO
+PULLBACK,RADICO,none,,,
+PULLBACK,HDFCAMC,none,,,
+PULLBACK,PATANJALI,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-01 General Updates,Patanjali Foods Recalls Sorghum Flour in Kerala Over Pesticides | Patanjali Foods Limited (NSE:PATANJALI) Discloses Kannur Recall Order for One Sorghum Flou
+PULLBACK,ASTERDM,IN_NEWS,,2026-12-02 Analysts/Institutional Investor Meet/Con. Call Updates,Aster DM Quality Care to host analyst meet in Mumbai on Dec 8-9 | Aster DM Quality Care NSE:ASTERDM Analyst Roadshow December 2026
+PULLBACK,JSWINFRA,NEW_ANNOUNCEMENT,,2026-12-01 Credit Rating,
+PULLBACK,TATACAP,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-01 General Updates,Websol Energy promoter group pledges 80 lakh shares to Tata Capital | Tata Capital gold loan acquisition approval
+PULLBACK,ICICIGI,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-02 Action(s) taken or orders passed,"ICICI Lombard gets ₹2.49 Cr GST demand, ₹24.87 Lakh penalty for FY23 | ICICI Lombard GST Demand Order Uttarakhand FY2022-23"
+PULLBACK,GMRAIRPORT,NEW_ANNOUNCEMENT,,2026-12-01 Updates,
+PULLBACK,LGEINDIA,IN_NEWS,,,"Voltas, Blue Star, LG Electronics shares may react to reports of price hikes from January  | LG Electronics India Ltd Technical Momentum Shifts Amid Mixed Market Signals"
+PULLBACK,CAMS,NEW_ANNOUNCEMENT,,2026-12-01 General Updates,
 PULLBACK,ALIVUS,none,,,
-PULLBACK,GABRIEL,IN_NEWS,,,"Gabriel Landeskog, Avs pull away from Bruins to run win streak to 5 | Roth Canada Expands Metals & Mining Research with Appointment of Gabriel Gonzalez in Toron"
-PULLBACK,MARINE,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-02 Bagging/Receiving of orders/contracts,Marine Electricals Secures ₹83.97 Crore Electrical System Orders; Shares Rise 4.29% | Marine Electricals MARINE: Rs 83.97 Crore Order Win Dec 2026
-PULLBACK,SAREGAMA,none,,,
-PULLBACK,KROSS,none,,,
-PULLBACK,BECTORFOOD,none,,,
-PULLBACK,JAGRAN,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-02 General Updates,"Jagran Prakashan Ltd. Discloses Supreme Court Promoter Settlement | Jagran Prakashan: SC settles JMNIPL dispute, sets aside NCLAT order"
-PULLBACK,KRBL,none,,,
-PULLBACK,KSHINTL,IN_NEWS,,,KSH International Ltd Technical Momentum Shifts Amid Strong Year-to-Date Gains | KSH International Ltd Upgraded to Buy on Strong Financial and Technical Performance
-PULLBACK,TIPSMUSIC,none,,,
-PULLBACK,IXIGO,none,,,
-PULLBACK,KANSAINER,NEW_ANNOUNCEMENT,,2026-11-30 General Updates,
-PULLBACK,EASEMYTRIP,none,,,
-PULLBACK,PRINCEPIPE,none,,,
-PULLBACK,KNACK,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-02 General Updates,Knack Packaging begins construction of new manufacturing facility in Gujarat
-DIP,SMT,none,,,
-DIP,GRMOVER,none,,,
-DIP,SSWL,NEW_ANNOUNCEMENT,,2026-12-01 Monthly Business Updates,
-DIP,FREDUN,none,,,
-DIP,CROMPTON,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-01 Press Release,Crompton Greaves Consumer Electricals Limited (NSE:CROMPTON) Expands COB Lighting Range | Crompton Greaves Consumer Electricals launches Super Premium Fans with IoT features
-DIP,DABUR,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-01 General Updates,Dabur India gains full control of Bangladesh unit
-DIP,IONEXCHANG,IN_NEWS,,,"Inorganic Ion Exchange Materials Market in Australia: Size, Trends and Forecast to 2035"
-DIP,CHALET,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-01 General Updates,"Chalet Hotels plans 50% boost to workforce by 2030 in India expansion: CEO | Chalet Hotels plans 50% boost to workforce by 2030 in India expansion, CEO says"
-DIP,M&MFIN,none,,,
-DIP,IGL,none,,,
-DIP,ITI,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-02 Press Release,ITI Share Price Today - ITI on NSE/BSE | ITI Limited wins Rs 284.93 crore KPTCL infrastructure order
-DIP,JAYBARMARU,none,,,
+PULLBACK,SEIL,none,,,
+PULLBACK,ELECON,none,,,
+PULLBACK,CEMPRO,NEW_ANNOUNCEMENT,,2026-12-01 Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company,
+PULLBACK,ZENSARTECH,none,,,
+PULLBACK,ASHOKA,none,,,
+DIP,SRIT,none,,,
+DIP,KAJARIACER,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-01 General Updates,Kajaria Ceramics Downgraded to Buy Amid Mixed Technical and Valuation Signals
+DIP,SPAL,none,,,
+DIP,KOPRAN,none,,,
 LOCKED,PASHUPATI,none,,,
 LOCKED,AURUM,none,,,

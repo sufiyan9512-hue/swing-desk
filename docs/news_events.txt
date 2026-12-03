@@ -1,71 +1,97 @@
-NEWS/EVENTS CHECK 2026-12-03 09:32 IST
+NEWS/EVENTS CHECK 2026-12-03 18:15 IST
 screen data date: 2026-12-02 | candidates: 55
 NSE event calendar FAIL: HTTP Error 403: Forbidden
-NSE event calendar (symbol-wise): OK for 61 symbols
+event calendar (symbol-wise) bhi FAIL: result dates is run me nahi mile
+event calendar check nahi hua: AARTIPHARM,AEGISVOPAK,AETHER,ALIVUS,ASHOKA,ASTERDM,AURUM,AVADHSUGAR,BELRISE,BHARTIARTL,CAMS,CEMPRO,CHOLAFIN,ELECON,FEDERALBNK,GATEWAY,GESHIP,GMMPFAUDLR,GMRAIRPORT,GRASIM,HCLTECH,HDFCAMC,HDFCBANK,HEGAM,HUBTOWN,ICICIGI,IGIL,INDGN,INDUSINDBK,IOC,JKCEMENT,JKTYRE,JSWINFRA,KAJARIACER,KALYANKJIL,KOPRAN,LEMONTREE,LGEINDIA,MACPOWER,MAXESTATES,NEPHROPLUS,ORCHPHARMA,PASHUPATI,PATANJALI,POWERGRID,POWERMECH,PRIVISCL,RADICO,SANSERA,SEIL,SPAL,SRIT,STEAMHOUSE,SYNCOMF,TATACAP,TIMETECHNO,TRENT,TVSMOTOR,UBL,ZENSARTECH,ZENTEC
 locked stocks added for announcements: PASHUPATI,AURUM,SRIT,KAJARIACER,SPAL,KOPRAN
-NSE announcements fetched for 61 of 61 symbols
+NSE announcements FAIL: HTTP Error 403: Forbidden
+NSE announcements fetched for 0 of 61 symbols
 BSE announcement FAIL (HUBTOWN): HTTP Error 403: Forbidden
 BSE announcements: 0 symbols checked, 0 naye (NSE me nahi the)
 RSS ET Markets: OK, 50 items
-RSS Business Standard: OK, 35 items
+RSS Business Standard FAIL: HTTP Error 403: Forbidden
 RSS Moneycontrol: OK, 15 items
 RSS Moneycontrol: OK, 4 items
 RSS Mint: OK, 35 items
-Google News FAIL (NEOGEN): HTTP Error 429: Too Many Requests
-Google News: 66 of 67 symbols, 178 headlines
-PDF saar: 0 naye bane, 38 nahi bane, 0 pehle ke reuse (AI key: nahi)
-announcements.json: 36 symbols with announcements in last 3 days
-HUBTOWN      BREAKOUT   IN_NEWS                            |  |  | Hubtown Ltd Surges 7.74% to Day's High of Rs 234.3 — Outperforms Realty Sector by 7.54 Per
-SYNCOMF      BREAKOUT   IN_NEWS                            |  |  | Strong Momentum Meets Stretched Valuations as Syncom Formulations Reaches All-Time High | Broad-Based Technical Strength Lifts Syncom Formulations (India) Ltd to 52-Week High of Rs
-AETHER       BREAKOUT   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-02 General Updates | Aether Industries among 4 stocks showing White Marubozu pattern | Multibagger stock: Why are Aether Industries shares up 5% in trade?
-GMMPFAUDLR   BREAKOUT   IN_NEWS                            |  |  | InvestingPro’s Fair Value called GMM Pfaudler’s 64% surge By Investing.com | GMM Pfaudler Ltd. (GMMPFAUDLR) Share Price Rise Streak Continues in Second Straight Sessio
-GESHIP       BREAKOUT   IN_NEWS                            |  |  | Great Eastern Shipping records nil buyback on Dec 2; total stays 50.05 lakh | The Great Eastern Shipping Company Ltd. (GESHIP) Share Price Rise Streak extends in second
-TIMETECHNO   BREAKOUT   IN_NEWS                            |  |  | Time Technoplast Share Price: Price Action and Valuation | Time Technoplast Share Price Near 52-Week High, Valuation
-STEAMHOUSE   BREAKOUT   EVENT_7D NEW_ANNOUNCEMENT IN_NEWS  | 2026-12-05 Other business matters | 2026-12-01 Bagging/Receiving of orders/contracts | Steamhouse India shares jump 9% on ₹409-crore GIDC order win | STEAMHOUSE INDIA LIMITED Share Price - Live NSE: STEAMHOUSE Stock Price & Chart
-GATEWAY      BREAKOUT   NEW_ANNOUNCEMENT                   |  | 2026-12-01 Press Release | 
-AEGISVOPAK   BREAKOUT   IN_NEWS                            |  | 2026-12-02 Shareholders meeting | Aegis Vopak seeks shareholder nod for ₹3,000 crore related party loans | Aegis Vopak Terminals Ltd is Rated Hold
-ORCHPHARMA   BREAKOUT   IN_NEWS                            |  |  | Orchid Pharma Ltd. Share Price Rise Streak and Valuation
-AVADHSUGAR   BREAKOUT   IN_NEWS                            |  |  | Avadh Sugar & Energy Ltd Technical Momentum Shifts Amid Mixed Indicator Signals
-HEGAM        BREAKOUT   NEW_ANNOUNCEMENT                   |  | 2026-12-01 Press Release | 
-TRENT        BREAKOUT   IN_NEWS                            |  | 2026-12-01 Analysts/Institutional Investor Meet/Con. Call Updates | Market Trading Guide: Trent among 3 stocks to buy on Thursday for healthy returns | Trent jumps 4% in weak market, hits new high; stock up 32% in two months
-HDFCBANK     PREBREAK   IN_NEWS                            |  |  | HDFC Bank Share Price Live Updates: HDFC Bank Stock Price History | HDFC Bank Records ₹60.11 Crore Block Trade on NSE
-KALYANKJIL   PREBREAK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-01 Appointment | Kalyan Jewellers, TVS Motor Company, BHEL: Ajit Mishra's 3 stock ideas
-SANSERA      PREBREAK   IN_NEWS                            |  | 2026-12-02 ESOP/ESOS/ESPS | Broad-Based Technical Strength Lifts Sansera Engineering Ltd to 52-Week High of Rs 5000.4
-PRIVISCL     PREBREAK   IN_NEWS                            |  |  | Privi Speciality Chemicals 52 Week High Streak, Key View
-BELRISE      PREBREAK   IN_NEWS                            |  |  | Belrise Industries completes Indian tipper body deal
-MAXESTATES   PREBREAK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-02 Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company | Max Estates Ltd. Share Price Today - Max Estates Ltd. Stock Price Live NSE/BSE | Max Estates gets BSE, NSE nod for Rs 420-cr share swap to acquire Delhi land
-BHARTIARTL   PULLBACK   IN_NEWS                            |  |  | Bharti Airtel Share Price Highlights: Bharti Airtel Stock Price History | Best telecom stock to buy: Vodafone Idea vs Jio Platforms vs Bharti Airtel — which is a be
-TVSMOTOR     PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-02 Press Release | Kalyan Jewellers, TVS Motor Company, BHEL: Ajit Mishra's 3 stock ideas
-POWERGRID    PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-02 General Updates | Power Grid Share Price Highlights: Power Grid Stock Price History | Power Grid Corp Share Price - Live NSE: POWERGRID Stock Price & Chart
-HCLTECH      PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-02 Updates | HCL Technologies Share Price Today: Price Fall Explained
-IOC          PULLBACK   IN_NEWS                            |  |  | Crude Oil Price Crosses $95 per Barrel as HPCL, BPCL, Indian Oil and IndiGo Shares Come Un
-GRASIM       PULLBACK   IN_NEWS                            |  |  | Grasim Industries Share Price
-INDUSINDBK   PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-01 General Updates | IndusInd Bank Share Price Highlights: IndusInd Bank Stock Price History | Buzzing Stocks: Wipro, Reliance, PSP Projects, Bajaj Electricals, Hero MotoCorp, TCP, Mahi
-FEDERALBNK   PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-02 General Updates | Federal Bank FEDERALBNK ESOS Equity Share Allotment Dec 2026 | Federal Bank Ltd is Rated Buy by MarketsMOJO
-PATANJALI    PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-01 General Updates | Patanjali Foods Recalls Sorghum Flour in Kerala Over Pesticides | Patanjali Foods Limited (NSE:PATANJALI) Discloses Kannur Recall Order for One Sorghum Flou
-ASTERDM      PULLBACK   IN_NEWS                            |  | 2026-12-02 Analysts/Institutional Investor Meet/Con. Call Updates | Aster DM Quality Care to host analyst meet in Mumbai on Dec 8-9 | Aster DM Quality Care NSE:ASTERDM Analyst Roadshow December 2026
-JSWINFRA     PULLBACK   NEW_ANNOUNCEMENT                   |  | 2026-12-01 Credit Rating | 
-TATACAP      PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-01 General Updates | Websol Energy promoter group pledges 80 lakh shares to Tata Capital | Tata Capital gold loan acquisition approval
-ICICIGI      PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-02 Action(s) taken or orders passed | ICICI Lombard gets ₹2.49 Cr GST demand, ₹24.87 Lakh penalty for FY23 | ICICI Lombard GST Demand Order Uttarakhand FY2022-23
-GMRAIRPORT   PULLBACK   NEW_ANNOUNCEMENT                   |  | 2026-12-01 Updates | 
-LGEINDIA     PULLBACK   IN_NEWS                            |  |  | Voltas, Blue Star, LG Electronics shares may react to reports of price hikes from January  | LG Electronics India Ltd Technical Momentum Shifts Amid Mixed Market Signals
-CAMS         PULLBACK   NEW_ANNOUNCEMENT                   |  | 2026-12-01 General Updates | 
-CEMPRO       PULLBACK   NEW_ANNOUNCEMENT                   |  | 2026-12-01 Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company | 
-KAJARIACER   DIP        NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-01 General Updates | Kajaria Ceramics Downgraded to Buy Amid Mixed Technical and Valuation Signals
-Symbols with no flags: 24. Top market headlines:
-  [ET Markets] Aether Industries among 4 stocks showing White Marubozu pattern
-  [ET Markets] Negative breakout: 5 stocks close below their 200 DMA
-  [ET Markets] Warren Buffett: The investing genius who built a $1 trillion empire
-  [ET Markets] Stock Market Live Updates: Sensex rallies over 500 pts, Nifty above 25,800; Maruti, Asian Paints rise up to 2%
-  [ET Markets] Why Warren Buffett largely stayed away from India's booming economy
-  [ET Markets] Market Trading Guide: Trent among 3 stocks to buy on Thursday for healthy returns
-  [ET Markets] SEBI clarifies norms for dual directorships on AMC and sponsor group company boards
-  [ET Markets] Anand Mahindra remembers Warren Buffett as 'Warren the Wise', highlights his message on compounding kindness
-  [ET Markets] Warren Buffett’s biggest investing mistakes and a winning contrarian bet
-  [ET Markets] Kaynes Technology among 5 stocks hitting 52-week low; shares slipped up to 16% in a month
-  [ET Markets] HDFC Bank Share Price Live Updates: HDFC Bank Stock Price History
-  [ET Markets] Tata Steel Share Price Live Updates: Tata Steel Stock Price History
-  [ET Markets] Aditya Birla Sun Life AMC and Apollo Tyres among 15 smallcap stocks down over 20% from their 52-week high
-  [ET Markets] Adani Ent Share Price Highlights: Adani Ent. Stock Price History
-  [ET Markets] Sun Pharma Share Price Live Updates: Sun Pharma Stock Price History
+Google News FAIL (INDUSINDBK): HTTP Error 429: Too Many Requests
+Google News: 62 of 67 symbols, 171 headlines
+PDF saar: 0 naye bane, 0 nahi bane, 0 pehle ke reuse (AI key: nahi)
+announcements.json: 0 symbols with announcements in last 3 days
+HUBTOWN      BREAKOUT   EVENT_UNKNOWN                      |  |  | 
+SYNCOMF      BREAKOUT   EVENT_UNKNOWN                      |  |  | 
+ZENTEC       BREAKOUT   EVENT_UNKNOWN                      |  |  | 
+AETHER       BREAKOUT   EVENT_UNKNOWN                      |  |  | 
+GMMPFAUDLR   BREAKOUT   EVENT_UNKNOWN IN_NEWS              |  |  | InvestingPro’s Fair Value called GMM Pfaudler’s 64% surge By Investing.com
+IGIL         BREAKOUT   EVENT_UNKNOWN IN_NEWS              |  |  | International Gemological Institute to host investor meet on Dec 8 | IGIL Analyst Meet Dec 2026: What Investors Should Know
+GESHIP       BREAKOUT   EVENT_UNKNOWN IN_NEWS              |  |  | Great Eastern Shipping records nil buyback on Dec 2; total stays 50.05 lakh
+TIMETECHNO   BREAKOUT   EVENT_UNKNOWN IN_NEWS              |  |  | Time Technoplast Ltd. 52 Week High Streak: Key Takeaways
+STEAMHOUSE   BREAKOUT   EVENT_UNKNOWN IN_NEWS              |  |  | STEAMHOUSE INDIA LIMITED Share Price - Live NSE: STEAMHOUSE Stock Price & Chart
+GATEWAY      BREAKOUT   EVENT_UNKNOWN                      |  |  | 
+MACPOWER     BREAKOUT   EVENT_UNKNOWN                      |  |  | 
+AEGISVOPAK   BREAKOUT   EVENT_UNKNOWN IN_NEWS              |  |  | Aegis Vopak Terminals Ltd is Rated Hold | Aegis Vopak Terminals Postal Ballot Notice December 2026
+ORCHPHARMA   BREAKOUT   EVENT_UNKNOWN IN_NEWS              |  |  | Orchid Pharma files FY26 BRSR report; pharma makes 97% of turnover | Pharma sector stocks today, December 3: Sudeep Pharma jumps 3%, Biocon gain 2.07%, Orchid 
+AVADHSUGAR   BREAKOUT   EVENT_UNKNOWN                      |  |  | 
+HEGAM        BREAKOUT   EVENT_UNKNOWN IN_NEWS              |  |  | HEG Advanced Materials launches new website following name change
+TRENT        BREAKOUT   EVENT_UNKNOWN IN_NEWS              |  |  | Trent Share Price | Trent Ltd schedules analyst meet with Bajaj Mutual Fund on Dec 10
+HDFCBANK     PREBREAK   EVENT_UNKNOWN IN_NEWS              |  |  | HDFC Bank Share Price Live Updates: HDFC Bank Stock Price History | HDFCBANK Option Chain: Live NSE Option Chain Data, OI & Price
+KALYANKJIL   PREBREAK   EVENT_UNKNOWN IN_NEWS              |  |  | ​Kalyan Jewellers, Persistent Systems among 7 midcap stocks showing consistent sales growt | Kalyan Jewellers, TVS Motor Company, BHEL: Ajit Mishra's 3 stock ideas
+SANSERA      PREBREAK   EVENT_UNKNOWN IN_NEWS              |  |  | Sansera Engineering to host Nomura analyst meet in Bengaluru | Sansera Engineering Ltd 52 Week High Streak And Valuation
+INDGN        PREBREAK   EVENT_UNKNOWN IN_NEWS              |  |  | Broad-Based Technical Strength Lifts Indegene Ltd to 52-Week High of Rs 687.45
+AARTIPHARM   PREBREAK   EVENT_UNKNOWN                      |  |  | 
+PRIVISCL     PREBREAK   EVENT_UNKNOWN                      |  |  | 
+JKCEMENT     PREBREAK   EVENT_UNKNOWN IN_NEWS              |  |  | JK Cement schedules institutional investor visit to Panna plant | Towards intelligent enterprise: How JK Cement is reimagining its business with AI
+BELRISE      PREBREAK   EVENT_UNKNOWN IN_NEWS              |  |  | Zee Business. . शॉर्ट, पोजीशनल और लॉन्ग टर्म के लिएजे जे एम फाइनेंशियल सर्विसेज के तेजस शा
+LEMONTREE    PREBREAK   EVENT_UNKNOWN                      |  |  | 
+UBL          PREBREAK   EVENT_UNKNOWN                      |  |  | 
+JKTYRE       PREBREAK   EVENT_UNKNOWN                      |  |  | 
+POWERMECH    PREBREAK   EVENT_UNKNOWN IN_NEWS              |  |  | Cemindia Projects vs Power Mech Projects Share: Which Is Better EPC Stock?
+NEPHROPLUS   PREBREAK   EVENT_UNKNOWN IN_NEWS              |  |  | Nephrocare Health Services Ltd (NSE:NEPHROPLUS) Stock Forecast, Price Targets and Analysts
+MAXESTATES   PREBREAK   EVENT_UNKNOWN IN_NEWS              |  |  | Max Estates gets BSE, NSE nod for Rs 420-cr share swap to acquire Delhi land
+BHARTIARTL   PULLBACK   EVENT_UNKNOWN IN_NEWS              |  |  | Bharti Airtel Share Price Highlights: Bharti Airtel Stock Price History | Bharti Airtel Limited Stock 12‑Month Price Target Cut to INR 2,386.79, Implies 16% Upside
+TVSMOTOR     PULLBACK   EVENT_UNKNOWN IN_NEWS              |  |  | TVS Motor Singapore arm to sell entire stake in German associate Killwatt GmbH for €17 mil | Kalyan Jewellers, TVS Motor Company, BHEL: Ajit Mishra's 3 stock ideas
+CHOLAFIN     PULLBACK   EVENT_UNKNOWN                      |  |  | 
+POWERGRID    PULLBACK   EVENT_UNKNOWN IN_NEWS              |  |  | Power Grid Share Price Live Updates: Power Grid Stock Price History | Power Grid Shares Fall 2.7% After Rs. 450 bn Borrowing Plan
+HCLTECH      PULLBACK   EVENT_UNKNOWN IN_NEWS              |  |  | HCL Technologies Share Price Today: Price Fall Explained
+IOC          PULLBACK   EVENT_UNKNOWN IN_NEWS              |  |  | Indian Oil Share Price - Live NSE: IOC Stock Price & Chart | Indian Oil Corporation director Sujata Sharma exits board on deputation end
+GRASIM       PULLBACK   EVENT_UNKNOWN IN_NEWS              |  |  | Grasim Industries Q2FY27 Results: EBITDA up 35% YoY, down 48% QoQ
+INDUSINDBK   PULLBACK   EVENT_UNKNOWN IN_NEWS              |  |  | Buzzing Stocks: Wipro, Reliance, PSP Projects, Bajaj Electricals, Hero MotoCorp, TCP, Mahi
+FEDERALBNK   PULLBACK   EVENT_UNKNOWN IN_NEWS              |  |  | Federal Bank sets Aug 21 AGM; seeks approval for ₹10,000 Cr bond issuance | The Federal Bank Limited (NSE:FEDERALBNK) Allots Shares Under ESOS 2010, ESOS 2017 and ESI
+RADICO       PULLBACK   EVENT_UNKNOWN                      |  |  | 
+HDFCAMC      PULLBACK   EVENT_UNKNOWN                      |  |  | 
+PATANJALI    PULLBACK   EVENT_UNKNOWN IN_NEWS              |  |  | Patanjali Foods Recalls Sorghum Flour in Kerala Over Pesticides
+ASTERDM      PULLBACK   EVENT_UNKNOWN IN_NEWS              |  |  | Aster DM Quality Care to host analyst meet in Mumbai on Dec 8-9 | Aster DM Quality Care NSE:ASTERDM Analyst Roadshow December 2026
+JSWINFRA     PULLBACK   EVENT_UNKNOWN                      |  |  | 
+TATACAP      PULLBACK   EVENT_UNKNOWN                      |  |  | 
+ICICIGI      PULLBACK   EVENT_UNKNOWN                      |  |  | 
+GMRAIRPORT   PULLBACK   EVENT_UNKNOWN                      |  |  | 
+LGEINDIA     PULLBACK   EVENT_UNKNOWN IN_NEWS              |  |  | Voltas, Blue Star, LG Electronics shares gain up to 4% on reports of price hikes from Janu | LG Electronics India Ltd Technical Momentum Shifts Amid Mixed Market Signals
+CAMS         PULLBACK   EVENT_UNKNOWN                      |  |  | 
+ALIVUS       PULLBACK   EVENT_UNKNOWN                      |  |  | 
+SEIL         PULLBACK   EVENT_UNKNOWN                      |  |  | 
+ELECON       PULLBACK   EVENT_UNKNOWN                      |  |  | 
+CEMPRO       PULLBACK   EVENT_UNKNOWN                      |  |  | 
+ZENSARTECH   PULLBACK   EVENT_UNKNOWN                      |  |  | 
+ASHOKA       PULLBACK   EVENT_UNKNOWN                      |  |  | 
+SRIT         DIP        EVENT_UNKNOWN                      |  |  | 
+KAJARIACER   DIP        EVENT_UNKNOWN IN_NEWS              |  |  | Kajaria Ceramics Downgraded to Buy Amid Mixed Technical and Valuation Signals
+SPAL         DIP        EVENT_UNKNOWN                      |  |  | 
+KOPRAN       DIP        EVENT_UNKNOWN                      |  |  | 
+PASHUPATI    LOCKED     EVENT_UNKNOWN IN_NEWS              |  |  | Pashupati Cotspin Ltd Locks at Lower Circuit With 5.0% Loss — Sellers Queue, No Buyers in 
+AURUM        LOCKED     EVENT_UNKNOWN                      |  |  | 
+Symbols with no flags: 0. Top market headlines:
+  [ET Markets] Navneet Education among 7 stocks hitting 52-week low; slipped up to 11% in a month
+  [ET Markets] From Covid-era cuts to inflation battles: RBI’s repo rate journey since 2020
+  [ET Markets] ​Kalyan Jewellers, Persistent Systems among 7 midcap stocks showing consistent sales growth over 5 years
+  [ET Markets] Maruti Suzuki Share Price Live Updates: Maruti Suzuki Stock Price History
+  [ET Markets] Adani Ports SEZ Share Price Live Updates: Adani Ports SEZ Stock Price History
+  [ET Markets] Cipla Share Price Live Updates: Cipla Stock Price History
+  [ET Markets] Coal India Share Price Live Updates: Coal India Ltd Stock Price History
+  [ET Markets] Bajaj Auto Share Price Live Updates: Bajaj Auto Stock Price History
+  [ET Markets] SBI Life Share Price Live Updates: SBI Life Stock Price History
+  [ET Markets] Kotak Bank Share Price Live Updates: Kotak Bank Stock Price History
+  [ET Markets] Tata Motors PV Share Price Live Updates: Tata Motors PV Stock Price History
+  [ET Markets] Axis Bank Share Price Live Updates: Axis Bank Stock Price History
+  [ET Markets] LTIMindtree Share Price Live Updates: LTIMindtree Stock Price History
+  [ET Markets] TCS Share Price Live Updates: TCS Stock Price History
+  [ET Markets] Dr Reddys Share Price Live Updates: Dr. Reddys Stock Price History
 Note: flags come from public feeds and can be incomplete. Verify before acting. Not financial advice.

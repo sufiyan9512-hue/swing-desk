@@ -1,62 +1,66 @@
 setup,symbol,flags,next_event,last_announcement,headlines
-BREAKOUT,HUBTOWN,EVENT_UNKNOWN,,,
-BREAKOUT,SYNCOMF,EVENT_UNKNOWN,,,
-BREAKOUT,ZENTEC,EVENT_UNKNOWN,,,
-BREAKOUT,AETHER,EVENT_UNKNOWN,,,
-BREAKOUT,GMMPFAUDLR,EVENT_UNKNOWN IN_NEWS,,,InvestingPro’s Fair Value called GMM Pfaudler’s 64% surge By Investing.com
-BREAKOUT,IGIL,EVENT_UNKNOWN IN_NEWS,,,International Gemological Institute to host investor meet on Dec 8 | IGIL Analyst Meet Dec 2026: What Investors Should Know
-BREAKOUT,GESHIP,EVENT_UNKNOWN IN_NEWS,,,Great Eastern Shipping records nil buyback on Dec 2; total stays 50.05 lakh
-BREAKOUT,TIMETECHNO,EVENT_UNKNOWN IN_NEWS,,,Time Technoplast Ltd. 52 Week High Streak: Key Takeaways
-BREAKOUT,STEAMHOUSE,EVENT_UNKNOWN IN_NEWS,,,STEAMHOUSE INDIA LIMITED Share Price - Live NSE: STEAMHOUSE Stock Price & Chart
-BREAKOUT,GATEWAY,EVENT_UNKNOWN,,,
-BREAKOUT,MACPOWER,EVENT_UNKNOWN,,,
-BREAKOUT,AEGISVOPAK,EVENT_UNKNOWN IN_NEWS,,,Aegis Vopak Terminals Ltd is Rated Hold | Aegis Vopak Terminals Postal Ballot Notice December 2026
-BREAKOUT,ORCHPHARMA,EVENT_UNKNOWN IN_NEWS,,,"Orchid Pharma files FY26 BRSR report; pharma makes 97% of turnover | Pharma sector stocks today, December 3: Sudeep Pharma jumps 3%, Biocon gain 2.07%, Orchid "
-BREAKOUT,AVADHSUGAR,EVENT_UNKNOWN,,,
-BREAKOUT,HEGAM,EVENT_UNKNOWN IN_NEWS,,,HEG Advanced Materials launches new website following name change
-BREAKOUT,TRENT,EVENT_UNKNOWN IN_NEWS,,,Trent Share Price | Trent Ltd schedules analyst meet with Bajaj Mutual Fund on Dec 10
-PREBREAK,HDFCBANK,EVENT_UNKNOWN IN_NEWS,,,"HDFC Bank Share Price Live Updates: HDFC Bank Stock Price History | HDFCBANK Option Chain: Live NSE Option Chain Data, OI & Price"
-PREBREAK,KALYANKJIL,EVENT_UNKNOWN IN_NEWS,,,"​Kalyan Jewellers, Persistent Systems among 7 midcap stocks showing consistent sales growt | Kalyan Jewellers, TVS Motor Company, BHEL: Ajit Mishra's 3 stock ideas"
-PREBREAK,SANSERA,EVENT_UNKNOWN IN_NEWS,,,Sansera Engineering to host Nomura analyst meet in Bengaluru | Sansera Engineering Ltd 52 Week High Streak And Valuation
-PREBREAK,INDGN,EVENT_UNKNOWN IN_NEWS,,,Broad-Based Technical Strength Lifts Indegene Ltd to 52-Week High of Rs 687.45
-PREBREAK,AARTIPHARM,EVENT_UNKNOWN,,,
-PREBREAK,PRIVISCL,EVENT_UNKNOWN,,,
-PREBREAK,JKCEMENT,EVENT_UNKNOWN IN_NEWS,,,JK Cement schedules institutional investor visit to Panna plant | Towards intelligent enterprise: How JK Cement is reimagining its business with AI
-PREBREAK,BELRISE,EVENT_UNKNOWN IN_NEWS,,,"Zee Business. . शॉर्ट, पोजीशनल और लॉन्ग टर्म के लिएजे जे एम फाइनेंशियल सर्विसेज के तेजस शा"
-PREBREAK,LEMONTREE,EVENT_UNKNOWN,,,
-PREBREAK,UBL,EVENT_UNKNOWN,,,
+BREAKOUT,COHANCE,EVENT_UNKNOWN IN_NEWS,,,COHANCE LIFESCIENCES Share Price Today Up 8% | Cohance Lifesciences Signals Bullish Breakout on Daily Chart Pattern
+BREAKOUT,URBANCO,EVENT_UNKNOWN IN_NEWS,,,Urban Company shares jump 6% to hit fresh post-listing high of ₹201
+BREAKOUT,BEL,EVENT_UNKNOWN IN_NEWS,,,BEL Share Price | BEL shares rise 1.6% as defence stocks extend rally
+BREAKOUT,ENRIN,EVENT_UNKNOWN,,,
+BREAKOUT,UNOMINDA,EVENT_UNKNOWN,,,
+BREAKOUT,MARSONS,EVENT_UNKNOWN IN_NEWS,,,Marsons Ltd. Share Price Near 52-Week High and Valuation
+BREAKOUT,SRF,EVENT_UNKNOWN IN_NEWS,,,"Stocks to Trade Today: Deepak Fert, SRF, Akums, Honasa, Chalet"
+BREAKOUT,CIEINDIA,EVENT_UNKNOWN,,,
+BREAKOUT,QPOWER,EVENT_UNKNOWN IN_NEWS,,,Quality Power Electrical Equipments Ltd is Rated Buy | Quality Power QPOWER Preferential Allotment for Winwin Acquisition
+BREAKOUT,INDGN,EVENT_UNKNOWN IN_NEWS,,,Indegene Ltd Technical Momentum Shifts to Bullish Amid Strong Price Performance | Broad-Based Technical Strength Lifts Indegene Ltd to 52-Week High of Rs 687.45
+BREAKOUT,IDEAFORGE,EVENT_UNKNOWN,,,
+BREAKOUT,KAJARIACER,EVENT_UNKNOWN IN_NEWS,,,"Trade Spotlight: How should you trade Bharat Dynamics, Fractal Analytics, Uno Minda, Kajar"
+BREAKOUT,FINEORG,EVENT_UNKNOWN IN_NEWS,,,Broad-Based Technical Strength Lifts Fine Organic Industries Ltd to 52-Week High of Rs 598
+BREAKOUT,JAYBARMARU,EVENT_UNKNOWN,,,
+BREAKOUT,KITEX,EVENT_UNKNOWN IN_NEWS,,,Kitex Garments Share Price Jumps 20%: Buy or Sell Now? | Kitex Garments Ltd is Rated Strong Sell
+BREAKOUT,CYIENT,EVENT_UNKNOWN IN_NEWS,,,"Cyient share price surges 10% as subsidiary bags $145 million Europe deal | Cyient Shares Rally 10.32% to 52-Week High of ₹1,352 After European Arm Secures Telecom Or"
+BREAKOUT,FORTIS,EVENT_UNKNOWN IN_NEWS,,,Fortis Healthcare shares rally 8% as board to consider fundraising on Dec 7 | Fortis Healthcare shares rally 7% as board to mull proposal to raise funds; check details
+BREAKOUT,SUDEEPPHRM,EVENT_UNKNOWN IN_NEWS,,,Sudeep Pharma Ltd Technical Momentum Shifts Signal Bullish Outlook | Sudeep Pharma Ltd 52 Week High Streak: 2nd Session
+BREAKOUT,KARAMTARA,EVENT_UNKNOWN IN_NEWS,,,"Karamtara Engineering Ltd. Share Price Today - Karamtara Engineering Ltd. Stock Price Live | Karamtara Engineering Ltd. Share Price Rise Streak, 9.69%"
+BREAKOUT,ARFIN,EVENT_UNKNOWN,,,
+PREBREAK,HDFCBANK,EVENT_UNKNOWN IN_NEWS,,,"HDFC Bank Share Price Highlights: HDFC Bank Stock Price History | HDFC Bank Limited (HDFCBANK.NS) stock price, news, quote and history"
+PREBREAK,FLUOROCHEM,EVENT_UNKNOWN IN_NEWS,,,Gujarat Fluorochemicals Share Price Today Near Peak Zone
 PREBREAK,JKTYRE,EVENT_UNKNOWN,,,
-PREBREAK,POWERMECH,EVENT_UNKNOWN IN_NEWS,,,Cemindia Projects vs Power Mech Projects Share: Which Is Better EPC Stock?
-PREBREAK,NEPHROPLUS,EVENT_UNKNOWN IN_NEWS,,,"Nephrocare Health Services Ltd (NSE:NEPHROPLUS) Stock Forecast, Price Targets and Analysts"
-PREBREAK,MAXESTATES,EVENT_UNKNOWN IN_NEWS,,,"Max Estates gets BSE, NSE nod for Rs 420-cr share swap to acquire Delhi land"
+PREBREAK,DEEPAKFERT,EVENT_UNKNOWN,,,
+PREBREAK,FREDUN,EVENT_UNKNOWN IN_NEWS,,,"Fredun Pharmaceuticals ties up with Goodman Vetcare, targets ₹100 crore by FY31 | Fredun Pharmaceuticals Targets Rs 100 Crore Vet Pharmacy Scale After 167% Rally: Can Store"
+PREBREAK,KPL,EVENT_UNKNOWN,,,
+PREBREAK,UBL,EVENT_UNKNOWN,,,
+PREBREAK,NEPHROPLUS,EVENT_UNKNOWN,,,
+PREBREAK,INDRAMEDCO,EVENT_UNKNOWN,,,
 PULLBACK,BHARTIARTL,EVENT_UNKNOWN IN_NEWS,,,"Bharti Airtel Share Price Highlights: Bharti Airtel Stock Price History | Bharti Airtel Limited Stock 12‑Month Price Target Cut to INR 2,386.79, Implies 16% Upside"
-PULLBACK,TVSMOTOR,EVENT_UNKNOWN IN_NEWS,,,"TVS Motor Singapore arm to sell entire stake in German associate Killwatt GmbH for €17 mil | Kalyan Jewellers, TVS Motor Company, BHEL: Ajit Mishra's 3 stock ideas"
-PULLBACK,CHOLAFIN,EVENT_UNKNOWN,,,
-PULLBACK,POWERGRID,EVENT_UNKNOWN IN_NEWS,,,Power Grid Share Price Live Updates: Power Grid Stock Price History | Power Grid Shares Fall 2.7% After Rs. 450 bn Borrowing Plan
-PULLBACK,HCLTECH,EVENT_UNKNOWN IN_NEWS,,,HCL Technologies Share Price Today: Price Fall Explained
-PULLBACK,IOC,EVENT_UNKNOWN IN_NEWS,,,Indian Oil Share Price - Live NSE: IOC Stock Price & Chart | Indian Oil Corporation director Sujata Sharma exits board on deputation end
-PULLBACK,GRASIM,EVENT_UNKNOWN IN_NEWS,,,"Grasim Industries Q2FY27 Results: EBITDA up 35% YoY, down 48% QoQ"
 PULLBACK,INDUSINDBK,EVENT_UNKNOWN IN_NEWS,,,"Buzzing Stocks: Wipro, Reliance, PSP Projects, Bajaj Electricals, Hero MotoCorp, TCP, Mahi"
-PULLBACK,FEDERALBNK,EVENT_UNKNOWN IN_NEWS,,,"Federal Bank sets Aug 21 AGM; seeks approval for ₹10,000 Cr bond issuance | The Federal Bank Limited (NSE:FEDERALBNK) Allots Shares Under ESOS 2010, ESOS 2017 and ESI"
-PULLBACK,RADICO,EVENT_UNKNOWN,,,
-PULLBACK,HDFCAMC,EVENT_UNKNOWN,,,
-PULLBACK,PATANJALI,EVENT_UNKNOWN IN_NEWS,,,Patanjali Foods Recalls Sorghum Flour in Kerala Over Pesticides
-PULLBACK,ASTERDM,EVENT_UNKNOWN IN_NEWS,,,Aster DM Quality Care to host analyst meet in Mumbai on Dec 8-9 | Aster DM Quality Care NSE:ASTERDM Analyst Roadshow December 2026
-PULLBACK,JSWINFRA,EVENT_UNKNOWN,,,
-PULLBACK,TATACAP,EVENT_UNKNOWN,,,
-PULLBACK,ICICIGI,EVENT_UNKNOWN,,,
-PULLBACK,GMRAIRPORT,EVENT_UNKNOWN,,,
-PULLBACK,LGEINDIA,EVENT_UNKNOWN IN_NEWS,,,"Voltas, Blue Star, LG Electronics shares gain up to 4% on reports of price hikes from Janu | LG Electronics India Ltd Technical Momentum Shifts Amid Mixed Market Signals"
+PULLBACK,PAYTM,EVENT_UNKNOWN IN_NEWS,,,"One 97 Communications (NSE:PAYTM) Allots ESOP Shares, Shareholder Stake Falls to 5.21%"
+PULLBACK,CANBK,EVENT_UNKNOWN IN_NEWS,,,Canara Bank Share Price - Live NSE: CANBK Stock Price & Chart | Canara Bank Share Price Fall Streak: What the Data Shows
+PULLBACK,LENSKART,EVENT_UNKNOWN,,,
+PULLBACK,POWERGRID,EVENT_UNKNOWN IN_NEWS,,,Power Grid Share Price Highlights: Power Grid Stock Price History | Power Grid Shares Fall 2.7% After Rs. 450 bn Borrowing Plan
+PULLBACK,HCLTECH,EVENT_UNKNOWN,,,
+PULLBACK,RADICO,EVENT_UNKNOWN IN_NEWS,,,Radico Khaitan seeks shareholder approval for Dilip Kumar Banthiya as Whole-time Director | Radico Khaitan schedules investor meets with Sundaram MF and Investec
+PULLBACK,TVSMOTOR,EVENT_UNKNOWN IN_NEWS,,,TVS Motor Singapore arm to sell entire stake in German associate Killwatt GmbH for €17 mil | TVS Motor enters into West Africa with its EV TVS iQube 3.5kWh in Sierra Leone | EquityBul
+PULLBACK,HDFCLIFE,EVENT_UNKNOWN IN_NEWS,,,HDFC Life Share Price Highlights: HDFC Life Stock Price History | HDFC Life Insurance Share Price - Live NSE: HDFCLIFE Stock Price & Chart
+PULLBACK,LICI,EVENT_UNKNOWN IN_NEWS,,,HDFC Life Insurance Share Price - Live NSE: HDFCLIFE Stock Price & Chart | Parents can’t claim share in life insurance when wife is sole nominee: MP High Court
+PULLBACK,WIPRO,EVENT_UNKNOWN IN_NEWS,,,"Wipro Share Price Highlights: Wipro Stock Price History | Buzzing Stocks: Wipro, Reliance, PSP Projects, Bajaj Electricals, Hero MotoCorp, TCP, Mahi"
+PULLBACK,VBL,EVENT_UNKNOWN,,,
+PULLBACK,INDIANB,EVENT_UNKNOWN IN_NEWS,,,"DCB Bank, South Indian Bank, peers shares see sharp fall; Wipe out ₹7,200 crore investor w | South Indian Bank Share Price News: Price Action and Ratios"
+PULLBACK,IOC,EVENT_UNKNOWN IN_NEWS,,,Indian Oil Share Price - Live NSE: IOC Stock Price & Chart | Indian Oil Corporation director Sujata Sharma exits board on deputation end
+PULLBACK,HINDPETRO,EVENT_UNKNOWN IN_NEWS,,,Hindustan Petroleum Corp Share Price - Live NSE: HINDPETRO Stock Price & Chart
+PULLBACK,CHOLAFIN,EVENT_UNKNOWN,,,
+PULLBACK,DELTACORP,EVENT_UNKNOWN IN_NEWS,,,Delta Corp seeks shareholder approval for ₹300 crore casino sale
 PULLBACK,CAMS,EVENT_UNKNOWN,,,
-PULLBACK,ALIVUS,EVENT_UNKNOWN,,,
-PULLBACK,SEIL,EVENT_UNKNOWN,,,
-PULLBACK,ELECON,EVENT_UNKNOWN,,,
-PULLBACK,CEMPRO,EVENT_UNKNOWN,,,
-PULLBACK,ZENSARTECH,EVENT_UNKNOWN,,,
-PULLBACK,ASHOKA,EVENT_UNKNOWN,,,
+PULLBACK,TATAELXSI,EVENT_UNKNOWN IN_NEWS,,,What Investors Got Wrong About Tata Elxsi Before The Drop
+PULLBACK,JINDALSTEL,EVENT_UNKNOWN IN_NEWS,,,Enviri unit renews 7-year slag contract with Jindal Steel in Oman | Harsco Environmental Secures Contract Renewal with Jindal Steel Oman
+PULLBACK,ALIVUS,EVENT_UNKNOWN IN_NEWS,,,Alivus Life Sciences Downgraded to Hold Amid Mixed Technical and Valuation Signals | Alivus Life Sciences Ltd is Rated Buy
+PULLBACK,MOLBIO,EVENT_UNKNOWN,,,
+PULLBACK,AGARWALEYE,EVENT_UNKNOWN,,,
+PULLBACK,TANLA,EVENT_UNKNOWN,,,
+DIP,SHUKRAMED,EVENT_UNKNOWN IN_NEWS,,,Shukra Medtech board approves ₹526.50 crore convertible warrant issue | Shukra Medtech approves preferential issue of 4.5 crore convertible warrants at Rs 117 eac
 DIP,SRIT,EVENT_UNKNOWN,,,
-DIP,KAJARIACER,EVENT_UNKNOWN IN_NEWS,,,Kajaria Ceramics Downgraded to Buy Amid Mixed Technical and Valuation Signals
-DIP,SPAL,EVENT_UNKNOWN,,,
-DIP,KOPRAN,EVENT_UNKNOWN,,,
-LOCKED,PASHUPATI,EVENT_UNKNOWN IN_NEWS,,,"Pashupati Cotspin Ltd Locks at Lower Circuit With 5.0% Loss — Sellers Queue, No Buyers in "
+DIP,OLAELEC,EVENT_UNKNOWN IN_NEWS,,,Ola Electric: Loosing Market Share in Rising e2w Market
+DIP,ETERNAL,EVENT_UNKNOWN IN_NEWS,,,"Eternal Opens Ether Enterprise AI Platform to External Businesses After Building 5,000 Int | Eternal Share Price: Jefferies Keeps Buy, Rs 430 Target"
+DIP,BHARATFORG,EVENT_UNKNOWN IN_NEWS,,,Bharat Forge Shares Gain As North American Truck Orders Surge 147% In November | Bharat Forge shares jump as North American truck orders hit 3-year high in November
+DIP,THYROCARE,EVENT_UNKNOWN,,,
+DIP,VIJAYA,EVENT_UNKNOWN IN_NEWS,,,Vijaya Diagnostic Centre Ltd Technical Momentum Shifts to Bullish Amid Strong Long-Term Re
+DIP,MOIL,EVENT_UNKNOWN IN_NEWS,,,MOIL cuts manganese ore prices by 5% for December 2026
+DIP,AWFIS,EVENT_UNKNOWN,,,
+LOCKED,PASHUPATI,EVENT_UNKNOWN IN_NEWS,,,"Pashupati Cotspin Ltd Locks at Lower Circuit With 4.99% Loss — Sellers Queue, No Buyers in | Pashupati Cotspin Ltd Locks at Lower Circuit With 5.0% Loss — Sellers Queue, No Buyers in "
 LOCKED,AURUM,EVENT_UNKNOWN,,,

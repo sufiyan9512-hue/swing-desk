@@ -1,56 +1,56 @@
 stocks loaded: 220
-Din har market haal me (F&O universe breadth): {'MIXED': 62, 'WEAK': 27, 'VWEAK': 40, 'STRONG': 56}
-split/bade gap wale windows skip: 0
-Test period: 2026-01-09 se 2026-10-30 (aadha: 2026-06-01)
+Din har market haal me (F&O universe breadth): {'MIXED': 57, 'STRONG': 75, 'WEAK': 23, 'VWEAK': 36}
+split/bade gap wale windows skip: 10
+Test period: 2026-02-04 se 2026-12-04 (aadha: 2026-06-30)
 
 Base = har liquid stock har din (koi setup nahi), wahi exit: market ka apna asar.
-  base 3:15     MIXED   n= 13599 avgR -0.068
-  base 3:15     STRONG  n= 12320 avgR -0.140
-  base 3:15     VWEAK   n=  8781 avgR -0.015
-  base 3:15     WEAK    n=  5713 avgR -0.142
-  base Kal open MIXED   n= 12934 avgR -0.073
-  base Kal open STRONG  n= 11897 avgR -0.158
-  base Kal open VWEAK   n=  7821 avgR -0.057
-  base Kal open WEAK    n=  5334 avgR -0.187
+  base 3:15     MIXED   n= 12526 avgR -0.032
+  base 3:15     STRONG  n= 16246 avgR -0.108
+  base 3:15     VWEAK   n=  7920 avgR +0.012
+  base 3:15     WEAK    n=  5060 avgR +0.020
+  base Kal open MIXED   n= 11871 avgR -0.037
+  base Kal open STRONG  n= 15695 avgR -0.123
+  base Kal open VWEAK   n=  7366 avgR +0.050
+  base Kal open WEAK    n=  4416 avgR -0.103
 
 setup                entry    market      n jeet%    avgR   pehla  doosra    base  pass?
-BOUNCE               3:15     MIXED      73    33  -0.218  -0.271  -0.141  -0.068  
-BOUNCE               Kal open MIXED      67    27  -0.237  -0.361  -0.092  -0.073  
-BOUNCE               3:15     STRONG     24    46  -0.155  -0.153  -0.156  -0.140  
-BOUNCE               Kal open STRONG     20    30  -0.318  -0.311  -0.320  -0.158  
-BOUNCE               3:15     VWEAK      85    45  -0.008  +0.216  -0.207  -0.015  
-BOUNCE               Kal open VWEAK      58    36  -0.155  -0.046  -0.197  -0.057  
-BOUNCE               3:15     WEAK       43    49  -0.027  +0.063  -0.489  -0.142  
-BOUNCE               Kal open WEAK       39    33  -0.215  -0.177  -0.421  -0.187  
-BREAKOUT             3:15     MIXED     148    44  -0.090  -0.095  -0.082  -0.068  
-BREAKOUT             Kal open MIXED     132    45  -0.053  -0.030  -0.086  -0.073  
-BREAKOUT             3:15     STRONG    203    43  -0.119  -0.132  -0.107  -0.140  
-BREAKOUT             Kal open STRONG    201    41  -0.183  -0.244  -0.120  -0.158  
-BREAKOUT             3:15     VWEAK      37    51  +0.085  +0.190  +0.040  -0.015  
-BREAKOUT             Kal open VWEAK      36    39  -0.164  -0.348  -0.060  -0.057  
-BREAKOUT             3:15     WEAK       43    28  -0.390  -0.508  -0.170  -0.142  
-BREAKOUT             Kal open WEAK       29    41  -0.160  -0.333  +0.123  -0.187  
-DIP_A                3:15     MIXED       7    43  -0.023  -0.319  +0.372  -0.068  
-DIP_A                Kal open MIXED       6    50  -0.121  -0.535  +0.709  -0.073  
-DIP_A                3:15     STRONG      3    33  -0.468  -0.356  -0.691  -0.140  
-DIP_A                Kal open STRONG      2     0  -0.830  -1.077  -0.583  -0.158  
-DIP_A                3:15     WEAK        4    50  -0.203  -0.428  +0.472  -0.142  
-DIP_A                Kal open WEAK        3    33  -0.199  -0.410  +0.224  -0.187  
-REVERSAL_DOWNTREND   3:15     MIXED      34    38  -0.183  -0.265  -0.013  -0.068  
-REVERSAL_DOWNTREND   Kal open MIXED      37    35  -0.336  -0.378  -0.236  -0.073  
-REVERSAL_DOWNTREND   3:15     STRONG     13    31  -0.291  +0.129  -0.326  -0.140  
-REVERSAL_DOWNTREND   Kal open STRONG     14    14  -0.505  -0.311  -0.519  -0.158  
-REVERSAL_DOWNTREND   3:15     VWEAK      21    57  -0.073  +0.310  -0.264  -0.015  
-REVERSAL_DOWNTREND   Kal open VWEAK      19    47  -0.077  +0.377  -0.286  -0.057  
-REVERSAL_DOWNTREND   3:15     WEAK       22    27  -0.412  -0.342  -0.854  -0.142  
-REVERSAL_DOWNTREND   Kal open WEAK       21    38  -0.290  -0.252  -0.524  -0.187  
-REVERSAL_UP          3:15     MIXED      24    29  -0.467  -0.853  +0.178  -0.068  
-REVERSAL_UP          Kal open MIXED      26    38  -0.244  -0.293  -0.153  -0.073  
-REVERSAL_UP          3:15     STRONG     20    30  -0.268  +0.101  -0.569  -0.140  
-REVERSAL_UP          Kal open STRONG     20    25  -0.379  -0.242  -0.492  -0.158  
-REVERSAL_UP          3:15     VWEAK       9    67  +0.249  +0.199  +0.311  -0.015  
-REVERSAL_UP          Kal open VWEAK       7    57  +0.342  +0.346  +0.337  -0.057  
-REVERSAL_UP          3:15     WEAK        9    56  +0.037  +0.009  +0.266  -0.142  
-REVERSAL_UP          Kal open WEAK        7    71  +0.216  +0.216  +0.214  -0.187  
+BOUNCE               3:15     MIXED      68    34  -0.204  -0.158  -0.270  -0.032  
+BOUNCE               Kal open MIXED      62    27  -0.210  -0.240  -0.173  -0.037  
+BOUNCE               3:15     STRONG     35    46  -0.135  +0.130  -0.273  -0.108  
+BOUNCE               Kal open STRONG     27    22  -0.331  +0.100  -0.547  -0.123  
+BOUNCE               3:15     VWEAK      80    55  +0.070  +0.275  -0.066  +0.012  
+BOUNCE               Kal open VWEAK      54    57  +0.065  +0.038  +0.071  +0.050  
+BOUNCE               3:15     WEAK       25    52  +0.061  +0.067  +0.042  +0.020  
+BOUNCE               Kal open WEAK       24    29  -0.265  -0.413  +0.181  -0.103  
+BREAKOUT             3:15     MIXED     134    50  +0.048  +0.048  +0.048  -0.032  
+BREAKOUT             Kal open MIXED     122    47  +0.026  +0.009  +0.047  -0.037  
+BREAKOUT             3:15     STRONG    273    42  -0.110  -0.091  -0.128  -0.108  
+BREAKOUT             Kal open STRONG    262    42  -0.171  -0.199  -0.138  -0.123  
+BREAKOUT             3:15     VWEAK      33    58  +0.125  +0.358  +0.074  +0.012  
+BREAKOUT             Kal open VWEAK      31    55  +0.150  +0.185  +0.138  +0.050  
+BREAKOUT             3:15     WEAK       49    47  +0.047  -0.003  +0.095  +0.020  
+BREAKOUT             Kal open WEAK       38    47  +0.129  -0.133  +0.419  -0.103  
+DIP_A                3:15     MIXED       8    38  -0.149  -0.122  -0.230  -0.032  
+DIP_A                Kal open MIXED       7    43  -0.251  -0.265  -0.215  -0.037  
+DIP_A                3:15     STRONG      5    60  -0.046  -0.356  +0.160  -0.108  
+DIP_A                Kal open STRONG      4    25  -0.346  -1.077  -0.103  -0.123  
+DIP_A                3:15     WEAK        3    67  +0.205  +0.072  +0.472  +0.020  
+DIP_A                Kal open WEAK        3    33  -0.199  -0.410  +0.224  -0.103  
+REVERSAL_DOWNTREND   3:15     MIXED      33    39  -0.130  -0.188  -0.027  -0.032  
+REVERSAL_DOWNTREND   Kal open MIXED      33    39  -0.222  -0.216  -0.233  -0.037  
+REVERSAL_DOWNTREND   3:15     STRONG     15    33  -0.313  -0.336  -0.297  -0.108  
+REVERSAL_DOWNTREND   Kal open STRONG     15    20  -0.442  -0.735  -0.246  -0.123  
+REVERSAL_DOWNTREND   3:15     VWEAK      18    56  -0.056  +0.363  -0.217  +0.012  
+REVERSAL_DOWNTREND   Kal open VWEAK      18    50  +0.117  +0.395  +0.010  +0.050  
+REVERSAL_DOWNTREND   3:15     WEAK       15    33  -0.080  -0.514  +0.786  +0.020  
+REVERSAL_DOWNTREND   Kal open WEAK       14    36  -0.082  -0.664  +0.965  -0.103  
+REVERSAL_UP          3:15     MIXED      21    33  -0.345  -0.533  -0.039  -0.032  
+REVERSAL_UP          Kal open MIXED      23    39  -0.207  -0.093  -0.383  -0.037  
+REVERSAL_UP          3:15     STRONG     27    37  -0.161  +0.101  -0.292  -0.108  
+REVERSAL_UP          Kal open STRONG     26    31  -0.302  -0.242  -0.334  -0.123  
+REVERSAL_UP          3:15     VWEAK       7    71  +0.333  +0.362  +0.311  +0.012  
+REVERSAL_UP          Kal open VWEAK       6    50  +0.332  +0.328  +0.337  +0.050  
+REVERSAL_UP          3:15     WEAK        4    50  -0.095  -0.070  -0.121  +0.020  
+REVERSAL_UP          Kal open WEAK        3    33  -0.123  -0.104  -0.132  -0.103  
 
 PASS rule: n>=40, avgR>=+0.05, dono aadhe plus, aur base se 0.05R+ behtar. Data ~1 saal (F&O stocks), isliye nateeja kachha hai.

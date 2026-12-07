@@ -1,66 +1,67 @@
 setup,symbol,flags,next_event,last_announcement,headlines
-BREAKOUT,COHANCE,EVENT_UNKNOWN IN_NEWS,,,Cohance Lifesciences Signals Bullish Breakout on Daily Chart Pattern | Cohance Lifesciences Ltd Stock Signals a Strong Bullish Breakout on the Daily Timeframe: C
-BREAKOUT,URBANCO,EVENT_UNKNOWN,,,
-BREAKOUT,BEL,EVENT_UNKNOWN IN_NEWS,,,BEL Share Price | Bharat Electronics: Defence Electronics Growth Extends into New Technology Areas
-BREAKOUT,ENRIN,EVENT_UNKNOWN IN_NEWS,,,"Siemens Energy AG (SMEGF) Stock Price, News, Quote & History | Siemens Energy AG (ENR.DE) stock price, news, quote and history"
-BREAKOUT,UNOMINDA,EVENT_UNKNOWN IN_NEWS,,,"Trade Spotlight: How should you trade Bharat Dynamics, Fractal Analytics, Uno Minda, Kajar"
-BREAKOUT,MARSONS,EVENT_UNKNOWN IN_NEWS,,,Marsons Ltd. Share Price at 52-Week High | Valuation View | Marsons Ltd. 52 Week High Streak After Another Near High
-BREAKOUT,SRF,EVENT_UNKNOWN,,,
-BREAKOUT,CIEINDIA,EVENT_UNKNOWN,,,
-BREAKOUT,QPOWER,EVENT_UNKNOWN IN_NEWS,,,Quality Power QPOWER Preferential Allotment for Winwin Acquisition
-BREAKOUT,INDGN,EVENT_UNKNOWN IN_NEWS,,,Indegene Ltd Technical Momentum Shifts to Bullish Amid Strong Price Performance
-BREAKOUT,IDEAFORGE,EVENT_UNKNOWN,,,
-BREAKOUT,KAJARIACER,EVENT_UNKNOWN IN_NEWS,,,"Trade Spotlight: How should you trade Bharat Dynamics, Fractal Analytics, Uno Minda, Kajar | How to trade Bharat Dynamics, Fractal Analytics, Uno Minda, Kajaria Ceramics?"
-BREAKOUT,FINEORG,EVENT_UNKNOWN,,,
-BREAKOUT,JAYBARMARU,EVENT_UNKNOWN IN_NEWS,,,Jay Bharat Maruti (NSE:JAYBARMARU): What Is the Special Window for Physical Share Transfer
-BREAKOUT,KITEX,EVENT_UNKNOWN,,,
-BREAKOUT,CYIENT,EVENT_UNKNOWN,,,
-BREAKOUT,FORTIS,EVENT_UNKNOWN IN_NEWS,,,"Fortis Healthcare moves NCLT to oppose Shivinder Mohan Singh's insolvency plea, seeks reje"
-BREAKOUT,SUDEEPPHRM,EVENT_UNKNOWN,,,
-BREAKOUT,KARAMTARA,EVENT_UNKNOWN IN_NEWS,,,KARAMTARA ENGINEERING L Share Price
-BREAKOUT,ARFIN,EVENT_UNKNOWN,,,
-PREBREAK,HDFCBANK,EVENT_UNKNOWN IN_NEWS,,,"Retail favourites! Reliance Industries, HDFC Bank among top 10 stocks with highest retail  | HDFC Bank Limited (HDB) Stock Price, News, Quote & History"
-PREBREAK,FLUOROCHEM,EVENT_UNKNOWN,,,
-PREBREAK,JKTYRE,EVENT_UNKNOWN IN_NEWS,,,"JK Tyre ties up with HPCL to offer products, services at over 100 fuel outlets | JK Tyre & HPCL Partner for Tyre Sales & Services at Fuel Outlets"
-PREBREAK,DEEPAKFERT,EVENT_UNKNOWN,,,
-PREBREAK,FREDUN,EVENT_UNKNOWN,,,
-PREBREAK,KPL,EVENT_UNKNOWN,,,
-PREBREAK,UBL,EVENT_UNKNOWN,,,
-PREBREAK,NEPHROPLUS,EVENT_UNKNOWN,,,
-PREBREAK,INDRAMEDCO,EVENT_UNKNOWN,,,
-PULLBACK,BHARTIARTL,EVENT_UNKNOWN IN_NEWS,,,"Bharti Airtel Limited (BHARTIARTL.NS) stock price, news, quote and history | Bharti Airtel Share Price Prediction for Tomorrow: Key Levels for 4 Dec 2026"
-PULLBACK,INDUSINDBK,EVENT_UNKNOWN IN_NEWS,,,"Buzzing Stocks: Wipro, Reliance, PSP Projects, Bajaj Electricals, Hero MotoCorp, TCP, Mahi | Banking sector stocks today, December 4: City Union Bank falls 4.19%, IndusInd Bank declin"
-PULLBACK,PAYTM,EVENT_UNKNOWN,,,
-PULLBACK,CANBK,EVENT_UNKNOWN,,,
-PULLBACK,LENSKART,EVENT_UNKNOWN,,,
-PULLBACK,POWERGRID,EVENT_UNKNOWN IN_NEWS,,,Power Grid seeks ₹2.2 lakh crore borrowing limit at AGM | Colombia moves to shore up fragile Caribbean power grid
-PULLBACK,HCLTECH,EVENT_UNKNOWN,,,
-PULLBACK,RADICO,EVENT_UNKNOWN IN_NEWS,,,Radico Khaitan seeks shareholder approval for Dilip Kumar Banthiya as Whole-time Director | Radico Khaitan Schedules 1x1 Investor Meeting With Sundaram Mutual Fund On December 9
-PULLBACK,TVSMOTOR,EVENT_UNKNOWN IN_NEWS,,,"Top stocks to watch today: Tata Steel, Dr Reddy's, TVS Motor, Paras Defence, IEX and 10 ot | TVS Motor doubles Indonesia plant capacity to 500,000 units"
-PULLBACK,HDFCLIFE,EVENT_UNKNOWN IN_NEWS,,,HDFC Life among 4 stocks closing below 200-DMA | HDFC Life Insurance Share Price - Live NSE: HDFCLIFE Stock Price & Chart
-PULLBACK,LICI,EVENT_UNKNOWN IN_NEWS,,,HDFC Life Insurance Share Price - Live NSE: HDFCLIFE Stock Price & Chart | TPLL Share Price Today - TPL Life Insurance Ltd
-PULLBACK,WIPRO,EVENT_UNKNOWN IN_NEWS,,,"Wipro Share Price Live Updates: Wipro Bonus Updates | Buzzing Stocks: Wipro, Reliance, PSP Projects, Bajaj Electricals, Hero MotoCorp, TCP, Mahi"
-PULLBACK,VBL,EVENT_UNKNOWN,,,
-PULLBACK,INDIANB,EVENT_UNKNOWN IN_NEWS,,,Golden Cross Confirmed: Do Indian Bank's Other Technical Indicators Agree?
-PULLBACK,IOC,EVENT_UNKNOWN IN_NEWS,,,Indian Oil FY26 net profit rises to 368B rupees
-PULLBACK,HINDPETRO,EVENT_UNKNOWN,,,
-PULLBACK,CHOLAFIN,EVENT_UNKNOWN,,,
-PULLBACK,DELTACORP,EVENT_UNKNOWN,,,
-PULLBACK,CAMS,EVENT_UNKNOWN,,,
-PULLBACK,TATAELXSI,EVENT_UNKNOWN,,,
-PULLBACK,JINDALSTEL,EVENT_UNKNOWN,,,
-PULLBACK,ALIVUS,EVENT_UNKNOWN,,,
-PULLBACK,MOLBIO,EVENT_UNKNOWN IN_NEWS,,,MOLBIO DIAGNOSTICS LTD Share Price
-PULLBACK,AGARWALEYE,EVENT_UNKNOWN,,,
-PULLBACK,TANLA,EVENT_UNKNOWN,,,
-DIP,SHUKRAMED,EVENT_UNKNOWN IN_NEWS,,,"Shukra Medtech board approves ₹526.50 crore convertible warrant issue | Shukra Medtech Plans Rs 526.50 Crore Promoter Warrant Issue, Shares Gain 2 Per Cent"
-DIP,SRIT,EVENT_UNKNOWN,,,
-DIP,OLAELEC,EVENT_UNKNOWN IN_NEWS,,,Ola Electric shares jump 18% after four-day losing streak | Ola Electric Mobility Ltd Surges 8.87% to Day's High of Rs 31.1 — Outperforms Sector by 8 
-DIP,ETERNAL,EVENT_UNKNOWN IN_NEWS,,,Eternal Limited Completes ₹156 Crore Adonmo-Mygate Share Deal | Eternal Completes Share Swap Transaction With Mygate
-DIP,BHARATFORG,EVENT_UNKNOWN IN_NEWS,,,Bharat Forge Shares Gain As North American Truck Orders Surge 147% In November
-DIP,THYROCARE,EVENT_UNKNOWN,,,
-DIP,VIJAYA,EVENT_UNKNOWN,,,
-DIP,MOIL,EVENT_UNKNOWN IN_NEWS,,,MOIL cuts manganese ore prices by 5% for December 2026
-DIP,AWFIS,EVENT_UNKNOWN IN_NEWS,,,Awfis Space Solutions Q1FY27 revenue up 27% to ₹4.25B
-LOCKED,PASHUPATI,EVENT_UNKNOWN,,,
-LOCKED,AURUM,EVENT_UNKNOWN,,,
+BREAKOUT,PARAS,none,,,
+BREAKOUT,KSHINTL,none,,,
+BREAKOUT,BALRAMCHIN,none,,2026-12-05 Analysts/Institutional Investor Meet/Con. Call Updates,
+BREAKOUT,HINDUNILVR,none,,,
+BREAKOUT,SYNCOMF,none,,,
+BREAKOUT,RBLBANK,none,,,
+BREAKOUT,PARAGMILK,none,,,
+BREAKOUT,FLUOROCHEM,none,,,
+BREAKOUT,AEROPLANE,none,,2026-12-05 Investor Presentation,
+BREAKOUT,KRISHNADEF,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-06 Resignation of Director/KMP/SMP,Krishna Defence (NSE:KRISHNADEF): Who Has Left as CEO of Its Dairy Division? | Krishna Defence (NSE:KRISHNADEF) Announces CEO Resignation from Dairy Division
+BREAKOUT,IDEAFORGE,none,,,
+BREAKOUT,SUDEEPPHRM,NEW_ANNOUNCEMENT,,2026-12-05 General Updates,
+BREAKOUT,STARHEALTH,none,,,
+BREAKOUT,AKUMS,none,,,
+BREAKOUT,DALMIASUG,IN_NEWS,,,What Dalmia Bharat Bears Saw Before The Fall
+BREAKOUT,SBCL,none,,,
+BREAKOUT,RPEL,IN_NEWS,,2026-12-05 Analysts/Institutional Investor Meet/Con. Call Updates,Raghav Productivity Enhancers schedules investor meet with WhiteOak
+BREAKOUT,ARFIN,none,,,
+PREBREAK,DELHIVERY,none,,,
+PREBREAK,BELRISE,none,,,
+PREBREAK,SAMBHV,none,,,
+PREBREAK,SHAILY,none,,,
+PREBREAK,JKTYRE,none,,,
+PREBREAK,VIJAYA,none,,,
+PREBREAK,TI,none,,,
+PREBREAK,UBL,none,,,
+PREBREAK,FREDUN,none,,,
+PREBREAK,PGHL,none,,,
+PREBREAK,NEPHROPLUS,none,,,
+PULLBACK,BAJFINANCE,IN_NEWS,,,Bajaj Finance Share Price Highlights: Bajaj Finance Stock Price History | UBS issues #39;sell#39; tag on Bajaj Finance before housing unit board meet over listing
+PULLBACK,BHARTIARTL,IN_NEWS,,,"Bharti Airtel, Eternal among 8 largecap stocks Axis Securities sees rising up to 23% | Bharti Airtel Share Price Highlights: Bharti Airtel Stock Price History"
+PULLBACK,HEROMOTOCO,IN_NEWS,,2026-12-05 Copy of Newspaper Publication,"Buzzing Stocks: Wipro, Reliance, PSP Projects, Bajaj Electricals, Hero MotoCorp, TCP, Mahi"
+PULLBACK,FEDERALBNK,none,,,
+PULLBACK,MOTHERSON,none,,,
+PULLBACK,NTPC,none,,,
+PULLBACK,SUNPHARMA,none,,,
+PULLBACK,GVT&D,none,,,
+PULLBACK,TVSMOTOR,IN_NEWS,,,TVS Motor to invest over $50 million to double Indonesia capacity to 5 lakh units
+PULLBACK,INDIANB,none,,,
+PULLBACK,PATANJALI,IN_NEWS,,,"Upcoming dividends, stock splits, buyback this week: Steel City Securities, Patanjali Food | Patanjali Foods Ltd is Rated Strong Sell"
+PULLBACK,ENGINERSIN,IN_NEWS,,,"Harsha Engineers International Ltd is Rated Hold | SpaceX pays welders, plumbers more than engineers; billionaire COO Gwynne Shotwell explain"
+PULLBACK,NYKAA,none,,,
+PULLBACK,HDFCLIFE,none,,,
+PULLBACK,JSWSTEEL,none,,,
+PULLBACK,GMRAIRPORT,NEW_ANNOUNCEMENT,,2026-12-06 Updates,
+PULLBACK,UPL,EVENT_7D,2026-12-08 Fund Raising,,
+PULLBACK,PIDILITIND,none,,,
+PULLBACK,ICICIGI,none,,,
+PULLBACK,ZYDUSLIFE,IN_NEWS,,,"Zydus Lifesciences USFDA inspection ends with NIL observations | Stocks to Watch Today: Adani Ports, Brainbees, Zydus Lifesciences, Oswal Pumps, Saatvik Gr"
+PULLBACK,EMCURE,none,,,
+PULLBACK,NUVAMA,none,,,
+PULLBACK,MINDACORP,none,,,
+PULLBACK,TANLA,none,,,
+PULLBACK,KAJARIACER,none,,,
+DIP,SHUKRAMED,none,,2026-12-05 Shareholders meeting,
+DIP,DOMS,none,,,
+DIP,TATAINVEST,none,,,
+DIP,NESTLEIND,IN_NEWS,,,Nestle India Share Price Highlights: Nestle India Stock Price History
+DIP,PRESTIGE,none,,,
+DIP,JAMNAAUTO,none,,,
+DIP,DAMCAPITAL,none,,,
+DIP,KFINTECH,none,,,
+DIP,UTTAMSUGAR,none,,,
+DIP,SWANCORP,none,,,
+LOCKED,PASHUPATI,none,,,
+LOCKED,AURUM,none,,,

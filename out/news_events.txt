@@ -1,100 +1,46 @@
-NEWS/EVENTS CHECK 2026-12-04 16:55 IST
-screen data date: 2026-12-03 | candidates: 54
+NEWS/EVENTS CHECK 2026-12-07 08:04 IST
+screen data date: 2026-12-04 | candidates: 54
 NSE event calendar FAIL: HTTP Error 403: Forbidden
-event calendar (symbol-wise) bhi FAIL: result dates is run me nahi mile
-event calendar check nahi hua: AGARWALEYE,ALIVUS,ARFIN,AURUM,AWFIS,BEL,BHARATFORG,BHARTIARTL,CAMS,CANBK,CHOLAFIN,CIEINDIA,COHANCE,CYIENT,DEEPAKFERT,DELTACORP,ENRIN,ETERNAL,FINEORG,FLUOROCHEM,FORTIS,FREDUN,HCLTECH,HDFCBANK,HDFCLIFE,HINDPETRO,IDEAFORGE,INDGN,INDIANB,INDRAMEDCO,INDUSINDBK,IOC,JAYBARMARU,JINDALSTEL,JKTYRE,KAJARIACER,KARAMTARA,KITEX,KPL,LENSKART,LICI,MARSONS,MOIL,MOLBIO,NEPHROPLUS,OLAELEC,PASHUPATI,PAYTM,POWERGRID,QPOWER,RADICO,SHUKRAMED,SRF,SRIT,SUDEEPPHRM,TANLA,TATAELXSI,THYROCARE,TVSMOTOR,UBL,UNOMINDA,URBANCO,VBL,VIJAYA,WIPRO
-locked stocks added for announcements: PASHUPATI,AURUM,SHUKRAMED,SRIT,OLAELEC,ETERNAL,BHARATFORG,THYROCARE,VIJAYA,MOIL,AWFIS
-NSE announcements FAIL: HTTP Error 403: Forbidden
-NSE announcements fetched for 0 of 65 symbols
+NSE event calendar (symbol-wise): OK for 66 symbols
+locked stocks added for announcements: PASHUPATI,AURUM,SHUKRAMED,DOMS,TATAINVEST,NESTLEIND,PRESTIGE,JAMNAAUTO,DAMCAPITAL,KFINTECH,UTTAMSUGAR,SWANCORP
+NSE announcements fetched for 66 of 66 symbols
 BSE FAIL: HTTP Error 403: Forbidden
 RSS ET Markets: OK, 50 items
 RSS Business Standard FAIL: HTTP Error 403: Forbidden
 RSS Moneycontrol: OK, 15 items
 RSS Moneycontrol: OK, 4 items
 RSS Mint: OK, 35 items
-Google News FAIL (CAMS): HTTP Error 429: Too Many Requests
-Google News: 67 of 71 symbols, 200 headlines
-PDF saar: 0 naye bane, 0 nahi bane, 0 pehle ke reuse (AI key: nahi)
-announcements.json: 0 symbols with announcements in last 3 days
-COHANCE      BREAKOUT   EVENT_UNKNOWN IN_NEWS              |  |  | Cohance Lifesciences Signals Bullish Breakout on Daily Chart Pattern | Cohance Lifesciences Ltd Stock Signals a Strong Bullish Breakout on the Daily Timeframe: C
-URBANCO      BREAKOUT   EVENT_UNKNOWN                      |  |  | 
-BEL          BREAKOUT   EVENT_UNKNOWN IN_NEWS              |  |  | BEL Share Price | Bharat Electronics: Defence Electronics Growth Extends into New Technology Areas
-ENRIN        BREAKOUT   EVENT_UNKNOWN IN_NEWS              |  |  | Siemens Energy AG (SMEGF) Stock Price, News, Quote & History | Siemens Energy AG (ENR.DE) stock price, news, quote and history
-UNOMINDA     BREAKOUT   EVENT_UNKNOWN IN_NEWS              |  |  | Trade Spotlight: How should you trade Bharat Dynamics, Fractal Analytics, Uno Minda, Kajar
-MARSONS      BREAKOUT   EVENT_UNKNOWN IN_NEWS              |  |  | Marsons Ltd. Share Price at 52-Week High | Valuation View | Marsons Ltd. 52 Week High Streak After Another Near High
-SRF          BREAKOUT   EVENT_UNKNOWN                      |  |  | 
-CIEINDIA     BREAKOUT   EVENT_UNKNOWN                      |  |  | 
-QPOWER       BREAKOUT   EVENT_UNKNOWN IN_NEWS              |  |  | Quality Power QPOWER Preferential Allotment for Winwin Acquisition
-INDGN        BREAKOUT   EVENT_UNKNOWN IN_NEWS              |  |  | Indegene Ltd Technical Momentum Shifts to Bullish Amid Strong Price Performance
-IDEAFORGE    BREAKOUT   EVENT_UNKNOWN                      |  |  | 
-KAJARIACER   BREAKOUT   EVENT_UNKNOWN IN_NEWS              |  |  | Trade Spotlight: How should you trade Bharat Dynamics, Fractal Analytics, Uno Minda, Kajar | How to trade Bharat Dynamics, Fractal Analytics, Uno Minda, Kajaria Ceramics?
-FINEORG      BREAKOUT   EVENT_UNKNOWN                      |  |  | 
-JAYBARMARU   BREAKOUT   EVENT_UNKNOWN IN_NEWS              |  |  | Jay Bharat Maruti (NSE:JAYBARMARU): What Is the Special Window for Physical Share Transfer
-KITEX        BREAKOUT   EVENT_UNKNOWN                      |  |  | 
-CYIENT       BREAKOUT   EVENT_UNKNOWN                      |  |  | 
-FORTIS       BREAKOUT   EVENT_UNKNOWN IN_NEWS              |  |  | Fortis Healthcare moves NCLT to oppose Shivinder Mohan Singh's insolvency plea, seeks reje
-SUDEEPPHRM   BREAKOUT   EVENT_UNKNOWN                      |  |  | 
-KARAMTARA    BREAKOUT   EVENT_UNKNOWN IN_NEWS              |  |  | KARAMTARA ENGINEERING L Share Price
-ARFIN        BREAKOUT   EVENT_UNKNOWN                      |  |  | 
-HDFCBANK     PREBREAK   EVENT_UNKNOWN IN_NEWS              |  |  | Retail favourites! Reliance Industries, HDFC Bank among top 10 stocks with highest retail  | HDFC Bank Limited (HDB) Stock Price, News, Quote & History
-FLUOROCHEM   PREBREAK   EVENT_UNKNOWN                      |  |  | 
-JKTYRE       PREBREAK   EVENT_UNKNOWN IN_NEWS              |  |  | JK Tyre ties up with HPCL to offer products, services at over 100 fuel outlets | JK Tyre & HPCL Partner for Tyre Sales & Services at Fuel Outlets
-DEEPAKFERT   PREBREAK   EVENT_UNKNOWN                      |  |  | 
-FREDUN       PREBREAK   EVENT_UNKNOWN                      |  |  | 
-KPL          PREBREAK   EVENT_UNKNOWN                      |  |  | 
-UBL          PREBREAK   EVENT_UNKNOWN                      |  |  | 
-NEPHROPLUS   PREBREAK   EVENT_UNKNOWN                      |  |  | 
-INDRAMEDCO   PREBREAK   EVENT_UNKNOWN                      |  |  | 
-BHARTIARTL   PULLBACK   EVENT_UNKNOWN IN_NEWS              |  |  | Bharti Airtel Limited (BHARTIARTL.NS) stock price, news, quote and history | Bharti Airtel Share Price Prediction for Tomorrow: Key Levels for 4 Dec 2026
-INDUSINDBK   PULLBACK   EVENT_UNKNOWN IN_NEWS              |  |  | Buzzing Stocks: Wipro, Reliance, PSP Projects, Bajaj Electricals, Hero MotoCorp, TCP, Mahi | Banking sector stocks today, December 4: City Union Bank falls 4.19%, IndusInd Bank declin
-PAYTM        PULLBACK   EVENT_UNKNOWN                      |  |  | 
-CANBK        PULLBACK   EVENT_UNKNOWN                      |  |  | 
-LENSKART     PULLBACK   EVENT_UNKNOWN                      |  |  | 
-POWERGRID    PULLBACK   EVENT_UNKNOWN IN_NEWS              |  |  | Power Grid seeks ₹2.2 lakh crore borrowing limit at AGM | Colombia moves to shore up fragile Caribbean power grid
-HCLTECH      PULLBACK   EVENT_UNKNOWN                      |  |  | 
-RADICO       PULLBACK   EVENT_UNKNOWN IN_NEWS              |  |  | Radico Khaitan seeks shareholder approval for Dilip Kumar Banthiya as Whole-time Director | Radico Khaitan Schedules 1x1 Investor Meeting With Sundaram Mutual Fund On December 9
-TVSMOTOR     PULLBACK   EVENT_UNKNOWN IN_NEWS              |  |  | Top stocks to watch today: Tata Steel, Dr Reddy's, TVS Motor, Paras Defence, IEX and 10 ot | TVS Motor doubles Indonesia plant capacity to 500,000 units
-HDFCLIFE     PULLBACK   EVENT_UNKNOWN IN_NEWS              |  |  | HDFC Life among 4 stocks closing below 200-DMA | HDFC Life Insurance Share Price - Live NSE: HDFCLIFE Stock Price & Chart
-LICI         PULLBACK   EVENT_UNKNOWN IN_NEWS              |  |  | HDFC Life Insurance Share Price - Live NSE: HDFCLIFE Stock Price & Chart | TPLL Share Price Today - TPL Life Insurance Ltd
-WIPRO        PULLBACK   EVENT_UNKNOWN IN_NEWS              |  |  | Wipro Share Price Live Updates: Wipro Bonus Updates | Buzzing Stocks: Wipro, Reliance, PSP Projects, Bajaj Electricals, Hero MotoCorp, TCP, Mahi
-VBL          PULLBACK   EVENT_UNKNOWN                      |  |  | 
-INDIANB      PULLBACK   EVENT_UNKNOWN IN_NEWS              |  |  | Golden Cross Confirmed: Do Indian Bank's Other Technical Indicators Agree?
-IOC          PULLBACK   EVENT_UNKNOWN IN_NEWS              |  |  | Indian Oil FY26 net profit rises to 368B rupees
-HINDPETRO    PULLBACK   EVENT_UNKNOWN                      |  |  | 
-CHOLAFIN     PULLBACK   EVENT_UNKNOWN                      |  |  | 
-DELTACORP    PULLBACK   EVENT_UNKNOWN                      |  |  | 
-CAMS         PULLBACK   EVENT_UNKNOWN                      |  |  | 
-TATAELXSI    PULLBACK   EVENT_UNKNOWN                      |  |  | 
-JINDALSTEL   PULLBACK   EVENT_UNKNOWN                      |  |  | 
-ALIVUS       PULLBACK   EVENT_UNKNOWN                      |  |  | 
-MOLBIO       PULLBACK   EVENT_UNKNOWN IN_NEWS              |  |  | MOLBIO DIAGNOSTICS LTD Share Price
-AGARWALEYE   PULLBACK   EVENT_UNKNOWN                      |  |  | 
-TANLA        PULLBACK   EVENT_UNKNOWN                      |  |  | 
-SHUKRAMED    DIP        EVENT_UNKNOWN IN_NEWS              |  |  | Shukra Medtech board approves ₹526.50 crore convertible warrant issue | Shukra Medtech Plans Rs 526.50 Crore Promoter Warrant Issue, Shares Gain 2 Per Cent
-SRIT         DIP        EVENT_UNKNOWN                      |  |  | 
-OLAELEC      DIP        EVENT_UNKNOWN IN_NEWS              |  |  | Ola Electric shares jump 18% after four-day losing streak | Ola Electric Mobility Ltd Surges 8.87% to Day's High of Rs 31.1 — Outperforms Sector by 8 
-ETERNAL      DIP        EVENT_UNKNOWN IN_NEWS              |  |  | Eternal Limited Completes ₹156 Crore Adonmo-Mygate Share Deal | Eternal Completes Share Swap Transaction With Mygate
-BHARATFORG   DIP        EVENT_UNKNOWN IN_NEWS              |  |  | Bharat Forge Shares Gain As North American Truck Orders Surge 147% In November
-THYROCARE    DIP        EVENT_UNKNOWN                      |  |  | 
-VIJAYA       DIP        EVENT_UNKNOWN                      |  |  | 
-MOIL         DIP        EVENT_UNKNOWN IN_NEWS              |  |  | MOIL cuts manganese ore prices by 5% for December 2026
-AWFIS        DIP        EVENT_UNKNOWN IN_NEWS              |  |  | Awfis Space Solutions Q1FY27 revenue up 27% to ₹4.25B
-PASHUPATI    LOCKED     EVENT_UNKNOWN                      |  |  | 
-AURUM        LOCKED     EVENT_UNKNOWN                      |  |  | 
-Symbols with no flags: 0. Top market headlines:
-  [ET Markets] Goldman Sachs, JPMorgan and other Wall Street banks see more upside in Jio Platforms after its bumper IPO
-  [ET Markets] FIIs pare stakes in 19 midcap stocks for 4 straight quarters, shares crash up to 52% in a year
-  [ET Markets] Tech Mahindra Share Price Live Updates: Tech Mahindra Bonus Updates
-  [ET Markets] Wipro Share Price Live Updates: Wipro Bonus Updates
-  [ET Markets] ICICI Bank Share Price Live Updates: Newspaper Advertisement - Special Window For Transfer And Dematerialisati
-  [ET Markets] Retail favourites! Reliance Industries, HDFC Bank among top 10 stocks with highest retail holdings by value in
-  [ET Markets] Max Healthcare among 6 stocks showing White Marubozu Pattern
-  [ET Markets] Vedanta Aluminium Metal among 3 stocks closing below VWAP
-  [ET Markets] Brainbees Solutions among 5 stocks showing RSI Trending Up
-  [ET Markets] India’s growth-stock trade roars back after a bruising 2025
-  [ET Markets] HDFC Life among 4 stocks closing below 200-DMA
-  [ET Markets] Silver tumbles nearly 6%, gold slides 2.5% on MCX as dollar strengthens ahead of US jobs data: Gold Silver Rat
-  [ET Markets] Stock Market Highlights: Sensex snaps 3-day losing run, ends 430 pts higher, Nifty near 25,700; HCL Tech jumps
-  [ET Markets] IEX incorporates wholly-owned subsidiary for mineral trading
-  [ET Markets] Morgan Stanley raises NSE target price by 20% to Rs 2,785; raises FY27-FY29 EPS estimates
+Google News: 73 of 73 symbols, 192 headlines
+PDF saar: 0 naye bane, 16 nahi bane, 0 pehle ke reuse (AI key: nahi)
+announcements.json: 23 symbols with announcements in last 3 days
+KRISHNADEF   BREAKOUT   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-06 Resignation of Director/KMP/SMP | Krishna Defence (NSE:KRISHNADEF): Who Has Left as CEO of Its Dairy Division? | Krishna Defence (NSE:KRISHNADEF) Announces CEO Resignation from Dairy Division
+SUDEEPPHRM   BREAKOUT   NEW_ANNOUNCEMENT                   |  | 2026-12-05 General Updates | 
+DALMIASUG    BREAKOUT   IN_NEWS                            |  |  | What Dalmia Bharat Bears Saw Before The Fall
+RPEL         BREAKOUT   IN_NEWS                            |  | 2026-12-05 Analysts/Institutional Investor Meet/Con. Call Updates | Raghav Productivity Enhancers schedules investor meet with WhiteOak
+BAJFINANCE   PULLBACK   IN_NEWS                            |  |  | Bajaj Finance Share Price Highlights: Bajaj Finance Stock Price History | UBS issues #39;sell#39; tag on Bajaj Finance before housing unit board meet over listing
+BHARTIARTL   PULLBACK   IN_NEWS                            |  |  | Bharti Airtel, Eternal among 8 largecap stocks Axis Securities sees rising up to 23% | Bharti Airtel Share Price Highlights: Bharti Airtel Stock Price History
+HEROMOTOCO   PULLBACK   IN_NEWS                            |  | 2026-12-05 Copy of Newspaper Publication | Buzzing Stocks: Wipro, Reliance, PSP Projects, Bajaj Electricals, Hero MotoCorp, TCP, Mahi
+TVSMOTOR     PULLBACK   IN_NEWS                            |  |  | TVS Motor to invest over $50 million to double Indonesia capacity to 5 lakh units
+PATANJALI    PULLBACK   IN_NEWS                            |  |  | Upcoming dividends, stock splits, buyback this week: Steel City Securities, Patanjali Food | Patanjali Foods Ltd is Rated Strong Sell
+ENGINERSIN   PULLBACK   IN_NEWS                            |  |  | Harsha Engineers International Ltd is Rated Hold | SpaceX pays welders, plumbers more than engineers; billionaire COO Gwynne Shotwell explain
+GMRAIRPORT   PULLBACK   NEW_ANNOUNCEMENT                   |  | 2026-12-06 Updates | 
+UPL          PULLBACK   EVENT_7D                           | 2026-12-08 Fund Raising |  | 
+ZYDUSLIFE    PULLBACK   IN_NEWS                            |  |  | Zydus Lifesciences USFDA inspection ends with NIL observations | Stocks to Watch Today: Adani Ports, Brainbees, Zydus Lifesciences, Oswal Pumps, Saatvik Gr
+NESTLEIND    DIP        IN_NEWS                            |  |  | Nestle India Share Price Highlights: Nestle India Stock Price History
+Symbols with no flags: 52. Top market headlines:
+  [ET Markets] Sensex Today | Nifty 50 | Stock Market Live Updates: GIFT Nifty signals a positive start; Asian shares trade l
+  [ET Markets] Bharti Airtel, Eternal among 8 largecap stocks Axis Securities sees rising up to 23%
+  [ET Markets] SpiceJet Q4 Results: Net loss widens to Rs 705 crore; fundraise to put airline on ‘stable footing’, says MD Aj
+  [ET Markets] Wall Street's 23-hour trading shift: Opportunity or a risky bet?
+  [ET Markets] Empower India among 4 penny stocks that crashed up to 71% in six months
+  [ET Markets] Jensen Huang Grilled by US Senators: Confessions, Chip Smuggling &amp; Unanswered Questions
+  [ET Markets] Concurrent Gainers: 4 stocks gain for 5 days in a row
+  [ET Markets] Coal India and Infosys among 5 stocks with highest dividend yield. Do you own any?
+  [ET Markets] Weekly Winners! 7 Nifty 500 stocks delivered double-digit returns of up to 24%
+  [ET Markets] LG Electronics, Dr Lal PathLabs among 7 mid and small cap stocks Axis Securities is bullish on, with up to 31%
+  [ET Markets] Sebi's new CAS rules kick in December 7. Here's what F&amp;O traders should know
+  [ET Markets] Indian equities may rebound in 2027, Nifty 50 seen at 28,500 as earnings growth accelerates: Goldman Sachs
+  [ET Markets] IREDA board approves Rs 2,994 cr fundraise via QIP
+  [ET Markets] Tax dept issues uniform, clear procedures for foreign investors to claim tax treaty benefits
+  [ET Markets] Chris Wood's India portfolio gets a shake-up. Check top 10 stocks with highest weightage
 Note: flags come from public feeds and can be incomplete. Verify before acting. Not financial advice.

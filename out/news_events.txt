@@ -1,4 +1,4 @@
-NEWS/EVENTS CHECK 2026-12-07 08:04 IST
+NEWS/EVENTS CHECK 2026-12-07 17:00 IST
 screen data date: 2026-12-04 | candidates: 54
 NSE event calendar FAIL: HTTP Error 403: Forbidden
 NSE event calendar (symbol-wise): OK for 66 symbols
@@ -10,25 +10,53 @@ RSS Business Standard FAIL: HTTP Error 403: Forbidden
 RSS Moneycontrol: OK, 15 items
 RSS Moneycontrol: OK, 4 items
 RSS Mint: OK, 35 items
-Google News: 73 of 73 symbols, 192 headlines
-PDF saar: 0 naye bane, 16 nahi bane, 0 pehle ke reuse (AI key: nahi)
-announcements.json: 23 symbols with announcements in last 3 days
-KRISHNADEF   BREAKOUT   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-06 Resignation of Director/KMP/SMP | Krishna Defence (NSE:KRISHNADEF): Who Has Left as CEO of Its Dairy Division? | Krishna Defence (NSE:KRISHNADEF) Announces CEO Resignation from Dairy Division
-SUDEEPPHRM   BREAKOUT   NEW_ANNOUNCEMENT                   |  | 2026-12-05 General Updates | 
-DALMIASUG    BREAKOUT   IN_NEWS                            |  |  | What Dalmia Bharat Bears Saw Before The Fall
-RPEL         BREAKOUT   IN_NEWS                            |  | 2026-12-05 Analysts/Institutional Investor Meet/Con. Call Updates | Raghav Productivity Enhancers schedules investor meet with WhiteOak
-BAJFINANCE   PULLBACK   IN_NEWS                            |  |  | Bajaj Finance Share Price Highlights: Bajaj Finance Stock Price History | UBS issues #39;sell#39; tag on Bajaj Finance before housing unit board meet over listing
-BHARTIARTL   PULLBACK   IN_NEWS                            |  |  | Bharti Airtel, Eternal among 8 largecap stocks Axis Securities sees rising up to 23% | Bharti Airtel Share Price Highlights: Bharti Airtel Stock Price History
-HEROMOTOCO   PULLBACK   IN_NEWS                            |  | 2026-12-05 Copy of Newspaper Publication | Buzzing Stocks: Wipro, Reliance, PSP Projects, Bajaj Electricals, Hero MotoCorp, TCP, Mahi
-TVSMOTOR     PULLBACK   IN_NEWS                            |  |  | TVS Motor to invest over $50 million to double Indonesia capacity to 5 lakh units
-PATANJALI    PULLBACK   IN_NEWS                            |  |  | Upcoming dividends, stock splits, buyback this week: Steel City Securities, Patanjali Food | Patanjali Foods Ltd is Rated Strong Sell
-ENGINERSIN   PULLBACK   IN_NEWS                            |  |  | Harsha Engineers International Ltd is Rated Hold | SpaceX pays welders, plumbers more than engineers; billionaire COO Gwynne Shotwell explain
-GMRAIRPORT   PULLBACK   NEW_ANNOUNCEMENT                   |  | 2026-12-06 Updates | 
-UPL          PULLBACK   EVENT_7D                           | 2026-12-08 Fund Raising |  | 
-ZYDUSLIFE    PULLBACK   IN_NEWS                            |  |  | Zydus Lifesciences USFDA inspection ends with NIL observations | Stocks to Watch Today: Adani Ports, Brainbees, Zydus Lifesciences, Oswal Pumps, Saatvik Gr
-NESTLEIND    DIP        IN_NEWS                            |  |  | Nestle India Share Price Highlights: Nestle India Stock Price History
-Symbols with no flags: 52. Top market headlines:
-  [ET Markets] Sensex Today | Nifty 50 | Stock Market Live Updates: GIFT Nifty signals a positive start; Asian shares trade l
+Google News: 73 of 73 symbols, 175 headlines
+PDF saar: 0 naye bane, 21 nahi bane, 0 pehle ke reuse (AI key: nahi)
+announcements.json: 27 symbols with announcements in last 3 days
+PARAS        BREAKOUT   IN_NEWS                            |  |  | Airbus Names Paras Defence as India Partner for Unmanned Aerial Systems
+KSHINTL      BREAKOUT   IN_NEWS                            |  |  | KSH International Secures Rs. 18.5 bn Supply Contract
+BALRAMCHIN   BREAKOUT   IN_NEWS                            |  | 2026-12-05 Analysts/Institutional Investor Meet/Con. Call Updates | Balrampur Chini Mill’s Gularia unit issues guidelines for clean and quality sugarcane supp | Nykaa, Zensar, Mankind, Balrampur Chini, Tata Comm among top picks for December; check tar
+HINDUNILVR   BREAKOUT   IN_NEWS                            |  |  | Hindustan Unilever Share Price - Live NSE: HINDUNILVR Stock Price & Chart | Hindustan Unilever Ltd is Rated Hold
+SYNCOMF      BREAKOUT   IN_NEWS                            |  |  | Syncom Formulations Share Price Near Record High: Key Data | Syncom Formulations 52 Week High Streak: Streak and Peers
+RBLBANK      BREAKOUT   IN_NEWS                            |  |  | Stock of the day - RBL Bank Ltd Target Rs.432 - Religare Broking Ltd | Mitessh Thakkar recommends Reliance, RBL Bank, HCLTech as buys; advises selling Jindal Ste
+PARAGMILK    BREAKOUT   IN_NEWS                            |  |  | Volume Shocker: Parag Milk up 10%, zooms 69% in 5 weeks; nears record high | Parag Milk Foods shares rise 17% in 3 sessions; should you buy, sell or hold?
+AEROPLANE    BREAKOUT   IN_NEWS                            |  | 2026-12-05 Investor Presentation | Strong Momentum Meets Stretched Valuations as Amir Chand Jagdish Kumar (Exports) Ltd Reach | Amir Chand Jagdish Kumar (Exports) Limited (NSE:AEROPLANE) Q2 FY27 Update
+KRISHNADEF   BREAKOUT   NEW_ANNOUNCEMENT                   |  | 2026-12-06 Resignation of Director/KMP/SMP | 
+IDEAFORGE    BREAKOUT   NEW_ANNOUNCEMENT                   |  | 2026-12-07 Updates | 
+SUDEEPPHRM   BREAKOUT   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-05 General Updates | Sudeep Pharma Ltd Hits All-Time High of Rs 1,540.3 as Momentum Builds Across Timeframes | Pharma sector stocks today: Aarti Drugs jumps 4.23%, Sudeep Pharma gains 2.85%, Alembic Ph
+STARHEALTH   BREAKOUT   IN_NEWS                            |  |  | Star Health and Allied Insurance Company Ltd. (STARHEALTH) Share Price Rise Streak: 2nd St
+AKUMS        BREAKOUT   IN_NEWS                            |  |  | Akums Drugs & Pharmaceuticals 52 Week High Streak Analysis
+SBCL         BREAKOUT   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-07 Appointment | Shivalik Bimetal appoints Pooja Sachdeva as Company Secretary and Compliance Officer
+RPEL         BREAKOUT   IN_NEWS                            |  | 2026-12-05 Analysts/Institutional Investor Meet/Con. Call Updates | Raghav Productivity Enhancers Ltd Hits All-Time High of Rs 2,086.25 as Momentum Builds Acr
+SAMBHV       PREBREAK   IN_NEWS                            |  |  | Broad-Based Technical Strength Lifts Sambhv Steel Tubes Ltd to 52-Week High of Rs 186 | Sambhv Steel Tubes Ltd Hits All-Time High of Rs 185.5 as Momentum Builds Across Timeframes
+UBL          PREBREAK   IN_NEWS                            |  |  | United Breweries Ltd soars 1.21%, up for third straight session
+BAJFINANCE   PULLBACK   IN_NEWS                            |  | 2026-12-07 Investor Presentation | Bajaj Finance Share Price Highlights: Bajaj Finance Stock Price History | UBS issues #39;sell#39; tag on Bajaj Finance before housing unit board meet over listing
+BHARTIARTL   PULLBACK   IN_NEWS                            |  |  | Bharti Airtel, Eternal among 8 largecap stocks Axis Securities sees rising up to 23%
+HEROMOTOCO   PULLBACK   IN_NEWS                            |  | 2026-12-05 Copy of Newspaper Publication | Buzzing Stocks: Wipro, Reliance, PSP Projects, Bajaj Electricals, Hero MotoCorp, TCP, Mahi | Hero MotoCorp Ltd. is Rated Buy by MarketsMOJO
+NTPC         PULLBACK   IN_NEWS                            |  | 2026-12-07 Copy of Newspaper Publication | NTPC Special Window Physical Securities Dematerialisation 2026 | NTPC Ltd. is Rated Sell by MarketsMOJO
+GVT&D        PULLBACK   IN_NEWS                            |  |  | Why is GE Vernova stock sliding today? By Investing.com | What Just Happened To GE Vernova Stock?
+TVSMOTOR     PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-07 Press Release | TVS Motor Launches New Jupiter 125 With ABS-CBS Safety Features; Shares Fall 0.64% | TVS Motor launches Jupiter 125 with India's first ABS-CBS at ₹96,900
+INDIANB      PULLBACK   IN_NEWS                            |  |  | +36%, +30%, +24%: AI’s Indian bank picks climb as RBI goes big on rates | From regional lender to national player: Indian Bank turns 120
+ENGINERSIN   PULLBACK   IN_NEWS                            |  |  | Hy-Tech Engineers (NSEI:HTEL) - Stock Analysis | Harish Textile Engineers receives order dropping GST proceedings for FY22-23
+HDFCLIFE     PULLBACK   IN_NEWS                            |  |  | Remembering Kaku Nakhate: A Leader, Mentor and Friend by HDFC Life Insurance MD and CEO Vi
+JSWSTEEL     PULLBACK   IN_NEWS                            |  |  | Stock Market Highlights: Sensex ends 468 pts higher, Nifty above 25,800; TCS jumps 4%, JSW
+GMRAIRPORT   PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-06 Updates | GMR Airports outlook balances expansion with traffic softness
+UPL          PULLBACK   EVENT_7D IN_NEWS                   | 2026-12-08 Fund Raising |  | UPL's 1986 Shoot 'Em Up 'XX Mission' Is the Latest Game to Get an Arcade Archives 2 Upgrad | Dynamo defeated Kharkiv in the highlight match of the UPL round
+ZYDUSLIFE    PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-07 Press Release | Zydus Lifesciences Acquires Global Rights to $1.5 Billion Nplate Biosimilar in Deal With G | Stock to watch: Coal India, Sun Pharma, Zydus Lifesciences, SpiceJet
+NESTLEIND    DIP        IN_NEWS                            |  |  | Nestle India Share Price Highlights: Nestle India Stock Price History | Weekly Recap: Higher bean prices and Nestle S.A. Africa investment
+PRESTIGE     DIP        IN_NEWS                            |  |  | Nifty Realty sheds 3%; Lodha, Prestige Estates, Phoenix Mills drop up to 5% | Prestige Estates Plans Over Rs. 39,000 Crore in Project Launches Across Mumbai Metropolita
+DAMCAPITAL   DIP        IN_NEWS                            |  |  | Marksans Pharma schedules investor meet for DAM Capital conference | RPG Life Sciences to host analyst meet at DAM Capital Conference Dec 10
+KFINTECH     DIP        IN_NEWS                            |  |  | MSP Steel & Power notes KFin Technologies office shift in Hyderabad | Stock Pick : KFin Technologies - Technical Indicators Signal Potential Bullish Momentum by
+SWANCORP     DIP        NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-07 Spurt in Volume | Swan Realtors acquires 4.21 lakh shares of Swan Corp in open market | Swan Corp SWANCORP Volume Surge: Exchange Clarification
+Symbols with no flags: 31. Top market headlines:
+  [ET Markets] ONGC, Coal India among top 10 dividend-yield stocks. Do you own any?
+  [ET Markets] Tech picks: Tata Motors, Cohance among 5 stocks to buy for up to 20% returns in short term
+  [ET Markets] Ashok Leyland among 3 midcap stocks with a rising dividend payout ratio for 5 consecutive years
+  [ET Markets] Tata Motors among 5 stocks showing White Marubozu pattern
+  [ET Markets] Ola Electric Mobility among 3 stocks that closed above VWAP
+  [ET Markets] Positive Breakout: These 7 stocks close above their 200 DMA
+  [ET Markets] Gold Silver Rates Live Updates: Gold rallies Rs 6,000/10 gram in 4 days; silver trades at Rs 1.62 lakh/kg. Key
+  [ET Markets] Stock Market Highlights: Sensex ends 468 pts higher, Nifty above 25,800; TCS jumps 4%, JSW Steel 3%
   [ET Markets] Bharti Airtel, Eternal among 8 largecap stocks Axis Securities sees rising up to 23%
   [ET Markets] SpiceJet Q4 Results: Net loss widens to Rs 705 crore; fundraise to put airline on ‘stable footing’, says MD Aj
   [ET Markets] Wall Street's 23-hour trading shift: Opportunity or a risky bet?
@@ -36,11 +64,4 @@ Symbols with no flags: 52. Top market headlines:
   [ET Markets] Jensen Huang Grilled by US Senators: Confessions, Chip Smuggling &amp; Unanswered Questions
   [ET Markets] Concurrent Gainers: 4 stocks gain for 5 days in a row
   [ET Markets] Coal India and Infosys among 5 stocks with highest dividend yield. Do you own any?
-  [ET Markets] Weekly Winners! 7 Nifty 500 stocks delivered double-digit returns of up to 24%
-  [ET Markets] LG Electronics, Dr Lal PathLabs among 7 mid and small cap stocks Axis Securities is bullish on, with up to 31%
-  [ET Markets] Sebi's new CAS rules kick in December 7. Here's what F&amp;O traders should know
-  [ET Markets] Indian equities may rebound in 2027, Nifty 50 seen at 28,500 as earnings growth accelerates: Goldman Sachs
-  [ET Markets] IREDA board approves Rs 2,994 cr fundraise via QIP
-  [ET Markets] Tax dept issues uniform, clear procedures for foreign investors to claim tax treaty benefits
-  [ET Markets] Chris Wood's India portfolio gets a shake-up. Check top 10 stocks with highest weightage
 Note: flags come from public feeds and can be incomplete. Verify before acting. Not financial advice.

@@ -1,53 +1,53 @@
 setup,symbol,flags,next_event,last_announcement,headlines
-BREAKOUT,PARAS,none,,,
-BREAKOUT,KSHINTL,none,,,
-BREAKOUT,BALRAMCHIN,none,,2026-12-05 Analysts/Institutional Investor Meet/Con. Call Updates,
-BREAKOUT,HINDUNILVR,none,,,
-BREAKOUT,SYNCOMF,none,,,
-BREAKOUT,RBLBANK,none,,,
-BREAKOUT,PARAGMILK,none,,,
+BREAKOUT,PARAS,IN_NEWS,,,Airbus Names Paras Defence as India Partner for Unmanned Aerial Systems
+BREAKOUT,KSHINTL,IN_NEWS,,,KSH International Secures Rs. 18.5 bn Supply Contract
+BREAKOUT,BALRAMCHIN,IN_NEWS,,2026-12-05 Analysts/Institutional Investor Meet/Con. Call Updates,"Balrampur Chini Mill’s Gularia unit issues guidelines for clean and quality sugarcane supp | Nykaa, Zensar, Mankind, Balrampur Chini, Tata Comm among top picks for December; check tar"
+BREAKOUT,HINDUNILVR,IN_NEWS,,,Hindustan Unilever Share Price - Live NSE: HINDUNILVR Stock Price & Chart | Hindustan Unilever Ltd is Rated Hold
+BREAKOUT,SYNCOMF,IN_NEWS,,,Syncom Formulations Share Price Near Record High: Key Data | Syncom Formulations 52 Week High Streak: Streak and Peers
+BREAKOUT,RBLBANK,IN_NEWS,,,"Stock of the day - RBL Bank Ltd Target Rs.432 - Religare Broking Ltd | Mitessh Thakkar recommends Reliance, RBL Bank, HCLTech as buys; advises selling Jindal Ste"
+BREAKOUT,PARAGMILK,IN_NEWS,,,"Volume Shocker: Parag Milk up 10%, zooms 69% in 5 weeks; nears record high | Parag Milk Foods shares rise 17% in 3 sessions; should you buy, sell or hold?"
 BREAKOUT,FLUOROCHEM,none,,,
-BREAKOUT,AEROPLANE,none,,2026-12-05 Investor Presentation,
-BREAKOUT,KRISHNADEF,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-06 Resignation of Director/KMP/SMP,Krishna Defence (NSE:KRISHNADEF): Who Has Left as CEO of Its Dairy Division? | Krishna Defence (NSE:KRISHNADEF) Announces CEO Resignation from Dairy Division
-BREAKOUT,IDEAFORGE,none,,,
-BREAKOUT,SUDEEPPHRM,NEW_ANNOUNCEMENT,,2026-12-05 General Updates,
-BREAKOUT,STARHEALTH,none,,,
-BREAKOUT,AKUMS,none,,,
-BREAKOUT,DALMIASUG,IN_NEWS,,,What Dalmia Bharat Bears Saw Before The Fall
-BREAKOUT,SBCL,none,,,
-BREAKOUT,RPEL,IN_NEWS,,2026-12-05 Analysts/Institutional Investor Meet/Con. Call Updates,Raghav Productivity Enhancers schedules investor meet with WhiteOak
+BREAKOUT,AEROPLANE,IN_NEWS,,2026-12-05 Investor Presentation,Strong Momentum Meets Stretched Valuations as Amir Chand Jagdish Kumar (Exports) Ltd Reach | Amir Chand Jagdish Kumar (Exports) Limited (NSE:AEROPLANE) Q2 FY27 Update
+BREAKOUT,KRISHNADEF,NEW_ANNOUNCEMENT,,2026-12-06 Resignation of Director/KMP/SMP,
+BREAKOUT,IDEAFORGE,NEW_ANNOUNCEMENT,,2026-12-07 Updates,
+BREAKOUT,SUDEEPPHRM,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-05 General Updates,"Sudeep Pharma Ltd Hits All-Time High of Rs 1,540.3 as Momentum Builds Across Timeframes | Pharma sector stocks today: Aarti Drugs jumps 4.23%, Sudeep Pharma gains 2.85%, Alembic Ph"
+BREAKOUT,STARHEALTH,IN_NEWS,,,Star Health and Allied Insurance Company Ltd. (STARHEALTH) Share Price Rise Streak: 2nd St
+BREAKOUT,AKUMS,IN_NEWS,,,Akums Drugs & Pharmaceuticals 52 Week High Streak Analysis
+BREAKOUT,DALMIASUG,none,,,
+BREAKOUT,SBCL,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-07 Appointment,Shivalik Bimetal appoints Pooja Sachdeva as Company Secretary and Compliance Officer
+BREAKOUT,RPEL,IN_NEWS,,2026-12-05 Analysts/Institutional Investor Meet/Con. Call Updates,"Raghav Productivity Enhancers Ltd Hits All-Time High of Rs 2,086.25 as Momentum Builds Acr"
 BREAKOUT,ARFIN,none,,,
 PREBREAK,DELHIVERY,none,,,
 PREBREAK,BELRISE,none,,,
-PREBREAK,SAMBHV,none,,,
+PREBREAK,SAMBHV,IN_NEWS,,,Broad-Based Technical Strength Lifts Sambhv Steel Tubes Ltd to 52-Week High of Rs 186 | Sambhv Steel Tubes Ltd Hits All-Time High of Rs 185.5 as Momentum Builds Across Timeframes
 PREBREAK,SHAILY,none,,,
 PREBREAK,JKTYRE,none,,,
 PREBREAK,VIJAYA,none,,,
 PREBREAK,TI,none,,,
-PREBREAK,UBL,none,,,
+PREBREAK,UBL,IN_NEWS,,,"United Breweries Ltd soars 1.21%, up for third straight session"
 PREBREAK,FREDUN,none,,,
 PREBREAK,PGHL,none,,,
 PREBREAK,NEPHROPLUS,none,,,
-PULLBACK,BAJFINANCE,IN_NEWS,,,Bajaj Finance Share Price Highlights: Bajaj Finance Stock Price History | UBS issues #39;sell#39; tag on Bajaj Finance before housing unit board meet over listing
-PULLBACK,BHARTIARTL,IN_NEWS,,,"Bharti Airtel, Eternal among 8 largecap stocks Axis Securities sees rising up to 23% | Bharti Airtel Share Price Highlights: Bharti Airtel Stock Price History"
-PULLBACK,HEROMOTOCO,IN_NEWS,,2026-12-05 Copy of Newspaper Publication,"Buzzing Stocks: Wipro, Reliance, PSP Projects, Bajaj Electricals, Hero MotoCorp, TCP, Mahi"
+PULLBACK,BAJFINANCE,IN_NEWS,,2026-12-07 Investor Presentation,Bajaj Finance Share Price Highlights: Bajaj Finance Stock Price History | UBS issues #39;sell#39; tag on Bajaj Finance before housing unit board meet over listing
+PULLBACK,BHARTIARTL,IN_NEWS,,,"Bharti Airtel, Eternal among 8 largecap stocks Axis Securities sees rising up to 23%"
+PULLBACK,HEROMOTOCO,IN_NEWS,,2026-12-05 Copy of Newspaper Publication,"Buzzing Stocks: Wipro, Reliance, PSP Projects, Bajaj Electricals, Hero MotoCorp, TCP, Mahi | Hero MotoCorp Ltd. is Rated Buy by MarketsMOJO"
 PULLBACK,FEDERALBNK,none,,,
 PULLBACK,MOTHERSON,none,,,
-PULLBACK,NTPC,none,,,
+PULLBACK,NTPC,IN_NEWS,,2026-12-07 Copy of Newspaper Publication,NTPC Special Window Physical Securities Dematerialisation 2026 | NTPC Ltd. is Rated Sell by MarketsMOJO
 PULLBACK,SUNPHARMA,none,,,
-PULLBACK,GVT&D,none,,,
-PULLBACK,TVSMOTOR,IN_NEWS,,,TVS Motor to invest over $50 million to double Indonesia capacity to 5 lakh units
-PULLBACK,INDIANB,none,,,
-PULLBACK,PATANJALI,IN_NEWS,,,"Upcoming dividends, stock splits, buyback this week: Steel City Securities, Patanjali Food | Patanjali Foods Ltd is Rated Strong Sell"
-PULLBACK,ENGINERSIN,IN_NEWS,,,"Harsha Engineers International Ltd is Rated Hold | SpaceX pays welders, plumbers more than engineers; billionaire COO Gwynne Shotwell explain"
+PULLBACK,GVT&D,IN_NEWS,,,Why is GE Vernova stock sliding today? By Investing.com | What Just Happened To GE Vernova Stock?
+PULLBACK,TVSMOTOR,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-07 Press Release,"TVS Motor Launches New Jupiter 125 With ABS-CBS Safety Features; Shares Fall 0.64% | TVS Motor launches Jupiter 125 with India's first ABS-CBS at ₹96,900"
+PULLBACK,INDIANB,IN_NEWS,,,"+36%, +30%, +24%: AI’s Indian bank picks climb as RBI goes big on rates | From regional lender to national player: Indian Bank turns 120"
+PULLBACK,PATANJALI,none,,,
+PULLBACK,ENGINERSIN,IN_NEWS,,,Hy-Tech Engineers (NSEI:HTEL) - Stock Analysis | Harish Textile Engineers receives order dropping GST proceedings for FY22-23
 PULLBACK,NYKAA,none,,,
-PULLBACK,HDFCLIFE,none,,,
-PULLBACK,JSWSTEEL,none,,,
-PULLBACK,GMRAIRPORT,NEW_ANNOUNCEMENT,,2026-12-06 Updates,
-PULLBACK,UPL,EVENT_7D,2026-12-08 Fund Raising,,
+PULLBACK,HDFCLIFE,IN_NEWS,,,"Remembering Kaku Nakhate: A Leader, Mentor and Friend by HDFC Life Insurance MD and CEO Vi"
+PULLBACK,JSWSTEEL,IN_NEWS,,,"Stock Market Highlights: Sensex ends 468 pts higher, Nifty above 25,800; TCS jumps 4%, JSW"
+PULLBACK,GMRAIRPORT,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-06 Updates,GMR Airports outlook balances expansion with traffic softness
+PULLBACK,UPL,EVENT_7D IN_NEWS,2026-12-08 Fund Raising,,UPL's 1986 Shoot 'Em Up 'XX Mission' Is the Latest Game to Get an Arcade Archives 2 Upgrad | Dynamo defeated Kharkiv in the highlight match of the UPL round
 PULLBACK,PIDILITIND,none,,,
 PULLBACK,ICICIGI,none,,,
-PULLBACK,ZYDUSLIFE,IN_NEWS,,,"Zydus Lifesciences USFDA inspection ends with NIL observations | Stocks to Watch Today: Adani Ports, Brainbees, Zydus Lifesciences, Oswal Pumps, Saatvik Gr"
+PULLBACK,ZYDUSLIFE,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-07 Press Release,"Zydus Lifesciences Acquires Global Rights to $1.5 Billion Nplate Biosimilar in Deal With G | Stock to watch: Coal India, Sun Pharma, Zydus Lifesciences, SpiceJet"
 PULLBACK,EMCURE,none,,,
 PULLBACK,NUVAMA,none,,,
 PULLBACK,MINDACORP,none,,,
@@ -56,12 +56,12 @@ PULLBACK,KAJARIACER,none,,,
 DIP,SHUKRAMED,none,,2026-12-05 Shareholders meeting,
 DIP,DOMS,none,,,
 DIP,TATAINVEST,none,,,
-DIP,NESTLEIND,IN_NEWS,,,Nestle India Share Price Highlights: Nestle India Stock Price History
-DIP,PRESTIGE,none,,,
+DIP,NESTLEIND,IN_NEWS,,,Nestle India Share Price Highlights: Nestle India Stock Price History | Weekly Recap: Higher bean prices and Nestle S.A. Africa investment
+DIP,PRESTIGE,IN_NEWS,,,"Nifty Realty sheds 3%; Lodha, Prestige Estates, Phoenix Mills drop up to 5% | Prestige Estates Plans Over Rs. 39,000 Crore in Project Launches Across Mumbai Metropolita"
 DIP,JAMNAAUTO,none,,,
-DIP,DAMCAPITAL,none,,,
-DIP,KFINTECH,none,,,
+DIP,DAMCAPITAL,IN_NEWS,,,Marksans Pharma schedules investor meet for DAM Capital conference | RPG Life Sciences to host analyst meet at DAM Capital Conference Dec 10
+DIP,KFINTECH,IN_NEWS,,,MSP Steel & Power notes KFin Technologies office shift in Hyderabad | Stock Pick : KFin Technologies - Technical Indicators Signal Potential Bullish Momentum by
 DIP,UTTAMSUGAR,none,,,
-DIP,SWANCORP,none,,,
+DIP,SWANCORP,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-07 Spurt in Volume,Swan Realtors acquires 4.21 lakh shares of Swan Corp in open market | Swan Corp SWANCORP Volume Surge: Exchange Clarification
 LOCKED,PASHUPATI,none,,,
 LOCKED,AURUM,none,,,

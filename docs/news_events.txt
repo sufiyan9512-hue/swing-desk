@@ -1,4 +1,4 @@
-NEWS/EVENTS CHECK 2026-12-08 08:06 IST
+NEWS/EVENTS CHECK 2026-12-08 16:56 IST
 screen data date: 2026-12-07 | candidates: 63
 NSE event calendar FAIL: HTTP Error 403: Forbidden
 NSE event calendar (symbol-wise): OK for 92 symbols
@@ -10,80 +10,74 @@ RSS Business Standard FAIL: HTTP Error 403: Forbidden
 RSS Moneycontrol: OK, 15 items
 RSS Moneycontrol: OK, 4 items
 RSS Mint: OK, 35 items
-Google News FAIL (AEGISVOPAK): HTTP Error 429: Too Many Requests
-Google News: 97 of 98 symbols, 216 headlines
-PDF saar: 0 naye bane, 22 nahi bane, 0 pehle ke reuse (AI key: nahi)
-announcements.json: 23 symbols with announcements in last 3 days
-TCS          BREAKOUT   IN_NEWS                            |  |  | Stock Market Highlights: Sensex ends 468 pts higher, Nifty above 25,800; TCS jumps 4%, JSW | Tata Consultancy Services rallies Monday, outperforms market
-TATAELXSI    BREAKOUT   IN_NEWS                            |  |  | Where Could Tata Elxsi Share Price Potentially Be in the Next 5 Years? | Tata Elxsi Soars 8% as IT Stocks Stage a Comeback
-WOCKPHARMA   BREAKOUT   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-07 Updates | Wockhardt identifies cybersecurity incident involving ransomware attack | Wockhardt shares rally 4.5% ahead of Zaynich India launch; sees $2 billion peak annual sal
-HCLTECH      BREAKOUT   IN_NEWS                            |  |  | Nifty IT Jumps Nearly 3% in Early Trade as Infosys, Tech Mahindra, TCS and HCL Technologie | 4,175 Call Contracts Traded on HCL Technologies Ltd as Stock Holds Near Rs 1,500 Strike
-DRREDDY      BREAKOUT   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-07 Clarification - Financial Results | Dr Reddy's shares rise 4% to hit record high as US FDA okays 2 biosimilar products | Nifty Pharma up 33% YTD; Dr Reddy's, Laurus, Aurobindo, Divi's at new highs
-PARAGMILK    BREAKOUT   IN_NEWS                            |  |  | Volume Shocker: Parag Milk up 10%, zooms 69% in 5 weeks; nears record high | Parag Milk Foods shares rise 17% in 3 sessions; should you buy, sell or hold?
-BANKINDIA    BREAKOUT   EVENT_7D IN_NEWS                   | 2026-12-11 Fund Raising |  | Bank of Singapore Steps Up Hiring to Serve Taiwanese Wealth | Central Bank of India net profit up 15.43% in FY26 to ₹4,369 crore
-GAIL         BREAKOUT   IN_NEWS                            |  |  | Buy GAIL India: target of Rs 250: ICICI Securities | Broad-Based Technical Strength Lifts GAIL (India) Ltd to 52-Week High of Rs 198.65
-ACUTAAS      BREAKOUT   IN_NEWS                            |  |  | Acutaas Chemicals approves subsidiary Baba Fine Chemicals for semiconductor business | Acutaas Chemicals Ltd Sees Significant Open Interest Surge Signalling Market Positioning S
-SYRMA        BREAKOUT   IN_NEWS                            |  |  | Nomura initiates coverage on Syrma SGS with 'Buy', sets Rs 1,940 target price; sees 39% ea
-RBLBANK      BREAKOUT   IN_NEWS                            |  |  | Stock of the day - RBL Bank Ltd Target Rs.432 - Religare Broking Ltd | RBL Bank Ltd is Rated Hold by MarketsMOJO
-SYNCOMF      BREAKOUT   IN_NEWS                            |  |  | Syncom Formulations Share Price Near Record High: Key Data | Syncom Formulations 52 Week High Streak: Streak and Peers
-COHANCE      BREAKOUT   IN_NEWS                            |  |  | Trade Spotlight: How should you trade Bharat Dynamics, Cohance Lifesciences, Zensar Tech,  | Six Stocks To Buy Today, December 8: TCS, Tata Elxsi, Bank Of Baroda, Cohance Lifesciences
-JYOTICNC     BREAKOUT   IN_NEWS                            |  |  | Broad-Based Technical Strength Lifts Jyoti CNC Automation Ltd to 52-Week High of Rs 1164.9 | Jyoti CNC Automation Heads 3 Indian Growth Stocks To Watch
-RAYMOND      BREAKOUT   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-07 Press Release | Raymond's Auto Parts Business Targets Rs 300 Crore Revenue. Do You Own Stock? | Raymond James Financial, Inc. Declares Quarterly Dividend and Announces Share Repurchase A
-SBCL         BREAKOUT   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-07 Appointment | Shivalik Bimetal appoints Pooja Sachdeva as Company Secretary and Compliance Officer
-REGAAL       BREAKOUT   NEW_ANNOUNCEMENT                   |  | 2026-12-07 Spurt in Volume | 
-AKUMS        BREAKOUT   IN_NEWS                            |  |  | Akums Drugs & Pharmaceuticals 52 Week High Streak Analysis
-DALMIASUG    BREAKOUT   IN_NEWS                            |  |  | Dalmia Bharat buys 63,500 shares on Dec 7; cumulative 2.68 lakh | Dalmia Bharat Sugar And Industries Ltd. 52 Week High Streak
-ICICIBANK    PREBREAK   IN_NEWS                            |  |  | ICICI Bank Limited (IBN) stock price, news, quote and history | ICICI Bank Shares Rank Among Top 10 MSCI Emerging Markets Index Constituents Alongside HDF
-ETERNAL      PREBREAK   IN_NEWS                            |  |  | Bharti Airtel, Eternal among 8 largecap stocks Axis Securities sees rising up to 23% | Eternal Hospitality Store Count Rises to 1,206 in November
-DELHIVERY    PREBREAK   IN_NEWS                            |  |  | Delhivery Q2 FY27 Earnings: Revenue Hits ₹3,066 Crore
-SAMBHV       PREBREAK   IN_NEWS                            |  |  | Broad-Based Technical Strength Lifts Sambhv Steel Tubes Ltd to 52-Week High of Rs 186 | Broad-Based Technical Strength Lifts Sambhv Steel Tubes Ltd to 52-Week High of Rs 186
-SHADOWFAX    PREBREAK   IN_NEWS                            |  | 2026-12-07 Analysts/Institutional Investor Meet/Con. Call Updates | Shadowfax Technologies schedules virtual investor meet for Dec 10, 2026
-PWL          PREBREAK   IN_NEWS                            |  |  | PhysicsWallah teacher quits Rs 1.4-crore job: Who is 'Brofessor' Aayudh Yashlaha? | From JEE, NEET coaching to classrooms: Why PhysicsWallah and Allen are betting on K-12 sch
-UBL          PREBREAK   IN_NEWS                            |  |  | NCLT Deletes United Breweries From Share Dispute; Finds Original Company Became UBHL | United Breweries Ltd soars 1.21%, up for third straight session
+Google News FAIL (TVSMOTOR): HTTP Error 429: Too Many Requests
+Google News: 84 of 98 symbols, 172 headlines
+PDF saar: 0 naye bane, 32 nahi bane, 0 pehle ke reuse (AI key: nahi)
+announcements.json: 33 symbols with announcements in last 3 days
+TCS          BREAKOUT   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-08 Updates | Stock Market Highlights: Sensex ends 468 pts higher, Nifty above 25,800; TCS jumps 4%, JSW | Top IT stocks to buy: Nifty IT index up 24% since September 2026 end; Tech Mahindra, Cofor
+TATAELXSI    BREAKOUT   IN_NEWS                            |  |  | Tata Elxsi Share Price Today Down 3% | Trade Spotlight: How should you trade Punjab National Bank, Wipro, Pennar Industries, Tata
+WOCKPHARMA   BREAKOUT   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-07 Updates | Wockhardt share price: Why the stock fell over 4% on December 8 | Ransomware attack! Wockhardt shares fall 5% after firm reports cyber security incident
+HCLTECH      BREAKOUT   IN_NEWS                            |  | 2026-12-08 Rumour Verification - Regulation 30(11) | HCL Technologies Share Price - Live NSE: HCLTECH Stock Price & Chart | HCL Technologies Ltd Rallies 3.09% and Holds Above All Major Moving Averages — Momentum Ga
+DRREDDY      BREAKOUT   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-08 General Updates | Dr. Reddy's Laboratories Share Price - Live NSE: DRREDDY Stock Price & Chart | Stocks to Watch Today: IOCL, Adani Ports, SpiceJet, Dr Reddy's, Godrej Properties and More
+PARAGMILK    BREAKOUT   IN_NEWS                            |  |  | Parag Milk Foods Ltd Downgraded to Sell Amid Valuation and Financial Concerns | Parag Milk Foods Ltd Surges 7.02% to Day's High of Rs 394 — Outperforms FMCG Sector by 6.8
+BANKINDIA    BREAKOUT   EVENT_7D IN_NEWS                   | 2026-12-11 Fund Raising |  | Central Bank of India holds investor meet, no UPSI disclosed | Bank of America Securities Slashes CATL to Neutral, Nearly Halves H-Share Target Price and
+GAIL         BREAKOUT   IN_NEWS                            |  |  | GAIL (India) - Divis Laboratories among 6 stocks hitting 52-week highs; stock rallies up t
+ACUTAAS      BREAKOUT   IN_NEWS                            |  |  | Acutaas Chemicals approves subsidiary Baba Fine Chemicals for semiconductor business
+SYRMA        BREAKOUT   IN_NEWS                            |  |  | Syrma SGS Technology Ltd Sees Significant Open Interest Surge Amid Rising Market Momentum
+RBLBANK      BREAKOUT   IN_NEWS                            |  | 2026-12-08 Analysts/Institutional Investor Meet/Con. Call Updates | RBL Bank holds investor meet with Balyasny Asset Management | RBL Bank Ltd is Rated Hold by MarketsMOJO
+COHANCE      BREAKOUT   IN_NEWS                            |  |  | Six Stocks To Buy Today, December 8: TCS, Tata Elxsi, Bank Of Baroda, Cohance Lifesciences
+JYOTICNC     BREAKOUT   IN_NEWS                            |  |  | Jyoti CNC Automation Heads 3 Indian Growth Stocks To Watch
+RAYMOND      BREAKOUT   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-07 Press Release | Cogent Biosciences stock price target cut by Raymond James on FDA REMS requirement | Raymond James Financial, Inc. Declares Quarterly Dividend and Announces Share Repurchase A
+SBCL         BREAKOUT   NEW_ANNOUNCEMENT                   |  | 2026-12-08 General Updates | 
+REGAAL       BREAKOUT   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-08 Spurt in Volume | Regaal Resources Ltd Share Price Target, Forecast for Long Term Equity.
+AKUMS        BREAKOUT   IN_NEWS                            |  |  | Broad-Based Technical Strength Lifts Akums Drugs & Pharmaceuticals Ltd to 52-Week High of 
+DALMIASUG    BREAKOUT   IN_NEWS                            |  |  | Dalmia Bharat buys 63,500 shares on Dec 7; cumulative 2.68 lakh
+ICICIBANK    PREBREAK   IN_NEWS                            |  | 2026-12-08 ESOP/ESOS/ESPS | ICICI Bank Limited (IBN) Stock Price, News, Quote & History | Bank stocks shine: ICICI Bank hits new peak; BoI, Maha Bank at 52-wk highs
+ETERNAL      PREBREAK   IN_NEWS                            |  |  | Bharti Airtel, Eternal among 8 largecap stocks Axis Securities sees rising up to 23% | Eternal, Lenskart, Honasa, Nykaa, and others surge up to 90% returns in 2026: What's fueli
+DELHIVERY    PREBREAK   IN_NEWS                            |  | 2026-12-08 ESOP/ESOS/ESPS | Delhivery Q2 FY27 Earnings: Revenue Hits ₹3,066 Crore
+SAMBHV       PREBREAK   IN_NEWS                            |  |  | Broad-Based Technical Strength Lifts Sambhv Steel Tubes Ltd to 52-Week High of Rs 186 | Sambhv Steel names Sachin Tendulkar as brand ambassador
+PWL          PREBREAK   IN_NEWS                            |  |  | From JEE, NEET coaching to classrooms: Why PhysicsWallah and Allen are betting on K-12 sch | Teacher Earns Rs 1.4 Crore Salary? Video Of Ex-PhysicsWallah Professor Resurfaces; Netizen
+UBL          PREBREAK   IN_NEWS                            |  |  | NCLT Deletes United Breweries From Share Dispute; Finds Original Company Became UBHL
 SIGNATURE    PREBREAK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-07 Acquisition | SignatureGlobal India Ltd incorporates subsidiary Prestiva Global Builders | Signatureglobal (NSE:SIGNATURE): What Does the Incorporation of Prestiva Global Builders M
-JKTYRE       PREBREAK   IN_NEWS                            |  |  | JK Tyre partners with HPCL | JK Tyre Launches Three New Mining Tyres at IMME 2026
+VIJAYA       PREBREAK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-08 Updates | Vijaya Diagnostic Centre announces change in corporate office address of registrar and sha
+JKTYRE       PREBREAK   IN_NEWS                            |  |  | JK Tyre Launches Three New OTR Tyres For Mining Applications At IMME 2026 | JK Tyre Unveils Three OTR Tyres for Mining at IMME 2026
 BHARTIARTL   PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-07 Shareholders meeting | Bharti Airtel, Eternal among 8 largecap stocks Axis Securities sees rising up to 23% | Bharti Airtel shareholders approve ESOP Scheme 2026 with 99.33% votes
-HEROMOTOCO   PULLBACK   IN_NEWS                            |  |  | Buzzing Stocks: Wipro, Reliance, PSP Projects, Bajaj Electricals, Hero MotoCorp, TCP, Mahi | Two-Wheeler Retail Sales Surge 28% In November; Hero MotoCorp Leads Market
-IDFCFIRSTB   PULLBACK   IN_NEWS                            |  | 2026-12-07 General Updates | IDFC First Bank Shares Fall 4%; ₹7,500 Cr Issue in Focus
-TVSMOTOR     PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-07 Press Release | TVS Motor Launches New Jupiter 125 With ABS-CBS Safety Features; Shares Fall 0.64% | TVS Motor launches Jupiter 125 with India's first ABS-CBS at ₹96,900
-INDUSINDBK   PULLBACK   IN_NEWS                            |  |  | Buzzing Stocks: Wipro, Reliance, PSP Projects, Bajaj Electricals, Hero MotoCorp, TCP, Mahi | INDUSINDBK-IL.NS interactive stock chart | INDUSIND BANK stock
+HEROMOTOCO   PULLBACK   IN_NEWS                            |  |  | Buzzing Stocks: Wipro, Reliance, PSP Projects, Bajaj Electricals, Hero MotoCorp, TCP, Mahi | Hero MotoCorp Share Price Rise Streak After Latest Trade
+IDFCFIRSTB   PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-08 Credit Rating- New | IDFC First Bank shares oscillate around preferential issue price; what's next for banking  | Banks (HDFC Bank, IDFC First Bank) - Stocks to buy in 2027: Nomura bullish on these 10 sec
+TVSMOTOR     PULLBACK   NEW_ANNOUNCEMENT                   |  | 2026-12-07 Press Release | 
+INDUSINDBK   PULLBACK   IN_NEWS                            |  |  | Buzzing Stocks: Wipro, Reliance, PSP Projects, Bajaj Electricals, Hero MotoCorp, TCP, Mahi
 FEDERALBNK   PULLBACK   IN_NEWS                            |  |  | Amarillo man accused of federal bank fraud, identity theft withdraws plea agreement; false
-GMRAIRPORT   PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-06 Updates | GMR Airports outlook balances expansion with traffic softness
-LODHA        PULLBACK   IN_NEWS                            |  |  | Lodha Developers Slides 4% as RBI Rate Hike Rattles Realty | Lodha Developers raises INR 350 crore through debentures at 8.7% annual interest
-POWERGRID    PULLBACK   IN_NEWS                            |  |  | Adani Power vs Power Grid Share: Dividends, P/E and Q2 Profit | UK Power Grid Issues Fresh Warning as Wind Generation Slumps
-SKYGOLD      PULLBACK   IN_NEWS                            |  |  | Jewellery Stocks Today: Kalyan Jewellers, Sky Gold Lead As Gold Prices Retreat
-SOUTHBANK    PULLBACK   IN_NEWS                            |  |  | From Three Outlets to Eight by 2027: Anjoram Sets Its Sights on Building a National South  | TC Bertrand Intensifys over South Indian Ocean
-DCBBANK      PULLBACK   EVENT_7D IN_NEWS                   | 2026-12-09 Fund Raising | 2026-12-07 Allotment of Securities | DCB Bank Allots 14,000 Equity Shares Under ESOP | Banking sector stocks today, December 7: DCB Bank jumps 6.06%, RBL Bank rises 3.67%, City 
+GMRAIRPORT   PULLBACK   NEW_ANNOUNCEMENT                   |  | 2026-12-06 Updates | 
+LODHA        PULLBACK   IN_NEWS                            |  |  | Lodha Developers raises INR 350 crore through debentures at 8.7% annual interest
+DCBBANK      PULLBACK   EVENT_7D                           | 2026-12-09 Fund Raising | 2026-12-07 Allotment of Securities | 
 LGEINDIA     PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-07 Press Release | LG Electronics, Dr Lal PathLabs among 7 mid and small cap stocks Axis Securities is bullis | Top stocks to watch today: AU Small, Dilip Buildcon, LG Electronics, VA Tech, Tips Films a
 NUVAMA       PULLBACK   IN_NEWS                            |  | 2026-12-07 Allotment of Securities | Nuvama Wealth Management ESOP Allotment December 2026
-CAMS         PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-07 Resignation of Director/KMP/SMP | CAMS accepts resignation of Syed Hassan as CPO and SMP effective Feb 12, 2027 | CAMS Chief Program Officer Syed Hassan Steps Down Effective February 12, 2027
-KANOHAR      PULLBACK   IN_NEWS                            |  |  | Kanohar Electricals (NSEI:KANOHAR) - Stock Analysis | Kanohar Electricals Ltd. Share Price Today - Kanohar Electricals Ltd. Stock Price Live NSE
-CENTUM       PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-07 Press Release | Centum Electronics shares in focus after defence JV agreement with Israel's Rafael | Rafael and Centum Electronics to Establish Joint Venture for Advanced Defence Systems | Eq
-PNBHOUSING   PULLBACK   IN_NEWS                            |  |  | PNB Housing Finance Share Price Declines in Large Cap Trade
-J&KBANK      PULLBACK   IN_NEWS                            |  |  | Jammu Kashmir Govt Relieves Kupwara Chief Medical Officer | Around 900 Doctors Recruited in Two Years in Jammu Kashmir: Sakeena Itoo
-KPIGREEN     PULLBACK   IN_NEWS                            |  |  | KPI Green Energy Approves ₹362.13 Crore Share Issue To Promoter Group Entity Quyosh Energi
-STEAMHOUSE   DIP        IN_NEWS                            |  |  | STEAMHOUSE INDIA LIMITED Share Price
-TMB          DIP        IN_NEWS                            |  | 2026-12-07 Analysts/Institutional Investor Meet/Con. Call Updates | Tamilnad Mercantile Bank to host virtual analyst meet on Dec 10, 2026 | Tamilnad Mercantile Bank (NSE:TMB): What Is the Analyst Meet Scheduled for 10 December 202
+CAMS         PULLBACK   NEW_ANNOUNCEMENT                   |  | 2026-12-07 Resignation of Director/KMP/SMP | 
+KANOHAR      PULLBACK   IN_NEWS                            |  |  | Kanohar Electricals (NSEI:KANOHAR) - Stock Analysis
+CENTUM       PULLBACK   NEW_ANNOUNCEMENT                   |  | 2026-12-07 Press Release | 
+J&KBANK      PULLBACK   IN_NEWS                            |  |  | Registry of Unexplored Tourist Destinations Proposed in Jammu Kashmir | Jammu Kashmir Govt Directs Medical Colleges to Identify, Advertise Vacant Posts on Academi
+STEAMHOUSE   DIP        IN_NEWS                            |  |  | STEAMHOUSE INDIA LIMITED Share Price | Historic Glasgow steamhouse to be reopened as 'cultural hub'
 AFFLE        DIP        IN_NEWS                            |  |  | Affle 3i Ltd is Rated Hold by MarketsMOJO
-JWL          DIP        IN_NEWS                            |  |  | Jupiter Wagons: Railway Stock Trading 70% Below Its All-Time High; Can It Recover or Fall 
-MARICO       DIP        IN_NEWS                            |  |  | Marico Innovation Foundation Announces Scale-Up 3.0 Revamp to Fuel High-Potential Startups
-JSWSTEEL     DIP        IN_NEWS                            |  |  | Stock Market Highlights: Sensex ends 468 pts higher, Nifty above 25,800; TCS jumps 4%, JSW | JSW Steel Ltd. Rallies 3.13% and Approaches 52-Week High — A Momentum Continuation in Ferr
-AARTIDRUGS   DIP        IN_NEWS                            |  |  | Pharma sector stocks today: Aarti Drugs jumps 4.23%, Sudeep Pharma gains 2.85%, Alembic Ph
-BHARATFORG   DIP        IN_NEWS                            |  |  | AMCA project: Bharat Forge-led consortium wins race to develop India’s fifth-generation st | Stocks to Watch Today: Bharat Forge, BEML, Data Patterns, Centum Electronics, Dilip Buildc
-Symbols with no flags: 36. Top market headlines:
+AEGISVOPAK   DIP        IN_NEWS                            |  |  | Aegis Vopak Terminals Faces Technical Momentum Shift Amid Mixed Market Returns
+JWL          DIP        IN_NEWS                            |  |  | Jupiter Wagons Trades 70% Below Peak: Is a Recovery or Further Drop Ahead? | Jupiter Wagons: Railway Stock Trading 70% Below Its All-Time High; Can It Recover or Fall 
+MARICO       DIP        NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-08 General Updates | Marico shareholders approve Rohit Jawa as Independent Director with 99.79% votes | Marico Innovation Foundation Announces Scale-Up 3.0 Revamp to Fuel High-Potential Startups
+JSWSTEEL     DIP        NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-08 Press Release | Stock Market Highlights: Sensex ends 468 pts higher, Nifty above 25,800; TCS jumps 4%, JSW
+AARTIDRUGS   DIP        IN_NEWS                            |  |  | Aarti Drugs Share Price update: 2.68% rise and key metrics | Aarti Drugs Share Price: Price Action, Valuation, Sector
+BHARATFORG   DIP        NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-08 News Verification | Bharat Forge, BEML, Data Patterns, other defence stocks soar up to 13%: What's driving the | BEML, Bharat Forge, Data Patterns soar up to 10%; what's behind the rally?
+Symbols with no flags: 42. Top market headlines:
+  [ET Markets] GQG Partners likely offloads Adani Power shares worth $1.35 billion: Report
+  [ET Markets] Stocks to buy in 2027: Nomura bullish on these 10 sectors, lists top picks
+  [ET Markets] Cupid, Kaynes Technology among 19 smallcap stocks to report rising profits for 4 straight quarters
+  [ET Markets] ​Nomura, Goldman Sachs, JPMorgan set Nifty targets for 2027. How much upside do they see?
+  [ET Markets] Swiggy, ixigo and 8 other stocks saw sharpest decline in FII holdings in Q2. Check full list
+  [ET Markets] Coforge among 9 stocks showing White Marubozu pattern
+  [ET Markets] Dixon Technologies among 6 stocks showing RSI trending up
+  [ET Markets] Karur Vysya Bank among 3 stocks that closed above VWAP
+  [ET Markets] Positive Breakout: These 5 stocks close above their 200 DMA
   [ET Markets] Adani Enterprises' Rs 1,000 crore NCD issue opens tomorrow, offers up to 9.25% yield
-  [ET Markets] Sensex Today | Nifty 50 | Stock Market Live Updates: GIFT Nifty signals a positive start; Asian shares trade l
+  [ET Markets] Stock Market Live Updates: Nifty gains over 100 points on expiry day, but Sensex tanks 600 points in CAS
   [ET Markets] Oyo's Rs 3,350 crore IPO set to hit D-Street this week. Check all key details
   [ET Markets] Divis Laboratories among 6 stocks hitting 52-week highs; stock rallies up to 25% in a month
   [ET Markets] ONGC, Coal India among top 10 dividend-yield stocks. Do you own any?
   [ET Markets] Tech picks: Tata Motors, Cohance among 5 stocks to buy for up to 20% returns in short term
-  [ET Markets] Ashok Leyland among 3 midcap stocks with a rising dividend payout ratio for 5 consecutive years
-  [ET Markets] Tata Motors among 5 stocks showing White Marubozu pattern
-  [ET Markets] Ola Electric Mobility among 3 stocks that closed above VWAP
-  [ET Markets] Positive Breakout: These 7 stocks close above their 200 DMA
-  [ET Markets] Gold Silver Rates Highlights: Gold rallies Rs 6,000/10 gram in 4 days; silver trades at Rs 1.62 lakh/kg. Key l
-  [ET Markets] Stock Market Highlights: Sensex ends 468 pts higher, Nifty above 25,800; TCS jumps 4%, JSW Steel 3%
-  [ET Markets] Bharti Airtel, Eternal among 8 largecap stocks Axis Securities sees rising up to 23%
-  [ET Markets] SpiceJet Q4 Results: Net loss widens to Rs 705 crore; fundraise to put airline on ‘stable footing’, says MD Aj
-  [ET Markets] Wall Street's 23-hour trading shift: Opportunity or a risky bet?
 Note: flags come from public feeds and can be incomplete. Verify before acting. Not financial advice.

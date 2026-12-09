@@ -1,67 +1,67 @@
-GAP CHECK 2026-12-08 10:18 IST (screen data date from screen_latest.csv)
-screen data date: 2026-12-07 | candidates: 63
+GAP CHECK 2026-12-09 10:40 IST (screen data date from screen_latest.csv)
+screen data date: 2026-12-08 | candidates: 63
 setup      symbol         status          trigger      open     gap%     ltp      vwap  note
-BREAKOUT   BANKINDIA      TRIGGERED        175.51    175.51     0.13  176.95    180.03  below VWAP
-BREAKOUT   BECTORFOOD     TRIGGERED        237.79    237.47     1.16  237.25    241.07  below VWAP
-PULLBACK   BHARTIARTL     TRIGGERED       2057.05    2050.0    -0.24  2065.2    2046.4  
-BREAKOUT   COHANCE        TRIGGERED        557.06    551.15     0.33  560.55    558.08  
-PREBREAK   DEEPAKFERT     TRIGGERED       1543.54    1515.0      0.2  1537.2   1532.84  
-PREBREAK   DELHIVERY      TRIGGERED        471.27     463.9      0.0  470.15     472.0  below VWAP
-BREAKOUT   HCLTECH        TRIGGERED       1517.92    1516.0     0.26  1526.0   1507.43  
-PULLBACK   INDUSINDBK     TRIGGERED        937.94     936.4     0.47  943.15    941.18  
-PREBREAK   JKTYRE         TRIGGERED        380.28     382.0      0.7   381.0     382.0  below VWAP
-PULLBACK   KANOHAR        TRIGGERED       1027.13    1015.0     0.45  1027.4   1017.91  
-PULLBACK   LGEINDIA       TRIGGERED       1756.96    1751.7     1.07  1764.9    1756.7  
-PULLBACK   LODHA          TRIGGERED       1236.64    1209.0     0.73  1219.0   1215.64  
-PULLBACK   MFSL           TRIGGERED       1413.81    1388.0     0.07  1411.8   1405.87  
-PULLBACK   MOLBIO         TRIGGERED       1436.43    1419.6      0.0  1423.9   1429.02  below VWAP
-BREAKOUT   RAYMOND        TRIGGERED       1391.39    1375.0    -0.61  1385.1   1381.25  
-PREBREAK   SAMBHV         TRIGGERED        186.19     185.9     0.94   187.0     186.8  
-PULLBACK   SOUTHBANK      TRIGGERED         56.81     56.69     0.19   56.77     57.21  below VWAP
-BREAKOUT   SYNGENE        TRIGGERED        470.82    470.15     0.67  461.35    464.94  below VWAP
-PULLBACK   TVSMOTOR       TRIGGERED        4408.8    4345.0    -0.46  4420.0   4395.78  
-BREAKOUT   ACUTAAS        WAIT            4363.36    4350.0      0.3  4323.7   4323.41  0.92% below trigger
-BREAKOUT   AKUMS          WAIT             890.04     869.0    -0.02   883.5    875.86  0.74% below trigger
-PULLBACK   ASTRAMICRO     WAIT            1745.24    1697.5      1.0  1728.0   1722.06  1.00% below trigger
-PULLBACK   CAMS           WAIT             736.54     727.8      0.0   728.4    729.56  1.12% below trigger; below VWAP
-BREAKOUT   DALMIASUG      WAIT             558.46    530.95     0.15  541.45    536.61  3.14% below trigger
-PULLBACK   DCBBANK        WAIT             225.22     217.6    -0.69  214.76    217.94  4.87% below trigger; below VWAP
-BREAKOUT   DRREDDY        WAIT            1443.24    1437.0      0.0  1437.6   1431.93  0.39% below trigger
-PREBREAK   ETERNAL        WAIT             382.38     378.0    -0.26   379.1    377.92  0.87% below trigger
-PULLBACK   FEDERALBNK     WAIT             358.86     357.1    -0.39   356.3    357.22  0.72% below trigger; below VWAP
-BREAKOUT   FRACTAL        WAIT             860.86     854.5     0.05   845.0    847.34  1.88% below trigger; below VWAP
-BREAKOUT   GAIL           WAIT              198.7    195.85    -0.29  196.49    196.95  1.12% below trigger; below VWAP
-PULLBACK   GMRAIRPORT     WAIT             100.41     98.72     0.08    99.4     99.32  1.02% below trigger
-PULLBACK   HEROMOTOCO     WAIT            5595.59    5450.0     0.65  5568.5    5516.5  0.49% below trigger
-PREBREAK   ICICIBANK      WAIT            1686.79    1660.1     0.48  1678.3   1670.95  0.51% below trigger
-PULLBACK   IDFCFIRSTB     WAIT              86.98     83.43    -0.65   84.93     84.49  2.41% below trigger
-PULLBACK   J&KBANK        WAIT             148.92     146.2     0.25   145.5    146.34  2.35% below trigger; below VWAP
-PULLBACK   KPIGREEN       WAIT             324.32     311.0    -0.27  308.35    308.87  5.18% below trigger; below VWAP
-BREAKOUT   LTTS           WAIT            4529.52    4503.9      0.0  4475.9   4480.67  1.20% below trigger; below VWAP
-PREBREAK   NEPHROPLUS     WAIT             694.69     676.2     0.01  677.95    677.62  2.47% below trigger
-BREAKOUT   PARAGMILK      WAIT             394.29     378.9     0.68   369.3     374.1  6.77% below trigger; below VWAP
-BREAKOUT   PDSL           WAIT             511.51    489.05      0.0   480.0    485.87  6.56% below trigger; below VWAP
-PULLBACK   PNBHOUSING     WAIT            1165.26    1146.4    -0.22  1146.8   1150.29  1.61% below trigger; below VWAP
-PULLBACK   POWERGRID      WAIT             265.57    264.25     -0.4   264.1    263.94  0.56% below trigger
-PREBREAK   PWL            WAIT             142.11    138.29      0.0   137.7    137.78  3.20% below trigger; below VWAP
-BREAKOUT   RBLBANK        WAIT             426.33     415.1    -0.41  416.05    416.81  2.47% below trigger; below VWAP
-BREAKOUT   REGAAL         WAIT             108.11     105.0    -0.65  103.87    104.78  4.08% below trigger; below VWAP
-BREAKOUT   SBCL           WAIT            1285.68    1243.0     0.02  1223.0   1222.06  5.13% below trigger
-PREBREAK   SHADOWFAX      WAIT             322.07    319.35     0.58  317.05    317.94  1.58% below trigger; below VWAP
-PULLBACK   SKYGOLD        WAIT             944.89     921.8      0.0   912.8    917.35  3.52% below trigger; below VWAP
-BREAKOUT   SYRMA          WAIT            1691.69    1654.5    -0.33  1661.0   1656.11  1.85% below trigger
-BREAKOUT   TATAELXSI      WAIT            4159.15    4070.0    -0.02  3897.0   3934.14  6.73% below trigger; below VWAP
-BREAKOUT   TCS            WAIT            2667.66    2657.0    -0.29  2655.0   2636.18  0.48% below trigger
-PREBREAK   UBL            WAIT             1299.1    1275.0    -0.27  1281.0   1277.79  1.41% below trigger
-PREBREAK   VIJAYA         WAIT            1661.36    1649.5     0.91  1647.4   1650.73  0.85% below trigger; below VWAP
-PREBREAK   SIGNATURE      RUNAWAY          884.73     880.0     2.35   898.8    893.09  LTP >1.5% above trigger
-BREAKOUT   TI             RUNAWAY          572.07     574.0     0.55  583.15    577.66  LTP >1.5% above trigger
-PULLBACK   CENTUM         SKIP_GAPUP      4182.08    4500.0     8.51  4441.9   4508.05  opened >1.5% above trigger; below VWAP
-PULLBACK   JSWINFRA       API_BUSY          352.6                                       no candles yet API: HTTP 403 Access denied because of exceeding access rate
-BREAKOUT   JYOTICNC       API_BUSY         1197.2                                       no candles yet API: HTTP 403 Access denied because of exceeding access rate
-PULLBACK   KAJARIACER     SKIP_STOP_HIT   1208.81    1206.5     0.29  1185.4   1194.38  price at/below stop; below VWAP
-PULLBACK   NUVAMA         SKIP_STOP_HIT   1841.84    1801.6     0.14  1743.2    1756.2  price at/below stop; below VWAP
-PREBREAK   PGHL           API_BUSY        5920.41                                       no candles yet API: HTTP 403 Access denied because of exceeding access rate
-BREAKOUT   SYNCOMF        API_BUSY          31.01                                       no candles yet API: HTTP 403 Access denied because of exceeding access rate
-BREAKOUT   WOCKPHARMA     SKIP_GAPDOWN     2598.6    2449.0    -2.12  2426.8   2418.92  gap down
+BREAKOUT   AETHER         TRIGGERED       1986.78    1974.7      0.0  1973.9   1978.33  below VWAP
+BREAKOUT   ATHERENERG     TRIGGERED       2042.04    2027.6    -0.26  2010.0   2031.08  below VWAP
+BREAKOUT   BBOX           TRIGGERED       1136.08    1072.0    -0.17  1119.6   1119.13  
+PREBREAK   BSE            TRIGGERED       4168.96    4050.0     0.05  4111.1   4129.16  below VWAP
+PULLBACK   CAMS           TRIGGERED        735.28     721.0    -0.41   736.9    739.58  below VWAP
+PULLBACK   CDSL           TRIGGERED       1428.73    1409.0      0.2  1441.2   1447.51  below VWAP
+BREAKOUT   CPPLUS         TRIGGERED       4554.55    4535.8     0.25  4473.6   4507.68  below VWAP
+BREAKOUT   CYIENT         TRIGGERED       1441.44    1419.3    -0.13  1453.2   1434.67  
+PULLBACK   GVT&D          TRIGGERED       4279.27    4234.0    -0.96  4293.4   4285.73  
+BREAKOUT   HCLTECH        TRIGGERED       1560.36    1550.0    -0.32  1575.8   1576.49  below VWAP
+BREAKOUT   LTM            TRIGGERED       4591.89    4555.1     0.18  4537.2   4558.78  below VWAP
+BREAKOUT   MARINE         TRIGGERED        474.77     470.3     0.44   458.4    468.46  below VWAP
+PREBREAK   MCX            TRIGGERED       4141.84    4103.0    -0.32  4098.5   4117.71  below VWAP
+BREAKOUT   PENIND         TRIGGERED        179.68    176.84      0.0  180.59    180.01  
+PULLBACK   POWERGRID      TRIGGERED        265.72     263.8     0.46   266.2    267.16  below VWAP
+BREAKOUT   ROSSTECH       TRIGGERED       1729.73    1715.0      0.3  1726.5   1737.48  below VWAP
+PULLBACK   SKYGOLD        TRIGGERED        932.93    921.95     1.12   919.0    921.04  below VWAP
+PULLBACK   SOUTHBANK      TRIGGERED         57.84     56.92     0.32   57.07     57.48  below VWAP
+BREAKOUT   STARHEALTH     TRIGGERED        634.63    629.15    -0.18  643.65    640.09  
+BREAKOUT   TI             TRIGGERED         598.6     590.0    -0.38  583.75    595.49  below VWAP
+PREBREAK   VIJAYA         TRIGGERED       1661.36    1635.2    -0.26  1618.9   1633.11  below VWAP
+BREAKOUT   AKUMS          WAIT              899.9    894.75    -0.22   888.4     892.7  1.29% below trigger; below VWAP
+BREAKOUT   ASAHIINDIA     WAIT            1251.05    1236.5    -0.26  1228.0   1237.21  1.88% below trigger; below VWAP
+PREBREAK   AXISBANK       WAIT            1464.16    1435.0     0.56  1415.7    1428.3  3.42% below trigger; below VWAP
+BREAKOUT   BANKINDIA      WAIT             183.65    176.58     0.29  181.29    180.36  1.30% below trigger
+BREAKOUT   BEML           WAIT            2609.61    2479.7     0.49  2479.7   2495.82  5.24% below trigger; below VWAP
+PREBREAK   BLUESTARCO     WAIT            1851.65    1800.0      0.0  1754.0   1767.61  5.57% below trigger; below VWAP
+PULLBACK   BRITANNIA      WAIT            5024.52    4908.9      0.1  4893.6   4894.92  2.68% below trigger; below VWAP
+BREAKOUT   CARRARO        WAIT             690.59     675.0     -0.5  663.45    662.72  4.09% below trigger
+BREAKOUT   CENTUM         WAIT            4927.12    4650.0    -1.03  4646.5   4682.06  6.04% below trigger; below VWAP
+BREAKOUT   CHEMPLASTS     WAIT             344.34     312.9    -1.15   312.2    312.09  10.29% below trigger
+PULLBACK   CHOLAFIN       WAIT            1783.38    1764.0     0.26  1748.2   1759.33  2.01% below trigger; below VWAP
+BREAKOUT   DATAPATTNS     WAIT            4996.99    4812.0      0.0  4887.1   4848.37  2.25% below trigger
+BREAKOUT   FORTIS         WAIT             918.52    886.95     0.13  879.45    879.79  4.44% below trigger; below VWAP
+PULLBACK   GODREJCP       WAIT             937.09     900.0     0.14   901.8    897.12  3.91% below trigger
+PREBREAK   ICICIBANK      WAIT            1686.79    1666.5      0.0  1667.7   1673.52  1.14% below trigger; below VWAP
+PULLBACK   IDFCFIRSTB     WAIT              85.43     83.69      0.0   83.46     83.96  2.36% below trigger; below VWAP
+PREBREAK   INDIGO         WAIT            5770.76    5675.0      0.0  5648.0   5654.67  2.17% below trigger; below VWAP
+BREAKOUT   INFY           WAIT            1262.76    1238.0     0.74  1242.7   1240.12  1.61% below trigger
+PULLBACK   KDDL           WAIT            4594.59    4435.0    -0.23  4480.0    4479.7  2.56% below trigger
+PULLBACK   LGEINDIA       WAIT            1776.37    1750.7      0.5  1733.2   1735.34  2.49% below trigger; below VWAP
+PULLBACK   LODHA          WAIT            1239.54    1198.0      0.0  1191.9   1201.07  4.00% below trigger; below VWAP
+PULLBACK   MOLBIO         WAIT            1458.36    1445.0     0.47  1447.0   1441.12  0.79% below trigger
+PULLBACK   MOTHERSON      WAIT              167.7     164.0    -0.61  165.58    165.52  1.28% below trigger
+PREBREAK   NEPHROPLUS     WAIT             694.69     675.7      0.0   675.6    676.62  2.83% below trigger; below VWAP
+PULLBACK   NTPC           WAIT             328.08     322.5      0.0   322.0    323.68  1.89% below trigger; below VWAP
+PULLBACK   PINELABS       WAIT             174.74     170.0     0.43  168.59     169.1  3.65% below trigger; below VWAP
+PULLBACK   PNBHOUSING     WAIT            1162.86    1144.0     0.13  1138.4   1145.13  2.15% below trigger; below VWAP
+PREBREAK   SHAILY         WAIT            3528.52    3443.8     0.59  3394.2   3417.54  3.96% below trigger; below VWAP
+BREAKOUT   SRF            WAIT            2780.78    2731.9     0.35  2724.7   2720.58  2.06% below trigger
+PULLBACK   TVSMOTOR       WAIT            4440.34    4355.5     -0.5  4350.0   4359.61  2.08% below trigger; below VWAP
+PREBREAK   UBL            WAIT             1299.1    1282.2     0.32  1265.1   1272.01  2.69% below trigger; below VWAP
+PREBREAK   WELSPUNLIV     WAIT             294.19    287.65      0.1  286.65    288.62  2.63% below trigger; below VWAP
+PREBREAK   ETERNAL        RUNAWAY          383.73     382.0     0.69   402.7    396.23  LTP >1.5% above trigger
+PREBREAK   PWL            RUNAWAY          142.11    138.75      0.6  148.15    144.93  LTP >1.5% above trigger
+PREBREAK   DEEPAKFERT     SKIP_STOP_HIT   1549.95    1519.0     0.62  1495.0   1505.86  price at/below stop; below VWAP
+PULLBACK   EMCURE         SKIP_STOP_HIT   2261.26    2234.0     0.79  2190.0   2212.89  price at/below stop; below VWAP
+PULLBACK   HDFCAMC        API_BUSY        2651.85                                       no candles yet API: HTTP 403 Access denied because of exceeding access rate
+PREBREAK   JKTYRE         API_BUSY         384.78                                       no candles yet API: HTTP 403 Access denied because of exceeding access rate
+PULLBACK   JSWINFRA       SKIP_STOP_HIT    351.05     345.4     0.25  336.45    339.96  price at/below stop; below VWAP
+PULLBACK   PAYTM          SKIP_GAPDOWN    1786.18    1712.0    -2.84  1711.8   1710.08  gap down
+PULLBACK   PIDILITIND     API_BUSY         1603.7                                       no candles yet API: HTTP 403 Access denied because of exceeding access rate
+PULLBACK   RELIANCE       SKIP_STOP_HIT   1342.84    1322.1    -0.38  1313.1   1319.34  price at/below stop; below VWAP
 Status guide: TRIGGERED = price crossed trigger and is within 1.5%; WAIT = not yet; SKIP_* / RUNAWAY = do not enter. Not financial advice.

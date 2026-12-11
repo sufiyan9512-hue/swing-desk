@@ -1,76 +1,70 @@
 setup,symbol,flags,next_event,last_announcement,headlines
-BREAKOUT,INFY,none,,,
-BREAKOUT,BEML,NEW_ANNOUNCEMENT,,2026-12-10 Appointment,
-BREAKOUT,HCLTECH,IN_NEWS,,,"Rs 1,560 Puts Draw 2,186 Contracts on HCL Technologies Ltd as Stock Holds Above Key Moving | HCL Technologies Share Price Fall Streak: Key Price Data"
-BREAKOUT,BBOX,IN_NEWS,,2026-12-09 Analysts/Institutional Investor Meet/Con. Call Updates,Black Box Ltd. 52 Week High Streak: Valuation And Peers
-BREAKOUT,CENTUM,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-10 Shareholders meeting,Centum Electronics to Host Virtual Investor Meet with DAM Capital on Dec 15
-BREAKOUT,FORTIS,IN_NEWS,,,"Stocks to Watch Today: Fortis Healthcare, AU Small Finance Bank, Grasim Industries, UPL an"
-BREAKOUT,CHEMPLASTS,IN_NEWS,,,Chemplast Sanmar Ltd Surges 8.78% to Day's High of Rs 327 — Outperforms Sector by 5.06 Per
-BREAKOUT,ATHERENERG,IN_NEWS,,2026-12-10 Allotment of Securities,"Six Stocks To Buy Today, December 11: Ather Energy, Urban Company, GAIL, Zydus Life, And M | Top stock picks by market analysts for today: Maruti Suzuki, Ather Energy & Coromandel Int"
-BREAKOUT,BANKINDIA,EVENT_7D IN_NEWS,2026-12-11 Fund Raising,,"Bank of India among 10 stocks hitting 52-week highs; stock rallies up to 25% in a month | Laurus Labs, Bank of India shares: Top 2 stocks to buy on 11 Dec; check expected returns, "
+BREAKOUT,INFY,IN_NEWS,,2026-12-11 Copy of Newspaper Publication,"Top Nifty laggards of 2026: Infosys, HDFC Bank and 8 others that weighed on the index. See | Infosys Share Price Falls Over 1.5% as New US H-1B Visa Wage Rules Weigh on IT Stocks"
+BREAKOUT,BEML,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-10 Appointment,"BEML order book crosses ₹22,000 crore as H1FY27 revenue hits ₹2,100 crore | BEML Share Price Falls 2.39%: Price Action, Valuation"
+BREAKOUT,HCLTECH,IN_NEWS,,,"HCL Technologies - ICICI Direct picks 9 stocks for Nifty’s march towards 30,000 in 2027. D | CLSA Downgrades HCL Technologies to Reduce Rating"
+BREAKOUT,BBOX,IN_NEWS,,2026-12-09 Analysts/Institutional Investor Meet/Con. Call Updates,"Another Duo and n8n Crush the AI Black Box, Without AI — LBB"
+BREAKOUT,CENTUM,NEW_ANNOUNCEMENT,,2026-12-10 Shareholders meeting,
+BREAKOUT,FORTIS,none,,,
+BREAKOUT,CHEMPLASTS,IN_NEWS,,,How Chemplast Sanmar’s Swap Deal Reopens Its Evolution
+BREAKOUT,ATHERENERG,IN_NEWS,,2026-12-10 Allotment of Securities,"ATHER ENERGY LIMITED Share Price - Live NSE: ATHERENERG Stock Price & Chart | Six Stocks To Buy Today, December 11: Ather Energy, Urban Company, GAIL, Zydus Life, And M"
+BREAKOUT,BANKINDIA,EVENT_7D NEW_ANNOUNCEMENT,2026-12-11 Fund Raising,2026-12-11 Outcome of Board Meeting,
 BREAKOUT,CARRARO,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-09 Price movement,Education at the heart of Padel’s future: FIP Academy project presented in Barcelona. Carr
-BREAKOUT,LTM,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-10 Press Release,"LTM Limited (LTM.BO) Stock Price, News, Quote & History | LTM Named Leader in ISG NVIDIA Ecosystem 2026 Report; Shares Fall 2.39%"
-BREAKOUT,CYIENT,none,,,
-BREAKOUT,CPPLUS,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-10 Press Release,Aditya Infotech acquires 30.66% stake in ThroughTek for ~₹130 crore | Aditya Infotech Limited to Buy ThroughTek Stake for ₹128 Crore
-BREAKOUT,TI,none,,,
-BREAKOUT,AETHER,IN_NEWS,,2026-12-10 Analysts/Institutional Investor Meet/Con. Call Updates,"Market Trading Guide: Eternal, Aether Industries among 4 stocks to buy on Thursday for hea | Aether Industries schedules investor meetings on Dec 17 and 18, 2026"
-BREAKOUT,ROSSTECH,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-10 Bagging/Receiving of orders/contracts,Rossell Techsys Ltd secures order of $ 6.7 Mn | EquityBulls | Rossell Techsys wins USD 6.7m-plus overseas semiconductor order
-BREAKOUT,MARINE,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-10 Bagging/Receiving of orders/contracts,Marine Electricals Secures ₹25.93 Crore Orders; Shares Trade Flat | Marine Electricals Bags Rs 25.93 Cr Orders From Three Clients
+BREAKOUT,LTM,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-10 Press Release,LATAM Airlines Group picks up 9% as airline peers gain (LTM:NYSE)
+BREAKOUT,CYIENT,IN_NEWS,,,"Cyient DLM Analyst Meet Carnelian Capital December 2026 | Cyient Semiconductors, CG Semi Partner on India-based Chip Testing"
+BREAKOUT,CPPLUS,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-10 Press Release,Aditya Infotech to Acquire 31% Stake in Taiwan's ThroughTek
+BREAKOUT,TI,IN_NEWS,,,SMALLCAP World Fund acquires 0.11% stake in Tilaknagar Industries
+BREAKOUT,AETHER,IN_NEWS,,2026-12-10 Analysts/Institutional Investor Meet/Con. Call Updates,"Market Trading Guide: Eternal, Aether Industries among 4 stocks to buy on Thursday for hea | Aether Industries vs Jubilant Ingrevia Share: P/E, ROE and Q2"
+BREAKOUT,ROSSTECH,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-10 Bagging/Receiving of orders/contracts,Rossell Techsys Ltd secures order of $ 6.7 Mn | EquityBulls
+BREAKOUT,MARINE,NEW_ANNOUNCEMENT,,2026-12-10 Bagging/Receiving of orders/contracts,
 BREAKOUT,AKUMS,none,,,
 BREAKOUT,ASAHIINDIA,none,,,
-BREAKOUT,PENIND,none,,,
-BREAKOUT,DATAPATTNS,IN_NEWS,,,"Defence index surges 2%; HAL, BDL, Paras, Data Patterns, Zen rally up to 5% | Stock Picks Today: BEL, Data Patterns, Titan, Dixon Tech, Paytm And More On Brokerages' Ra"
-BREAKOUT,SRF,none,,,
-BREAKOUT,STARHEALTH,NEW_ANNOUNCEMENT,,2026-12-10 Updates,
-PREBREAK,ICICIBANK,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-10 General Updates,ICICI Bank prices $60 million floating rate notes under GMTN programme
-PREBREAK,AXISBANK,IN_NEWS,,2026-12-09 Analysts/Institutional Investor Meet/Con. Call Updates,"Axis Bank , outperforms competitors"
-PREBREAK,BSE,IN_NEWS,,2026-12-09 Analysts/Institutional Investor Meet/Con. Call Updates,SpiceJet shares suspended from BSE trading: What it means for shareholders | BSE Share Price Today - BSE on NSE/BSE
-PREBREAK,MCX,IN_NEWS,,,"Gold Silver Rate Today Live: MCX Gold slips Rs 400/10g, silver drops Rs 1,200/kg as Fed si | Gold, silver prices fall on MCX after US Fed raises interest rates"
-PREBREAK,ETERNAL,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-10 General Updates,"Market Trading Guide: Eternal, Aether Industries among 4 stocks to buy on Thursday for hea | Eternal, Swiggy shares extend rally; gain up to 8% in weak market"
-PREBREAK,INDIGO,IN_NEWS,,,"Interglobe Aviation Ltd is Rated Sell | InterGlobe Aviation: US Envoy Praises Plan to Buy 1,000 CFM LEAP-1A Engines"
-PREBREAK,WELSPUNLIV,IN_NEWS,,,"Textile Stocks Rally: Kitex, Gokaldas Exports, Indo Count, Welspun Living Gain Up To 33% I"
-PREBREAK,BLUESTARCO,IN_NEWS,,,"Blue Star Infotech Ltd – Share Price, Fundamentals & Ratios | Attica Group to merge Hellenic Seaways and two other subsidiaries into Blue Star Ferries"
+BREAKOUT,PENIND,IN_NEWS,,,Pennar Industries - Telelinks and Apollo Pipes among 6 unique stocks held by mutual funds 
+BREAKOUT,DATAPATTNS,IN_NEWS,,,"Stock Picks Today: BEL, Data Patterns, Titan, Dixon Tech, Paytm And More On Brokerages' Ra"
+BREAKOUT,SRF,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-11 Action(s) taken or orders passed,SRF Ltd receives ₹1.25 lakh Customs penalty for import non-compliance | SRF Ltd independent director Puneet Yadu Dalmia resigns citing commitments
+BREAKOUT,STARHEALTH,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-10 Updates,"Can Star Health’s underwriting discipline, proprietary distribution back its  ₹36,000 cror | Star Health and Allied Insurance Company (STARHEALTH) Share Price Falls for the Second Str"
+PREBREAK,ICICIBANK,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-10 General Updates,"ICICI Bank Limited announced the pricing of USD 60 million Senior Unsecured Floating Rate  | HDFC Bank, ICICI Bank face heavy MF trimming; Vodafone Idea leads share reduction"
+PREBREAK,AXISBANK,IN_NEWS,,2026-12-09 Analysts/Institutional Investor Meet/Con. Call Updates,"Bank Nifty Rises Over 1% Above 64,500 as Axis Bank, HDFC Bank and Kotak Mahindra Bank Lead | Axis Bank Scales Record High: Is Bank Nifty Now Getting Ready for a Run to 66,200?"
+PREBREAK,BSE,IN_NEWS,,2026-12-09 Analysts/Institutional Investor Meet/Con. Call Updates,"BSE Share Price - Live NSE: BSE Stock Price & Chart | Mehta Hitech Industries IPO Allotment Status: Check Online on KFin Technologies, NSE & BSE"
+PREBREAK,MCX,IN_NEWS,,,"Gold Silver Rate Today Live: MCX Gold slips Rs 400/10g, silver drops Rs 1,200/kg as Fed si | Gold, silver prices today, 11 Dec 2026: MCX Gold rate down to  ₹1.25 lakh, silver falls 3."
+PREBREAK,ETERNAL,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-10 General Updates,"Market Trading Guide: Eternal, Aether Industries among 4 stocks to buy on Thursday for hea"
+PREBREAK,INDIGO,IN_NEWS,,,Interglobe Aviation (INDIGO) Share Price hits fresh 52-week high as INDIGO trades at Rs 57 | Interglobe Aviation Sees Sharp Open Interest Surge Amid Mixed Market Signals
+PREBREAK,WELSPUNLIV,none,,,
+PREBREAK,BLUESTARCO,IN_NEWS,,,"Strong AC demand, easing input costs to drive volume gains for Blue Star | Attica Group to merge Hellenic Seaways and two other subsidiaries into Blue Star Ferries"
 PREBREAK,DEEPAKFERT,none,,,
-PREBREAK,PWL,IN_NEWS,,,Physicswallah Ltd Shares Surge on Bullish Technical Momentum and Upgraded Mojo Grade | PhysicsWallah Appoints Puneet Kala as Chief Technology Officer to Drive Technology-Led Gro
-PREBREAK,SHAILY,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-09 Clarification - Financial Results,Shaily Engineering Plastics to host investor meetings in Singapore on Dec 17 | Shaily Engineering Plastics Ltd is Rated Buy
-PREBREAK,UBL,IN_NEWS,,,United Breweries Ltd. is Rated Hold by MarketsMOJO | United Breweries Ltd: Valuation Shifts Signal Fair Price Amidst Challenging Market Returns
-PREBREAK,VIJAYA,none,,,
+PREBREAK,PWL,none,,,
+PREBREAK,SHAILY,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-09 Clarification - Financial Results,"Shaily Engineering Plastics Ltd (SHAILY) Financials: Income Statement, Balance Sheet and C | Shaily Engineering Plastics Ltd is Rated Buy"
+PREBREAK,UBL,none,,,
+PREBREAK,VIJAYA,IN_NEWS,,,"Technical analysts recommend Vijaya Diagnostic, Craftsman Automation and Infosys; advise s"
 PREBREAK,JKTYRE,none,,,
-PREBREAK,NEPHROPLUS,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-10 Agreements,Nephrocare Health Services signs material Philippines asset deal | Nephrocare Health Services Discloses Pampanga Asset Acquisition
-PULLBACK,RELIANCE,IN_NEWS,,,"Why Reliance Industries shares plunged 3%?  ₹64,800 crore wiped out in a day! What’s next  | Reliance Industries - Negative breakout: These 5 stocks closed below their 200-DMAs"
-PULLBACK,CHOLAFIN,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-10 Shareholders meeting,"Cholamandalam Investment shareholders approve ₹5,000 crore QIP | CHOLAFIN-EQ.NS interactive stock chart | CHOLAMANDALAM INVESTMENT AND FI stock"
-PULLBACK,PAYTM,none,,,
-PULLBACK,NTPC,IN_NEWS,,,"NTPC Green Energy appoints Sarit Maheshwari as MD, Nagendra Mishra as CFO | NTPC Ltd (NTPC) Financials: Income Statement, Balance Sheet and Cash Flow"
-PULLBACK,GVT&D,IN_NEWS,,,"Prediction: GE Vernova Stock Will Be Worth This Much By Year-End 2027 | Opinion: 31x Earnings Would Put GE Vernova Stock Back at $1,175. Its Average Since 2024 Is"
-PULLBACK,TVSMOTOR,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-10 Acquisition,"TVS Motor Company Limited (TVSMOTOR.BO) stock price, news, quote and history | TVS Motor Subsidiary Acquires 50% Stake in REDS S.r.l. for €1.2 Million"
-PULLBACK,POWERGRID,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-10 General Updates,Power Grid Corp Share Price - Live NSE: POWERGRID Stock Price & Chart | Power Grid Corporation incorporates India-Nepal transmission joint venture
-PULLBACK,MOTHERSON,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-10 General Updates,"Samvardhana Motherson rallies 3%, hits record high; what's driving stock? | MOTHERSON Share Price and sector view after yearly high"
-PULLBACK,IDFCFIRSTB,IN_NEWS,,2026-12-09 ESOP/ESOS/ESPS,"IDFC First Bank schedules investor meets for Dec 15 and Dec 18, 2026"
-PULLBACK,LODHA,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-10 Updates,"Stock Picks Today: BEL, Data Patterns, Titan, Dixon Tech, Lodha Developers And More On Bro | Bombay High Court rejects bail plea of former director of Lodha Developers Ltd in Rs 181-c"
-PULLBACK,LGEINDIA,IN_NEWS,,,"HSBC Adjusts LG Electronics' Price Target to 240,000 Won | After Chips, Robots: M Investment CEO Lee Ju-yeon Sees Buy Case for South Korea's LG Elect"
+PREBREAK,NEPHROPLUS,NEW_ANNOUNCEMENT,,2026-12-10 Agreements,
+PULLBACK,RELIANCE,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-11 Press Release,"Reliance Industries Share Price Gains as RIL Agrees to Pay ₹16,371 Crore to Settle KG Basi | Reliance Industries quarterly results show 32 per cent profit growth as O2C and Jio lead"
+PULLBACK,CHOLAFIN,NEW_ANNOUNCEMENT,,2026-12-10 Shareholders meeting,
+PULLBACK,PAYTM,IN_NEWS,,,One 97 Communications Ltd is Rated Hold
+PULLBACK,NTPC,IN_NEWS,,,NTPC shares climb 2% to lead Nifty gainers | NTPC shares climb 2% to lead Nifty gainers
+PULLBACK,GVT&D,IN_NEWS,,,"Does GE Vernova Stock Have A Future? | Opinion: 31x Earnings Would Put GE Vernova Stock Back at $1,175. Its Average Since 2024 Is"
+PULLBACK,TVSMOTOR,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-11 Press Release,"TVS Motor Company Limited (TVSMOTOR.NS) stock price, news, quote and history | TVS Motor launches MotoSoul 6.0 with new Ronin and RTX colours"
+PULLBACK,POWERGRID,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-10 General Updates,Power Grid forms 51:49 joint venture with Nepal Electricity Authority | AI stocks are getting hammered. Data center delays and power grid fears are why
+PULLBACK,MOTHERSON,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-11 General Updates,Samvardhana Motherson completes 64.76% stake buy in Autocruis
+PULLBACK,IDFCFIRSTB,IN_NEWS,,2026-12-09 ESOP/ESOS/ESPS,"Axis Bank vs IDFC First Bank Share: P/E, P/B, ROE and Q2 FY27 | IDFC First Bank Ltd. is Rated Hold by MarketsMOJO"
+PULLBACK,LODHA,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-10 Updates,Bombay High Court rejects bail plea of former director of Lodha Developers Ltd in Rs 181-c
+PULLBACK,LGEINDIA,IN_NEWS,,,"LG Electronics Applies Autonomous Manufacturing AI to Appliance Sheet Metal | HSBC Adjusts LG Electronics' Price Target to 240,000 Won"
 PULLBACK,BRITANNIA,none,,,
-PULLBACK,CDSL,none,,,
+PULLBACK,CDSL,IN_NEWS,,,CDSL Shares Tumble Nearly 5% as Demat Openings Cool Off | Integrated Proteins confirms credit of sub-divided shares by NSDL and CDSL
 PULLBACK,HDFCAMC,none,,2026-12-09 Analysts/Institutional Investor Meet/Con. Call Updates,
-PULLBACK,PIDILITIND,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-10 Action(s) taken or orders passed,Pidilite Industries Shares Jump Over 3%: Is Margin Recovery Driving the Rally? | Pidilite Industries receives ₹2.07 Cr CGST penalty for FY21-FY26
-PULLBACK,SOUTHBANK,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-10 Commencement of commercial production/operations,"South Indian Bank Opens a New Branch in Guindy, Chennai | EquityBulls | What South Indian Bank Shareholders Got Right"
-PULLBACK,GODREJCP,none,,,
+PULLBACK,PIDILITIND,NEW_ANNOUNCEMENT,,2026-12-10 Action(s) taken or orders passed,
+PULLBACK,SOUTHBANK,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-11 Resignation of Director/KMP/SMP,South Indian Bank appoints Sibi P M as Chief Risk Officer from Dec 30
+PULLBACK,GODREJCP,IN_NEWS,,,Suman Hegde Appointed CFO of Godrej Consumer Products
 PULLBACK,PINELABS,none,,,
-PULLBACK,SKYGOLD,none,,,
-PULLBACK,JSWINFRA,NEW_ANNOUNCEMENT IN_NEWS,,"2026-12-09 Arrangements for strategic, technical, manufacturing, or marketing tie up","JSW Infrastructure among 5 stocks that rose above their VWAPs | Stocks to Watch Today, Thursday, December 10, 2026: Coal India, SAIL, HFCL, NTPC Green Ene"
-PULLBACK,PNBHOUSING,none,,2026-12-09 Analysts/Institutional Investor Meet/Con. Call Updates,
-PULLBACK,CAMS,none,,,
+PULLBACK,SKYGOLD,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-11 General Updates,"Sky Gold & Diamonds approves ₹279 crore investment in two subsidiaries | Sky Gold Corp (OTC: SRKZF) Stock Price, News & Analysis"
+PULLBACK,JSWINFRA,NEW_ANNOUNCEMENT IN_NEWS,,"2026-12-09 Arrangements for strategic, technical, manufacturing, or marketing tie up",JSW Infrastructure among 5 stocks that rose above their VWAPs
+PULLBACK,PNBHOUSING,IN_NEWS,,2026-12-09 Analysts/Institutional Investor Meet/Con. Call Updates,"Top 4 stocks to buy for up to 34% return: Jindal Stainless, Adani Energy Solutions, Astral | India new issue-PNB Housing Finance to issue 5-year bonds, bankers say"
+PULLBACK,CAMS,IN_NEWS,,2026-12-11 Analysts/Institutional Investor Meet/Con. Call Updates,CAMS to host virtual analyst and investor meetings in Dec 2026 | CAMS To Meet Axis Securities And Family Offices On December 15 And 17
 PULLBACK,KDDL,none,,,
 PULLBACK,EMCURE,NEW_ANNOUNCEMENT,,2026-12-09 Action(s) initiated or orders passed,
-PULLBACK,MOLBIO,IN_NEWS,,,MOLBIO DIAGNOSTICS LTD Share Price
-DIP,JKSHAH,none,,2026-12-09 Copy of Newspaper Publication,
-DIP,GEOJITFSL,IN_NEWS,,,Subscribe for Social Worth Technologies Ltd IPO; Geojit Financial Services
-DIP,CHALET,none,,2026-12-09 Investor Presentation,
-DIP,BALRAMCHIN,IN_NEWS,,,Balrampur Chini Mills Ltd Technical Momentum Shifts Signal Bullish Outlook
-DIP,TORNTPHARM,none,,,
-DIP,ALPHA,none,,,
-DIP,GREENLAM,IN_NEWS,,,"Greenlam Industries Ltd (GREENLAM) Financials: Income Statement, Balance Sheet and Cash Fl"
-DIP,AVTNPL,none,,,
-DIP,ELITECON,IN_NEWS,,,"Elitecon International Ltd Locks at Lower Circuit With 4.85% Loss — Sellers Queue, No Buye"
-DIP,APEX,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-09 Updates,Apex Frozen Foods Ltd is Rated Sell
+PULLBACK,MOLBIO,none,,,
+DIP,ELITECON,IN_NEWS,,,Elitecon International Ltd Falls to 52-Week Low of Rs 3.01 as Sell-Off Deepens | Below All Moving Averages and Now at Lower Circuit: Elitecon International Ltd Loses 4.46%
+DIP,TMB,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-11 General Updates,Tamilnad Mercantile Bank Q2FY27 Results: Net profit up 42% YoY to ₹451.1 crore
+DIP,CANTABIL,IN_NEWS,,,"Authum Investment lifts stake in Cantabil Retail to 5.01% | Cantabil Retail Q2FY27 Results: Revenue up 9%, keeps FY27 target of ₹1,000 crore"
+DIP,NEOGEN,IN_NEWS,,,Neogen Chemicals Ltd Hits Intraday Low Amid Price Pressure on 11 Dec 2026
 LOCKED,PASHUPATI,none,,,
 LOCKED,AURUM,none,,,

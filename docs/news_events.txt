@@ -1,4 +1,4 @@
-NEWS/EVENTS CHECK 2026-12-10 21:13 IST
+NEWS/EVENTS CHECK 2026-12-11 09:12 IST
 screen data date: 2026-12-08 | candidates: 63
 NSE event calendar FAIL: HTTP Error 403: Forbidden
 NSE event calendar (symbol-wise): OK for 75 symbols
@@ -10,65 +10,65 @@ RSS Business Standard: OK, 35 items
 RSS Moneycontrol: OK, 15 items
 RSS Moneycontrol: OK, 4 items
 RSS Mint: OK, 35 items
-Google News: 81 of 81 symbols, 240 headlines
+Google News FAIL (BEML): HTTP Error 429: Too Many Requests
+Google News: 77 of 81 symbols, 238 headlines
 PDF saar: 0 naye bane, 45 nahi bane, 0 pehle ke reuse (AI key: nahi)
-announcements.json: 50 symbols with announcements in last 3 days
-INFY         BREAKOUT   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-08 Updates | Infosys Limited (INFY.NS) stock price, news, quote and history | Infosys: Company Profile, Key People, Funding & Financials
+announcements.json: 44 symbols with announcements in last 3 days
 BEML         BREAKOUT   NEW_ANNOUNCEMENT                   |  | 2026-12-10 Appointment | 
-HCLTECH      BREAKOUT   IN_NEWS                            |  | 2026-12-08 Rumour Verification - Regulation 30(11) | HCL Technologies Share Price - Live NSE: HCLTECH Stock Price & Chart | HCL Technologies Share Price Fall Streak: Key Price Data
+HCLTECH      BREAKOUT   IN_NEWS                            |  |  | Rs 1,560 Puts Draw 2,186 Contracts on HCL Technologies Ltd as Stock Holds Above Key Moving | HCL Technologies Share Price Fall Streak: Key Price Data
 BBOX         BREAKOUT   IN_NEWS                            |  | 2026-12-09 Analysts/Institutional Investor Meet/Con. Call Updates | Black Box Ltd. 52 Week High Streak: Valuation And Peers
-CENTUM       BREAKOUT   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-10 Shareholders meeting | Centum Electronics to host virtual investor meet on Dec 15 | Centum Electronics shareholders approve doubling borrowing limit to ₹1,000 crore
-FORTIS       BREAKOUT   IN_NEWS                            |  | 2026-12-08 Analysts/Institutional Investor Meet/Con. Call Updates | Stocks to Watch Today: Fortis Healthcare, AU Small Finance Bank, Grasim Industries, UPL an
+CENTUM       BREAKOUT   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-10 Shareholders meeting | Centum Electronics to Host Virtual Investor Meet with DAM Capital on Dec 15
+FORTIS       BREAKOUT   IN_NEWS                            |  |  | Stocks to Watch Today: Fortis Healthcare, AU Small Finance Bank, Grasim Industries, UPL an
 CHEMPLASTS   BREAKOUT   IN_NEWS                            |  |  | Chemplast Sanmar Ltd Surges 8.78% to Day's High of Rs 327 — Outperforms Sector by 5.06 Per
-ATHERENERG   BREAKOUT   IN_NEWS                            |  | 2026-12-10 Allotment of Securities | Ather Energy Q2FY27 Results: Net profit at ₹1.3 crore, margin guidance raised to 29–30%
-BANKINDIA    BREAKOUT   EVENT_7D IN_NEWS                   | 2026-12-11 Fund Raising | 2026-12-08 Analysts/Institutional Investor Meet/Con. Call Updates | Bank of India among 10 stocks hitting 52-week highs; stock rallies up to 25% in a month | PSU Bank Stocks End Mixed as Central Bank of India Gains Nearly 6% While PNB and SBI Share
-CARRARO      BREAKOUT   NEW_ANNOUNCEMENT                   |  | 2026-12-09 Price movement | 
-LTM          BREAKOUT   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-10 Press Release | LTM Named Leader in ISG NVIDIA Ecosystem 2026 Report; Shares Fall 2.39% | LTM named Leader in all three quadrants of ISG NVIDIA ecosystem report
-CYIENT       BREAKOUT   NEW_ANNOUNCEMENT                   |  | 2026-12-08 Press Release | 
-CPPLUS       BREAKOUT   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-10 Press Release | Aditya Infotech acquires 30.66% stake in ThroughTek for NT$459.72 mn | Aditya Infotech Limited to Buy ThroughTek Stake for ₹128 Crore
+ATHERENERG   BREAKOUT   IN_NEWS                            |  | 2026-12-10 Allotment of Securities | Six Stocks To Buy Today, December 11: Ather Energy, Urban Company, GAIL, Zydus Life, And M | Top stock picks by market analysts for today: Maruti Suzuki, Ather Energy & Coromandel Int
+BANKINDIA    BREAKOUT   EVENT_7D IN_NEWS                   | 2026-12-11 Fund Raising |  | Bank of India among 10 stocks hitting 52-week highs; stock rallies up to 25% in a month | Laurus Labs, Bank of India shares: Top 2 stocks to buy on 11 Dec; check expected returns, 
+CARRARO      BREAKOUT   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-09 Price movement | Education at the heart of Padel’s future: FIP Academy project presented in Barcelona. Carr
+LTM          BREAKOUT   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-10 Press Release | LTM Limited (LTM.BO) Stock Price, News, Quote & History | LTM Named Leader in ISG NVIDIA Ecosystem 2026 Report; Shares Fall 2.39%
+CPPLUS       BREAKOUT   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-10 Press Release | Aditya Infotech acquires 30.66% stake in ThroughTek for ~₹130 crore | Aditya Infotech Limited to Buy ThroughTek Stake for ₹128 Crore
 AETHER       BREAKOUT   IN_NEWS                            |  | 2026-12-10 Analysts/Institutional Investor Meet/Con. Call Updates | Market Trading Guide: Eternal, Aether Industries among 4 stocks to buy on Thursday for hea | Aether Industries schedules investor meetings on Dec 17 and 18, 2026
-ROSSTECH     BREAKOUT   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-10 Bagging/Receiving of orders/contracts | Rossell Techsys All Time High Streak and valuation check
+ROSSTECH     BREAKOUT   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-10 Bagging/Receiving of orders/contracts | Rossell Techsys Ltd secures order of $ 6.7 Mn | EquityBulls | Rossell Techsys wins USD 6.7m-plus overseas semiconductor order
 MARINE       BREAKOUT   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-10 Bagging/Receiving of orders/contracts | Marine Electricals Secures ₹25.93 Crore Orders; Shares Trade Flat | Marine Electricals Bags Rs 25.93 Cr Orders From Three Clients
-DATAPATTNS   BREAKOUT   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-08 News Verification | Defence index surges 2%; HAL, BDL, Paras, Data Patterns, Zen rally up to 5% | JM Financial upgrades Data Patterns: Can new capabilities and AMCA trigger 21% upside?
-SRF          BREAKOUT   IN_NEWS                            |  |  | Fluorochemical Stocks: Why GFL, Navin Fluorine and SRF Are Rising
+DATAPATTNS   BREAKOUT   IN_NEWS                            |  |  | Defence index surges 2%; HAL, BDL, Paras, Data Patterns, Zen rally up to 5% | Stock Picks Today: BEL, Data Patterns, Titan, Dixon Tech, Paytm And More On Brokerages' Ra
 STARHEALTH   BREAKOUT   NEW_ANNOUNCEMENT                   |  | 2026-12-10 Updates | 
-ICICIBANK    PREBREAK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-10 General Updates | ICICI Bank prices $60 million floating rate notes under GMTN programme | ICICI Bank Limited (IBN) Stock Price and Data
-BSE          PREBREAK   IN_NEWS                            |  | 2026-12-09 Analysts/Institutional Investor Meet/Con. Call Updates | SpiceJet shares suspended from BSE trading: What it means for shareholders | SpiceJet stock suspended from trading on BSE; co appeals order before SAT
+ICICIBANK    PREBREAK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-10 General Updates | ICICI Bank prices $60 million floating rate notes under GMTN programme
+AXISBANK     PREBREAK   IN_NEWS                            |  | 2026-12-09 Analysts/Institutional Investor Meet/Con. Call Updates | Axis Bank , outperforms competitors
+BSE          PREBREAK   IN_NEWS                            |  | 2026-12-09 Analysts/Institutional Investor Meet/Con. Call Updates | SpiceJet shares suspended from BSE trading: What it means for shareholders | BSE Share Price Today - BSE on NSE/BSE
 MCX          PREBREAK   IN_NEWS                            |  |  | Gold Silver Rate Today Live: MCX Gold slips Rs 400/10g, silver drops Rs 1,200/kg as Fed si | Gold, silver prices fall on MCX after US Fed raises interest rates
 ETERNAL      PREBREAK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-10 General Updates | Market Trading Guide: Eternal, Aether Industries among 4 stocks to buy on Thursday for hea | Eternal, Swiggy shares extend rally; gain up to 8% in weak market
-INDIGO       PREBREAK   IN_NEWS                            |  |  | InterGlobe Aviation: US Envoy Praises Plan to Buy 1,000 CFM LEAP-1A Engines
+INDIGO       PREBREAK   IN_NEWS                            |  |  | Interglobe Aviation Ltd is Rated Sell | InterGlobe Aviation: US Envoy Praises Plan to Buy 1,000 CFM LEAP-1A Engines
 WELSPUNLIV   PREBREAK   IN_NEWS                            |  |  | Textile Stocks Rally: Kitex, Gokaldas Exports, Indo Count, Welspun Living Gain Up To 33% I
-BLUESTARCO   PREBREAK   IN_NEWS                            |  |  | Attica to fold three ferry subsidiaries into Blue Star Ferries
-PWL          PREBREAK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-08 Options to purchase securities | PhysicsWallah Appoints Puneet Kala as Chief Technology Officer to Drive Technology-Led Gro | Physicswallah Ltd Shares Surge on Bullish Technical Momentum and Upgraded Mojo Grade
-SHAILY       PREBREAK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-09 Clarification - Financial Results | Shaily Engineering Plastics to host investor meetings in Singapore on Dec 17 | Shaily Engineering Plastics Share Price Near 52-Week High
-UBL          PREBREAK   IN_NEWS                            |  |  | Radico Khaitan, United Spirits, United Breweries Shares Fall After Delhi Proposes 25% Liqu | United Breweries Showcases Unnao Brewery Investment at CII UP Roadshow, Reaffirms ₹1,000 C
-VIJAYA       PREBREAK   NEW_ANNOUNCEMENT                   |  | 2026-12-08 Updates | 
+BLUESTARCO   PREBREAK   IN_NEWS                            |  |  | Blue Star Infotech Ltd – Share Price, Fundamentals & Ratios | Attica Group to merge Hellenic Seaways and two other subsidiaries into Blue Star Ferries
+PWL          PREBREAK   IN_NEWS                            |  |  | Physicswallah Ltd Shares Surge on Bullish Technical Momentum and Upgraded Mojo Grade | PhysicsWallah Appoints Puneet Kala as Chief Technology Officer to Drive Technology-Led Gro
+SHAILY       PREBREAK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-09 Clarification - Financial Results | Shaily Engineering Plastics to host investor meetings in Singapore on Dec 17 | Shaily Engineering Plastics Ltd is Rated Buy
+UBL          PREBREAK   IN_NEWS                            |  |  | United Breweries Ltd. is Rated Hold by MarketsMOJO | United Breweries Ltd: Valuation Shifts Signal Fair Price Amidst Challenging Market Returns
 NEPHROPLUS   PREBREAK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-10 Agreements | Nephrocare Health Services signs material Philippines asset deal | Nephrocare Health Services Discloses Pampanga Asset Acquisition
-RELIANCE     PULLBACK   IN_NEWS                            |  |  | Why Reliance Industries shares plunged 3%?  ₹64,800 crore wiped out in a day! What’s next  | Reliance Industries Ltd Hits Intraday Low Amid Price Pressure on 10 Dec 2026
+RELIANCE     PULLBACK   IN_NEWS                            |  |  | Why Reliance Industries shares plunged 3%?  ₹64,800 crore wiped out in a day! What’s next  | Reliance Industries - Negative breakout: These 5 stocks closed below their 200-DMAs
 CHOLAFIN     PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-10 Shareholders meeting | Cholamandalam Investment shareholders approve ₹5,000 crore QIP | CHOLAFIN-EQ.NS interactive stock chart | CHOLAMANDALAM INVESTMENT AND FI stock
-NTPC         PULLBACK   IN_NEWS                            |  |  | NTPC Ltd (NTPC) Financials: Income Statement, Balance Sheet and Cash Flow | NTPC Board Approves ₹8,995 Crore Investment for Battery Storage and Meja Stage-II
-GVT&D        PULLBACK   IN_NEWS                            |  |  | Why is GE Vernova stock sliding today? By Investing.com | GE Vernova Has Slumped Since Summer: Why BMO Still Sees 45% Upside
-TVSMOTOR     PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-10 Acquisition | TVS Motor acquires 50% stake in REDS S.r.l. for Euro 1.2 Million | TVS Motor enters Grand Prix racing, buys 50% stake in REDS for €1.2 mn
-POWERGRID    PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-09 General Updates | Stock to watch: Coal India, DCB Bank, SAIL, Power Grid, Mphasis | Stocks to Watch Today December 10: Power Grid, Mphasis, SAIL, Coal India, HFCL, Zydus Life
-MOTHERSON    PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-10 General Updates | Samvardhana Motherson rallies 3%, hits record high; what's driving stock? | Samvardhana Motherson Set to Launch Yutaka Giken Tender Offer on Monday
-IDFCFIRSTB   PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-08 Credit Rating- New | IDFC First Bank schedules investor meets for Dec 15 and Dec 18, 2026 | JSA, AZB & Partners Advise On IDFC FIRST Bank's Rs.7,500 Crore Fundraise
-LODHA        PULLBACK   IN_NEWS                            |  | 2026-12-09 Allotment of Securities | Lodha Developers seeks shareholder approval for Schemel directorship via postal ballot
-LGEINDIA     PULLBACK   IN_NEWS                            |  |  | What Stock-Market Whizzes Are Buying Now: LG Electronics Tops Samsung Electronics
-BRITANNIA    PULLBACK   NEW_ANNOUNCEMENT                   |  | 2026-12-08 Acquisition | 
+NTPC         PULLBACK   IN_NEWS                            |  |  | NTPC Green Energy appoints Sarit Maheshwari as MD, Nagendra Mishra as CFO | NTPC Ltd (NTPC) Financials: Income Statement, Balance Sheet and Cash Flow
+GVT&D        PULLBACK   IN_NEWS                            |  |  | Prediction: GE Vernova Stock Will Be Worth This Much By Year-End 2027 | Opinion: 31x Earnings Would Put GE Vernova Stock Back at $1,175. Its Average Since 2024 Is
+TVSMOTOR     PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-10 Acquisition | TVS Motor Company Limited (TVSMOTOR.BO) stock price, news, quote and history | TVS Motor Subsidiary Acquires 50% Stake in REDS S.r.l. for €1.2 Million
+POWERGRID    PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-10 General Updates | Power Grid Corp Share Price - Live NSE: POWERGRID Stock Price & Chart | Power Grid Corporation incorporates India-Nepal transmission joint venture
+MOTHERSON    PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-10 General Updates | Samvardhana Motherson rallies 3%, hits record high; what's driving stock? | MOTHERSON Share Price and sector view after yearly high
+IDFCFIRSTB   PULLBACK   IN_NEWS                            |  | 2026-12-09 ESOP/ESOS/ESPS | IDFC First Bank schedules investor meets for Dec 15 and Dec 18, 2026
+LODHA        PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-10 Updates | Stock Picks Today: BEL, Data Patterns, Titan, Dixon Tech, Lodha Developers And More On Bro | Bombay High Court rejects bail plea of former director of Lodha Developers Ltd in Rs 181-c
+LGEINDIA     PULLBACK   IN_NEWS                            |  |  | HSBC Adjusts LG Electronics' Price Target to 240,000 Won | After Chips, Robots: M Investment CEO Lee Ju-yeon Sees Buy Case for South Korea's LG Elect
 PIDILITIND   PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-10 Action(s) taken or orders passed | Pidilite Industries Shares Jump Over 3%: Is Margin Recovery Driving the Rally? | Pidilite Industries receives ₹2.07 Cr CGST penalty for FY21-FY26
-SOUTHBANK    PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-10 Commencement of commercial production/operations | What South Indian Bank Shareholders Got Right | South Indian Bank NSE:SOUTHBANK Opens Guindy Branch Dec 2026
-GODREJCP     PULLBACK   NEW_ANNOUNCEMENT                   |  | 2026-12-08 Press Release | 
-SKYGOLD      PULLBACK   NEW_ANNOUNCEMENT                   |  | 2026-12-08 General Updates | 
+SOUTHBANK    PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-10 Commencement of commercial production/operations | South Indian Bank Opens a New Branch in Guindy, Chennai | EquityBulls | What South Indian Bank Shareholders Got Right
 JSWINFRA     PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-09 Arrangements for strategic, technical, manufacturing, or marketing tie up | JSW Infrastructure among 5 stocks that rose above their VWAPs | Stocks to Watch Today, Thursday, December 10, 2026: Coal India, SAIL, HFCL, NTPC Green Ene
-PNBHOUSING   PULLBACK   IN_NEWS                            |  | 2026-12-09 Analysts/Institutional Investor Meet/Con. Call Updates | PNB Housing Finance (NSE:PNBHOUSING): What Was Discussed at Mumbai NDR Dec 2026?
 EMCURE       PULLBACK   NEW_ANNOUNCEMENT                   |  | 2026-12-09 Action(s) initiated or orders passed | 
 MOLBIO       PULLBACK   IN_NEWS                            |  |  | MOLBIO DIAGNOSTICS LTD Share Price
-GEOJITFSL    DIP        IN_NEWS                            |  |  | Subscribe for Social Worth Technologies Ltd IPO; Geojit Financial Services | Subscribe for Veritas Finance Ltd IPO; Geojit Financial Services
-CHALET       DIP        NEW_ANNOUNCEMENT                   |  | 2026-12-08 General Updates | 
-BALRAMCHIN   DIP        IN_NEWS                            |  |  | Naukri, HDFC AMC, Balrampur Chini: Top stocks to trade — Check key levels, targets & stop 
+GEOJITFSL    DIP        IN_NEWS                            |  |  | Subscribe for Social Worth Technologies Ltd IPO; Geojit Financial Services
+BALRAMCHIN   DIP        IN_NEWS                            |  |  | Balrampur Chini Mills Ltd Technical Momentum Shifts Signal Bullish Outlook
+GREENLAM     DIP        IN_NEWS                            |  |  | Greenlam Industries Ltd (GREENLAM) Financials: Income Statement, Balance Sheet and Cash Fl
 ELITECON     DIP        IN_NEWS                            |  |  | Elitecon International Ltd Locks at Lower Circuit With 4.85% Loss — Sellers Queue, No Buye
-APEX         DIP        NEW_ANNOUNCEMENT                   |  | 2026-12-09 Updates | 
-Symbols with no flags: 20. Top market headlines:
+APEX         DIP        NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-09 Updates | Apex Frozen Foods Ltd is Rated Sell
+Symbols with no flags: 27. Top market headlines:
+  [ET Markets] Negative breakout: These 5 stocks closed below their 200-DMAs
+  [ET Markets] Sensex Today | Nifty 50 | Stock Market Live Updates: GIFT Nifty signals a gap-down start; Asian shares trade l
+  [ET Markets] AU Small Finance Bk raises Rs 6,000 cr via QIP
+  [ET Markets] SAT asks Sebi to share additional data sought by Jane Street
+  [ET Markets] Tata Sons writes to RBI promising to list within 180 days of getting shareholder nod
+  [ET Markets] Sequoia Capital, Peak XV sell $249 million worth of Groww shares in block deals
   [ET Markets] Sebi proposes new ESG rating framework; seeks to lower entry barriers
   [ET Markets] Rs 300 lakh crore wealth and a PSU comeback: Motilal Oswal Wealth Creation study sees market shifting again
   [ET Markets] Inox Wind among 6 stocks hitting 52-week low; slipped up to 24% in a month
@@ -78,10 +78,4 @@ Symbols with no flags: 20. Top market headlines:
   [ET Markets] Capital markets winners: These 9 stocks delivered gains of up to 83% in 2026; do you own any?
   [ET Markets] From Ambani to Poonawalla: The 5 richest Indians and their fortunes
   [ET Markets] Nuvama stock picks! Top 10 small, midcap names to bet on in 2027. See full list
-  [ET Markets] Dividend stocks: Nuvama lists 11 stocks that can offer good dividend comfort in FY28
-  [ET Markets] Godrej Industries among 5 stocks showing RSI Trending Up
-  [ET Markets] JSW Infrastructure among 5 stocks that rose above their VWAPs
-  [ET Markets] Gold Silver Rate Today Live: MCX Gold slips Rs 400/10g, silver drops Rs 1,200/kg as Fed signals further rate h
-  [ET Markets] Positive breakout: These 4 stocks close above their 200 DMA
-  [ET Markets] Sensex Today | Nifty 50 | Stock Market Highlights: Sensex tumbles 694 pts, Nifty ends below 25,750; RIL, JSW S
 Note: flags come from public feeds and can be incomplete. Verify before acting. Not financial advice.

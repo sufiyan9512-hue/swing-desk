@@ -233,13 +233,13 @@
    "sector": "Basic Materials"
   },
   "ACE": {
-   "at": "2026-11-26",
+   "at": "2026-12-12",
    "de": 0.07,
    "de_src": "yahoo",
    "eg": 82.3,
    "eps": 42.93,
    "industry": "Farm & Heavy Construction Machinery",
-   "pe": 30.17,
+   "pe": 30.93,
    "pledge": 0.0,
    "pledge_date": "2026-09-30",
    "prom": 65.42,
@@ -309,13 +309,13 @@
    "sector": "Utilities"
   },
   "ADANIPORTS": {
-   "at": "2026-11-27",
+   "at": "2026-12-12",
    "de": 0.63,
    "de_src": "yahoo",
    "eg": 9.2,
-   "eps": 59.92,
+   "eps": 60.25,
    "industry": "Marine Shipping",
-   "pe": 31.38,
+   "pe": 31.08,
    "pledge": 0.0,
    "pledge_date": "2026-09-30",
    "prom": 66.03,
@@ -364,6 +364,25 @@
    "roe": 20.31,
    "roe_src": "annual",
    "sector": "Consumer Cyclical"
+  },
+  "AEGISLOG": {
+   "at": "2026-12-12",
+   "de": 0.51,
+   "de_src": "yahoo",
+   "eg": 44.9,
+   "eps": 39.68,
+   "industry": "Oil & Gas Refining & Marketing",
+   "pe": 35.3,
+   "pledge": 0.0,
+   "pledge_date": "2026-09-30",
+   "prom": 53.67,
+   "prom_date": "2026-11-16",
+   "prom_prev": 58.1,
+   "prom_yr": 58.1,
+   "qv": 3,
+   "rg": -3.5,
+   "roe": 17.27,
+   "sector": "Energy"
   },
   "AEGISVOPAK": {
    "at": "2026-12-07",
@@ -727,13 +746,13 @@
    "sector": "Basic Materials"
   },
   "APOLLO": {
-   "at": "2026-11-20",
+   "at": "2026-12-12",
    "de": 0.44,
    "de_src": "yahoo",
    "eg": 50.0,
    "eps": 3.82,
    "industry": "Aerospace & Defense",
-   "pe": 111.96,
+   "pe": 113.48,
    "pledge": 35.57,
    "pledge_date": "2026-09-30",
    "prom": 49.98,
@@ -746,13 +765,13 @@
    "sector": "Industrials"
   },
   "APOLLOTYRE": {
-   "at": "2026-11-25",
+   "at": "2026-12-12",
    "de": 0.31,
    "de_src": "yahoo",
    "eg": 13.5,
    "eps": 27.54,
    "industry": "Auto Parts",
-   "pe": 15.88,
+   "pe": 16.63,
    "pledge": 0.0,
    "pledge_date": "2026-09-30",
    "prom": 36.93,
@@ -915,13 +934,13 @@
    "sector": "Energy"
   },
   "ASIANPAINT": {
-   "at": "2026-11-20",
+   "at": "2026-12-12",
    "de": 0.21,
    "de_src": "yahoo",
    "eg": 7.5,
-   "eps": 50.17,
+   "eps": 50.46,
    "industry": "Specialty Chemicals",
-   "pe": 51.99,
+   "pe": 51.85,
    "pledge": 10.35,
    "pledge_date": "2026-09-30",
    "prom": 52.65,
@@ -1045,16 +1064,18 @@
    "sector": "Real Estate"
   },
   "AVADHSUGAR": {
-   "at": "2026-12-02",
+   "at": "2026-12-12",
    "de": 0.37,
    "de_src": "yahoo",
-   "eps": 43.01,
-   "err": [
-    "shp",
-    "pledge"
-   ],
+   "eps": 41.26,
    "industry": "Confectioners",
-   "pe": 21.78,
+   "pe": 23.31,
+   "pledge": 0.0,
+   "pledge_date": "2026-09-30",
+   "prom": 60.39,
+   "prom_date": "2026-09-30",
+   "prom_prev": 60.39,
+   "prom_yr": 60.39,
    "qv": 3,
    "rg": -2.5,
    "roe": 7.57,
@@ -1268,13 +1289,13 @@
    "sector": "Industrials"
   },
   "BANCOINDIA": {
-   "at": "2026-11-17",
+   "at": "2026-12-12",
    "de": 0.28,
    "de_src": "yahoo",
    "eg": 19.1,
-   "eps": 36.19,
+   "eps": 36.23,
    "industry": "Auto Parts",
-   "pe": 19.35,
+   "pe": 21.64,
    "pledge": 0.0,
    "pledge_date": "2026-09-30",
    "prom": 67.88,
@@ -1393,13 +1414,13 @@
    "sector": "Consumer Defensive"
   },
   "BECTORFOOD": {
-   "at": "2026-12-01",
+   "at": "2026-12-12",
    "de": 0.15,
    "de_src": "yahoo",
    "eg": 25.2,
-   "eps": 5.15,
+   "eps": 5.18,
    "industry": "Packaged Foods",
-   "pe": 42.31,
+   "pe": 42.36,
    "pledge": null,
    "pledge_note": "NSE par pledge record nahi",
    "prom": 49.03,
@@ -1431,13 +1452,13 @@
    "sector": "Industrials"
   },
   "BELRISE": {
-   "at": "2026-12-04",
+   "at": "2026-12-12",
    "de": 0.2,
    "de_src": "yahoo",
    "eg": 7.4,
-   "eps": 6.11,
+   "eps": 6.13,
    "industry": "Auto Parts",
-   "pe": 39.71,
+   "pe": 38.21,
    "pledge": null,
    "pledge_note": "NSE par pledge record nahi",
    "prom": 61.15,
@@ -1521,25 +1542,6 @@
    "qv": 3,
    "rg": 16.7,
    "roe": 21.39,
-   "sector": "Communication Services"
-  },
-  "BHARTIHEXA": {
-   "at": "2026-11-11",
-   "de": 0.82,
-   "de_src": "yahoo",
-   "eg": 34.4,
-   "eps": 39.37,
-   "industry": "Telecom Services",
-   "pe": 41.14,
-   "pledge": null,
-   "pledge_note": "NSE par pledge record nahi",
-   "prom": 70.0,
-   "prom_date": "2026-09-30",
-   "prom_prev": 70.0,
-   "prom_yr": 70.0,
-   "qv": 3,
-   "rg": 11.4,
-   "roe": 29.04,
    "sector": "Communication Services"
   },
   "BHEL": {
@@ -1914,13 +1916,13 @@
    "sector": "Financial Services"
   },
   "CEATLTD": {
-   "at": "2026-11-16",
+   "at": "2026-12-12",
    "de": 0.82,
    "de_src": "yahoo",
    "eg": -39.6,
-   "eps": 127.89,
+   "eps": 122.89,
    "industry": "Auto Parts",
-   "pe": 27.43,
+   "pe": 30.25,
    "pledge": 0.0,
    "pledge_date": "2026-09-30",
    "prom": 47.29,
@@ -2075,25 +2077,6 @@
    "rg": 28.1,
    "roe": -19.6,
    "sector": "Basic Materials"
-  },
-  "CHENNPETRO": {
-   "at": "2026-11-11",
-   "de": 0.16,
-   "de_src": "yahoo",
-   "eg": 212.4,
-   "eps": 382.9,
-   "industry": "Oil & Gas Refining & Marketing",
-   "pe": 3.82,
-   "pledge": 0.0,
-   "pledge_date": "2026-09-30",
-   "prom": 67.29,
-   "prom_date": "2026-09-30",
-   "prom_prev": 67.29,
-   "prom_yr": 67.29,
-   "qv": 3,
-   "rg": 25.9,
-   "roe": 50.87,
-   "sector": "Energy"
   },
   "CHOLAFIN": {
    "at": "2026-12-08",
@@ -2562,10 +2545,10 @@
    "sector": "Industrials"
   },
   "DELTACORP": {
-   "at": "2026-11-17",
+   "at": "2026-12-12",
    "de": 0.04,
    "de_src": "yahoo",
-   "eps": -10.77,
+   "eps": -10.35,
    "industry": "Resorts & Casinos",
    "pledge": 0.0,
    "pledge_date": "2026-09-30",
@@ -2800,13 +2783,13 @@
    "sector": "Consumer Cyclical"
   },
   "EIMCOELECO": {
-   "at": "2026-11-12",
+   "at": "2026-12-12",
    "de": 0.01,
    "de_src": "yahoo",
    "eg": 46.3,
-   "eps": 72.97,
+   "eps": 71.48,
    "industry": "Farm & Heavy Construction Machinery",
-   "pe": 36.0,
+   "pe": 40.01,
    "pledge": 0.0,
    "pledge_date": "2026-09-30",
    "prom": 48.96,
@@ -2836,7 +2819,7 @@
    "sector": "Industrials"
   },
   "ELITECON": {
-   "at": "2026-12-11",
+   "at": "2026-12-12",
    "de": 0.81,
    "de_date": "2026-03-31",
    "de_src": "yahoo-annual",
@@ -2932,6 +2915,25 @@
    "pledge": null,
    "pledge_note": "NSE par pledge record nahi",
    "qv": 3
+  },
+  "ENRIN": {
+   "at": "2026-12-12",
+   "de": 0.05,
+   "de_src": "yahoo",
+   "eg": 81.5,
+   "eps": 49.83,
+   "industry": "Electrical Equipment & Parts",
+   "pe": 68.41,
+   "pledge": null,
+   "pledge_note": "NSE par pledge record nahi",
+   "prom": 75.0,
+   "prom_date": "2026-09-30",
+   "prom_prev": 75.0,
+   "prom_yr": 75.0,
+   "qv": 3,
+   "rg": 30.5,
+   "roe": 34.4,
+   "sector": "Industrials"
   },
   "ENTERO": {
    "at": "2026-11-26",
@@ -3347,13 +3349,13 @@
    "sector": "Industrials"
   },
   "GABRIEL": {
-   "at": "2026-12-01",
+   "at": "2026-12-12",
    "de": 0.59,
    "de_src": "yahoo",
    "eg": 41.4,
    "eps": 21.28,
    "industry": "Auto Parts",
-   "pe": 70.44,
+   "pe": 68.84,
    "pledge": 0.0,
    "pledge_date": "2026-09-30",
    "prom": 66.29,
@@ -3479,13 +3481,13 @@
    "sector": "Financial Services"
   },
   "GESHIP": {
-   "at": "2026-11-26",
+   "at": "2026-12-12",
    "de": 0.04,
    "de_src": "yahoo",
    "eg": 118.8,
-   "eps": 310.2,
+   "eps": 298.23,
    "industry": "Marine Shipping",
-   "pe": 4.94,
+   "pe": 5.32,
    "pledge": 0.0,
    "pledge_date": "2026-09-30",
    "prom": 30.91,
@@ -3549,13 +3551,13 @@
    "sector": "Healthcare"
   },
   "GLAND": {
-   "at": "2026-11-25",
+   "at": "2026-12-12",
    "de": 0.02,
    "de_src": "yahoo",
    "eg": 58.0,
-   "eps": 74.95,
+   "eps": 76.39,
    "industry": "Drug Manufacturers - Specialty & Generic",
-   "pe": 44.68,
+   "pe": 43.57,
    "pledge": null,
    "pledge_note": "NSE par pledge record nahi",
    "prom": 45.75,
@@ -3686,6 +3688,25 @@
    "rg": 16.2,
    "roe": 10.36,
    "sector": "Industrials"
+  },
+  "GODREJPROP": {
+   "at": "2026-12-12",
+   "de": 1.02,
+   "de_src": "yahoo",
+   "eg": -61.9,
+   "eps": 44.8,
+   "industry": "Real Estate - Development",
+   "pe": 41.3,
+   "pledge": 0.0,
+   "pledge_date": "2026-09-30",
+   "prom": 51.66,
+   "prom_date": "2026-09-30",
+   "prom_prev": 51.66,
+   "prom_yr": 47.05,
+   "qv": 3,
+   "rg": 161.4,
+   "roe": 7.0,
+   "sector": "Real Estate"
   },
   "GOKEX": {
    "at": "2026-11-27",
@@ -3827,6 +3848,25 @@
    "pledge_note": "NSE par pledge record nahi",
    "qv": 3
   },
+  "GUJENERGY": {
+   "at": "2026-12-12",
+   "de": 0.18,
+   "de_src": "yahoo",
+   "eg": 30.4,
+   "eps": 23.61,
+   "industry": "Utilities - Regulated Gas",
+   "pe": 9.95,
+   "pledge": null,
+   "pledge_note": "NSE par pledge record nahi",
+   "prom": 38.94,
+   "prom_date": "2026-09-30",
+   "prom_prev": 38.94,
+   "prom_yr": 60.89,
+   "qv": 3,
+   "rg": 154.5,
+   "roe": 15.85,
+   "sector": "Utilities"
+  },
   "GULFOILLUB": {
    "at": "2026-12-08",
    "de": 0.51,
@@ -3845,26 +3885,6 @@
    "rg": 45.7,
    "roe": 23.6,
    "sector": "Basic Materials"
-  },
-  "GVPIL": {
-   "at": "2026-11-11",
-   "de": 0.03,
-   "de_src": "yahoo",
-   "eg": 54.8,
-   "eps": 50.92,
-   "industry": "Engineering & Construction",
-   "pe": 12.46,
-   "pledge": 0.0,
-   "pledge_date": "2026-09-30",
-   "prom": 68.58,
-   "prom_date": "2026-09-30",
-   "prom_prev": 68.58,
-   "prom_yr": 68.58,
-   "qv": 3,
-   "rg": 7.6,
-   "roe": 43.36,
-   "roe_src": "annual",
-   "sector": "Industrials"
   },
   "GVT&D": {
    "at": "2026-12-11",
@@ -3904,25 +3924,6 @@
    "roe": 23.64,
    "sector": "Industrials"
   },
-  "HATHWAY": {
-   "at": "2026-11-11",
-   "de": 0.0,
-   "de_src": "yahoo",
-   "eg": -42.2,
-   "eps": 0.38,
-   "industry": "Entertainment",
-   "pe": 25.05,
-   "pledge": 0.0,
-   "pledge_date": "2026-09-30",
-   "prom": 75.0,
-   "prom_date": "2026-09-30",
-   "prom_prev": 75.0,
-   "prom_yr": 75.0,
-   "qv": 3,
-   "rg": 5.7,
-   "roe": 1.51,
-   "sector": "Communication Services"
-  },
   "HAVELLS": {
    "at": "2026-11-27",
    "de": 0.02,
@@ -3961,25 +3962,6 @@
    "roe": 26.19,
    "sector": "Industrials"
   },
-  "HCC": {
-   "at": "2026-11-11",
-   "de": 0.44,
-   "de_src": "yahoo",
-   "eg": -65.4,
-   "eps": 0.72,
-   "industry": "Engineering & Construction",
-   "pe": 26.33,
-   "pledge": 82.43,
-   "pledge_date": "2026-09-30",
-   "prom": 16.17,
-   "prom_date": "2026-09-30",
-   "prom_prev": 16.17,
-   "prom_yr": 16.71,
-   "qv": 3,
-   "rg": -6.7,
-   "roe": 8.63,
-   "sector": "Industrials"
-  },
   "HCLTECH": {
    "at": "2026-12-07",
    "de": 0.08,
@@ -4013,14 +3995,16 @@
    "qv": 3
   },
   "HDFCBANK": {
-   "at": "2026-12-02",
+   "at": "2026-12-12",
    "de": 0.81,
    "de_date": "2026-03-31",
    "de_src": "yahoo-annual",
-   "err": [
-    "shp",
-    "pledge"
-   ],
+   "pledge": 0.0,
+   "pledge_date": "2026-09-30",
+   "prom": 0.0,
+   "prom_date": "2026-09-30",
+   "prom_prev": 0.0,
+   "prom_yr": 0.0,
    "qv": 3
   },
   "HDFCLIFE": {
@@ -4150,13 +4134,13 @@
    "sector": "Technology"
   },
   "HIKAL": {
-   "at": "2026-11-30",
+   "at": "2026-12-12",
    "de": 0.54,
    "de_src": "yahoo",
-   "eps": -0.4,
+   "eps": -0.41,
    "industry": "Drug Manufacturers - Specialty & Generic",
    "pledge": 0.0,
-   "pledge_date": "2026-06-30",
+   "pledge_date": "2026-09-30",
    "prom": 68.85,
    "prom_date": "2026-09-30",
    "prom_prev": 68.85,
@@ -4392,13 +4376,13 @@
    "qv": 3
   },
   "ICICIGI": {
-   "at": "2026-12-04",
+   "at": "2026-12-12",
    "de": 0.0,
    "de_src": "yahoo",
    "eg": 15.3,
-   "eps": 50.91,
+   "eps": 50.61,
    "industry": "Insurance - Diversified",
-   "pe": 33.12,
+   "pe": 33.2,
    "pledge": null,
    "pledge_note": "NSE par pledge record nahi",
    "prom": 51.28,
@@ -4409,19 +4393,6 @@
    "rg": 18.9,
    "roe": 13.63,
    "sector": "Financial Services"
-  },
-  "IDEA": {
-   "at": "2026-11-11",
-   "err": [
-    "de"
-   ],
-   "pledge": 0.0,
-   "pledge_date": "2026-09-30",
-   "prom": 25.64,
-   "prom_date": "2026-09-30",
-   "prom_prev": 25.64,
-   "prom_yr": 25.57,
-   "qv": 3
   },
   "IDEAFORGE": {
    "at": "2026-12-04",
@@ -4636,25 +4607,6 @@
    "roe_src": "annual",
    "sector": "Industrials"
   },
-  "INDSWFTLAB": {
-   "at": "2026-11-11",
-   "de": 0.01,
-   "de_src": "yahoo",
-   "eg": 308.3,
-   "eps": 9.64,
-   "industry": "Drug Manufacturers - Specialty & Generic",
-   "pe": 37.68,
-   "pledge": 0.0,
-   "pledge_date": "2026-09-30",
-   "prom": 42.93,
-   "prom_date": "2026-09-30",
-   "prom_prev": 42.93,
-   "prom_yr": 43.06,
-   "qv": 3,
-   "rg": 57.5,
-   "roe": 6.13,
-   "sector": "Healthcare"
-  },
   "INDUSINDBK": {
    "at": "2026-12-07",
    "de": 0.65,
@@ -4686,25 +4638,6 @@
    "rg": 4.0,
    "roe": 18.83,
    "sector": "Communication Services"
-  },
-  "INFOBEAN": {
-   "at": "2026-11-11",
-   "de": 0.03,
-   "de_src": "yahoo",
-   "eg": 16.5,
-   "eps": 9.13,
-   "industry": "Software - Application",
-   "pe": 18.52,
-   "pledge": null,
-   "pledge_note": "NSE par pledge record nahi",
-   "prom": 72.17,
-   "prom_date": "2026-09-30",
-   "prom_prev": 72.82,
-   "prom_yr": 74.4,
-   "qv": 3,
-   "rg": 30.1,
-   "roe": 21.58,
-   "sector": "Technology"
   },
   "INFY": {
    "at": "2026-12-08",
@@ -4835,25 +4768,6 @@
    "rg": -8.1,
    "roe": -2.74,
    "sector": "Industrials"
-  },
-  "IPCALAB": {
-   "at": "2026-11-11",
-   "de": 0.07,
-   "de_src": "yahoo",
-   "eg": 23.8,
-   "eps": 55.28,
-   "industry": "Drug Manufacturers - Specialty & Generic",
-   "pe": 35.07,
-   "pledge": 0.0,
-   "pledge_date": "2026-09-30",
-   "prom": 44.72,
-   "prom_date": "2026-09-30",
-   "prom_prev": 44.72,
-   "prom_yr": 44.72,
-   "qv": 3,
-   "rg": 13.8,
-   "roe": 15.59,
-   "sector": "Healthcare"
   },
   "IRCON": {
    "at": "2026-11-19",
@@ -5017,25 +4931,6 @@
    "rg": 5.6,
    "roe": 8.09,
    "sector": "Communication Services"
-  },
-  "JAIBALAJI": {
-   "at": "2026-11-11",
-   "de": 0.21,
-   "de_src": "yahoo",
-   "eg": 193.1,
-   "eps": 2.14,
-   "industry": "Steel",
-   "pe": 31.54,
-   "pledge": 31.09,
-   "pledge_date": "2026-09-30",
-   "prom": 64.84,
-   "prom_date": "2026-09-30",
-   "prom_prev": 64.84,
-   "prom_yr": 64.84,
-   "qv": 3,
-   "rg": 22.1,
-   "roe": 8.42,
-   "sector": "Basic Materials"
   },
   "JAMNAAUTO": {
    "at": "2026-12-04",
@@ -5272,13 +5167,13 @@
    "sector": "Industrials"
   },
   "JSWSTEEL": {
-   "at": "2026-12-04",
+   "at": "2026-12-12",
    "de": 0.62,
    "de_src": "yahoo",
    "eg": 225.2,
-   "eps": 116.3,
+   "eps": 116.85,
    "industry": "Steel",
-   "pe": 11.21,
+   "pe": 11.19,
    "pledge": 12.21,
    "pledge_date": "2026-09-30",
    "prom": 44.3,
@@ -5289,6 +5184,25 @@
    "rg": 20.7,
    "roe": 31.93,
    "sector": "Basic Materials"
+  },
+  "JUBLPHARMA": {
+   "at": "2026-12-12",
+   "de": 0.6,
+   "de_src": "yahoo",
+   "eg": -74.1,
+   "eps": 17.65,
+   "industry": "Drug Manufacturers - Specialty & Generic",
+   "pe": 63.46,
+   "pledge": 6.51,
+   "pledge_date": "2026-09-30",
+   "prom": 47.68,
+   "prom_date": "2026-09-30",
+   "prom_prev": 47.68,
+   "prom_yr": 47.68,
+   "qv": 3,
+   "rg": 20.5,
+   "roe": 3.82,
+   "sector": "Healthcare"
   },
   "JWL": {
    "at": "2026-12-07",
@@ -5308,6 +5222,25 @@
    "rg": -1.7,
    "roe": 5.28,
    "sector": "Industrials"
+  },
+  "JYOTHYLAB": {
+   "at": "2026-12-12",
+   "de": 0.04,
+   "de_src": "yahoo",
+   "eg": -87.9,
+   "eps": 5.64,
+   "industry": "Household & Personal Products",
+   "pe": 35.83,
+   "pledge": 0.0,
+   "pledge_date": "2026-09-30",
+   "prom": 62.89,
+   "prom_date": "2026-09-30",
+   "prom_prev": 62.89,
+   "prom_yr": 62.89,
+   "qv": 3,
+   "rg": 3.3,
+   "roe": 14.0,
+   "sector": "Consumer Defensive"
   },
   "JYOTICNC": {
    "at": "2026-12-07",
@@ -5954,13 +5887,13 @@
    "sector": "Consumer Cyclical"
   },
   "LENSKART": {
-   "at": "2026-11-19",
+   "at": "2026-12-12",
    "de": 0.37,
    "de_src": "yahoo",
    "eg": 113.1,
    "eps": 4.51,
    "industry": "Medical Instruments & Supplies",
-   "pe": 164.45,
+   "pe": 158.33,
    "pledge": null,
    "pledge_note": "NSE par pledge record nahi",
    "prom": 17.52,
@@ -6505,23 +6438,6 @@
    "roe": 15.23,
    "sector": "Healthcare"
   },
-  "MEESHO": {
-   "at": "2026-11-11",
-   "de": 0.01,
-   "de_src": "yahoo",
-   "eps": -2.04,
-   "industry": "Internet Retail",
-   "pledge": null,
-   "pledge_note": "NSE par pledge record nahi",
-   "prom": 16.34,
-   "prom_date": "2026-09-30",
-   "prom_prev": 16.41,
-   "prom_yr": 16.76,
-   "qv": 3,
-   "rg": 34.4,
-   "roe": -36.48,
-   "sector": "Consumer Cyclical"
-  },
   "METROPOLIS": {
    "at": "2026-11-18",
    "de": 0.16,
@@ -6717,24 +6633,6 @@
    "roe": 16.1,
    "roe_src": "annual",
    "sector": "Healthcare"
-  },
-  "MONEYVIEW": {
-   "at": "2026-11-11",
-   "de": 2.28,
-   "de_src": "yahoo",
-   "eg": 160.5,
-   "eps": 2.9,
-   "industry": "Software - Application",
-   "pe": 18.28,
-   "pledge": null,
-   "pledge_note": "NSE par pledge record nahi",
-   "prom": 19.31,
-   "prom_date": "2026-09-30",
-   "qv": 3,
-   "rg": 51.5,
-   "roe": 10.91,
-   "roe_src": "annual",
-   "sector": "Technology"
   },
   "MONQ50": {
    "at": "2026-11-16",
@@ -7020,13 +6918,13 @@
    "sector": "Healthcare"
   },
   "NHPC": {
-   "at": "2026-11-26",
+   "at": "2026-12-12",
    "de": 1.18,
    "de_src": "yahoo",
    "eg": 51.0,
-   "eps": 4.3,
+   "eps": 4.35,
    "industry": "Utilities - Renewable",
-   "pe": 17.65,
+   "pe": 17.71,
    "pledge": 0.0,
    "pledge_date": "2026-09-30",
    "prom": 61.39,
@@ -7180,6 +7078,25 @@
    "rg": -6.1,
    "roe": 14.69,
    "sector": "Real Estate"
+  },
+  "ONEPOINT": {
+   "at": "2026-12-12",
+   "de": 0.55,
+   "de_src": "yahoo",
+   "eg": 89.2,
+   "eps": 2.03,
+   "industry": "Specialty Business Services",
+   "pe": 45.07,
+   "pledge": 39.44,
+   "pledge_date": "2026-09-30",
+   "prom": 52.28,
+   "prom_date": "2026-11-07",
+   "prom_prev": 52.31,
+   "prom_yr": 52.29,
+   "qv": 3,
+   "rg": 146.9,
+   "roe": 11.81,
+   "sector": "Industrials"
   },
   "ONESOURCE": {
    "at": "2026-12-01",
@@ -7367,13 +7284,13 @@
    "sector": "Consumer Cyclical"
   },
   "PATANJALI": {
-   "at": "2026-11-30",
+   "at": "2026-12-12",
    "de": 0.22,
    "de_src": "yahoo",
    "eg": -18.7,
-   "eps": 17.0,
+   "eps": 20.36,
    "industry": "Packaged Foods",
-   "pe": 23.15,
+   "pe": 16.38,
    "pledge": 0.0,
    "pledge_date": "2026-09-30",
    "prom": 68.25,
@@ -7536,6 +7453,25 @@
    "roe": 18.65,
    "sector": "Financial Services"
   },
+  "PFOCUS": {
+   "at": "2026-12-12",
+   "de": 2.31,
+   "de_src": "yahoo",
+   "eg": 550.0,
+   "eps": 2.3,
+   "industry": "Entertainment",
+   "pe": 105.6,
+   "pledge": 0.0,
+   "pledge_date": "2026-09-30",
+   "prom": 60.55,
+   "prom_date": "2026-09-30",
+   "prom_prev": 60.73,
+   "prom_yr": 60.8,
+   "qv": 3,
+   "rg": 34.7,
+   "roe": 8.47,
+   "sector": "Communication Services"
+  },
   "PGHL": {
    "at": "2026-12-04",
    "de": 0.01,
@@ -7594,13 +7530,13 @@
    "sector": "Basic Materials"
   },
   "PIIND": {
-   "at": "2026-11-18",
+   "at": "2026-12-12",
    "de": 0.03,
    "de_src": "yahoo",
    "eg": -70.2,
    "eps": 57.87,
    "industry": "Agricultural Inputs",
-   "pe": 28.06,
+   "pe": 23.3,
    "pledge": 0.0,
    "pledge_date": "2026-09-30",
    "prom": 46.09,
@@ -7844,26 +7780,6 @@
    "roe": 25.93,
    "sector": "Basic Materials"
   },
-  "PROTEAN": {
-   "at": "2026-11-11",
-   "de": 0.08,
-   "de_src": "yahoo",
-   "eg": -75.6,
-   "eps": 20.26,
-   "industry": "Information Technology Services",
-   "pe": 35.52,
-   "pledge": null,
-   "pledge_note": "NSE par pledge record nahi",
-   "prom": 0.0,
-   "prom_date": "2026-09-30",
-   "prom_prev": 0.0,
-   "prom_yr": 0.0,
-   "qv": 3,
-   "rg": 19.0,
-   "roe": 9.34,
-   "roe_src": "annual",
-   "sector": "Technology"
-  },
   "PSUBANK": {
    "at": "2026-11-19",
    "err": [
@@ -7928,25 +7844,6 @@
    "rg": 16.8,
    "roe": 23.96,
    "sector": "Consumer Defensive"
-  },
-  "RATEGAIN": {
-   "at": "2026-11-11",
-   "de": 0.34,
-   "de_src": "yahoo",
-   "eg": 46.2,
-   "eps": 22.46,
-   "industry": "Software - Application",
-   "pe": 30.59,
-   "pledge": null,
-   "pledge_note": "NSE par pledge record nahi",
-   "prom": 48.86,
-   "prom_date": "2026-09-30",
-   "prom_prev": 48.78,
-   "prom_yr": 48.16,
-   "qv": 3,
-   "rg": 152.6,
-   "roe": 13.19,
-   "sector": "Technology"
   },
   "RATNAVEER": {
    "at": "2026-11-23",
@@ -8074,19 +7971,6 @@
    "roe": -10.76,
    "roe_src": "annual",
    "sector": "Industrials"
-  },
-  "RIIL": {
-   "at": "2026-11-11",
-   "err": [
-    "de"
-   ],
-   "pledge": 0.0,
-   "pledge_date": "2026-09-30",
-   "prom": 45.43,
-   "prom_date": "2026-09-30",
-   "prom_prev": 45.43,
-   "prom_yr": 45.43,
-   "qv": 3
   },
   "RKFORGE": {
    "at": "2026-11-12",
@@ -8254,13 +8138,13 @@
    "sector": "Utilities"
   },
   "RUBICON": {
-   "at": "2026-11-26",
+   "at": "2026-12-12",
    "de": 0.35,
    "de_src": "yahoo",
    "eg": 55.9,
-   "eps": 20.0,
+   "eps": 19.31,
    "industry": "Drug Manufacturers - General",
-   "pe": 92.58,
+   "pe": 102.64,
    "pledge": null,
    "pledge_note": "NSE par pledge record nahi",
    "prom": 51.25,
@@ -8386,25 +8270,6 @@
    "roe": 5.33,
    "sector": "Consumer Cyclical"
   },
-  "SANDUMA": {
-   "at": "2026-11-11",
-   "de": 0.24,
-   "de_src": "yahoo",
-   "eg": 87.7,
-   "eps": 17.26,
-   "industry": "Steel",
-   "pe": 10.42,
-   "pledge": null,
-   "pledge_note": "NSE par pledge record nahi",
-   "prom": 74.22,
-   "prom_date": "2026-09-30",
-   "prom_prev": 74.22,
-   "prom_yr": 74.22,
-   "qv": 3,
-   "rg": 22.2,
-   "roe": 25.3,
-   "sector": "Basic Materials"
-  },
   "SANSERA": {
    "at": "2026-11-27",
    "de": 0.19,
@@ -8502,7 +8367,7 @@
    "sector": "Industrials"
   },
   "SBILIFE": {
-   "at": "2026-11-30",
+   "at": "2026-12-12",
    "err": [
     "de"
    ],
@@ -8664,23 +8529,6 @@
    "roe": 25.41,
    "sector": "Basic Materials"
   },
-  "SHALPAINTS": {
-   "at": "2026-11-11",
-   "de": 0.81,
-   "de_src": "yahoo",
-   "eps": -10.49,
-   "industry": "Specialty Chemicals",
-   "pledge": 70.51,
-   "pledge_date": "2026-09-30",
-   "prom": 74.96,
-   "prom_date": "2026-09-30",
-   "prom_prev": 74.96,
-   "prom_yr": 74.96,
-   "qv": 3,
-   "rg": -13.6,
-   "roe": -36.29,
-   "sector": "Basic Materials"
-  },
   "SHANKESH": {
    "at": "2026-11-30",
    "de": 0.12,
@@ -8804,13 +8652,13 @@
    "sector": "Basic Materials"
   },
   "SHRINGARMS": {
-   "at": "2026-11-18",
+   "at": "2026-12-12",
    "de": 0.31,
    "de_src": "yahoo",
    "eg": 36.8,
    "eps": 14.28,
    "industry": "Luxury Goods",
-   "pe": 18.87,
+   "pe": 19.11,
    "pledge": null,
    "pledge_note": "NSE par pledge record nahi",
    "prom": 74.8,
@@ -8975,25 +8823,6 @@
    "roe": 6.25,
    "sector": "Industrials"
   },
-  "SKIPPER": {
-   "at": "2026-11-11",
-   "de": 0.39,
-   "de_src": "yahoo",
-   "eg": 48.5,
-   "eps": 21.49,
-   "industry": "Engineering & Construction",
-   "pe": 24.8,
-   "pledge": null,
-   "pledge_note": "NSE par pledge record nahi",
-   "prom": 61.48,
-   "prom_date": "2026-09-30",
-   "prom_prev": 61.48,
-   "prom_yr": 66.48,
-   "qv": 3,
-   "rg": 9.7,
-   "roe": 15.25,
-   "sector": "Industrials"
-  },
   "SKYGOLD": {
    "at": "2026-12-07",
    "de": 0.68,
@@ -9059,25 +8888,6 @@
    "rg": 39.2,
    "roe": 10.49,
    "sector": "Real Estate"
-  },
-  "SMCGLOBAL": {
-   "at": "2026-11-11",
-   "de": 1.7,
-   "de_src": "yahoo",
-   "eg": 35.0,
-   "eps": 5.55,
-   "industry": "Capital Markets",
-   "pe": 17.52,
-   "pledge": 8.39,
-   "pledge_date": "2026-09-30",
-   "prom": 66.61,
-   "prom_date": "2026-09-30",
-   "prom_prev": 66.71,
-   "prom_yr": 67.65,
-   "qv": 3,
-   "rg": 22.2,
-   "roe": 8.95,
-   "sector": "Financial Services"
   },
   "SMLMAH": {
    "at": "2026-11-17",
@@ -9466,6 +9276,23 @@
    "roe": 11.72,
    "sector": "Technology"
   },
+  "SUDARSHAN": {
+   "at": "2026-12-12",
+   "de": 2.0,
+   "de_src": "yahoo",
+   "eg": 93.8,
+   "eps": 1.19,
+   "industry": "Chemicals",
+   "pe": 24.37,
+   "pledge": null,
+   "pledge_note": "NSE par pledge record nahi",
+   "prom": 57.81,
+   "prom_date": "2026-10-26",
+   "qv": 3,
+   "rg": 28.5,
+   "roe": 17.21,
+   "sector": "Basic Materials"
+  },
   "SUDEEPPHRM": {
    "at": "2026-12-04",
    "de": 0.19,
@@ -9595,6 +9422,23 @@
    "rg": 20.7,
    "roe": 13.15,
    "roe_src": "annual",
+   "sector": "Healthcare"
+  },
+  "SUVEN": {
+   "at": "2026-12-12",
+   "de": 0.04,
+   "de_src": "yahoo",
+   "eps": -7.54,
+   "industry": "Drug Manufacturers - Specialty & Generic",
+   "pledge": 0.0,
+   "pledge_date": "2026-09-30",
+   "prom": 65.47,
+   "prom_date": "2026-09-30",
+   "prom_prev": 65.47,
+   "prom_yr": 70.15,
+   "qv": 3,
+   "rg": 30.4,
+   "roe": -103.98,
    "sector": "Healthcare"
   },
   "SWANCORP": {
@@ -10021,25 +9865,6 @@
    "roe": 7.24,
    "sector": "Consumer Cyclical"
   },
-  "THERMAX": {
-   "at": "2026-11-11",
-   "de": 0.53,
-   "de_src": "yahoo",
-   "eg": -4.3,
-   "eps": 52.2,
-   "industry": "Conglomerates",
-   "pe": 52.21,
-   "pledge": 0.0,
-   "pledge_date": "2026-09-30",
-   "prom": 61.98,
-   "prom_date": "2026-09-30",
-   "prom_prev": 61.98,
-   "prom_yr": 61.98,
-   "qv": 3,
-   "rg": 11.4,
-   "roe": 11.05,
-   "sector": "Industrials"
-  },
   "THOMASCOOK": {
    "at": "2026-11-24",
    "de": 0.22,
@@ -10221,17 +10046,19 @@
    "sector": "Consumer Cyclical"
   },
   "TRENT": {
-   "at": "2026-12-02",
+   "at": "2026-12-12",
    "de": 0.29,
    "de_src": "yahoo",
    "eg": 23.1,
    "eps": 35.55,
-   "err": [
-    "shp",
-    "pledge"
-   ],
    "industry": "Apparel Retail",
-   "pe": 97.05,
+   "pe": 90.72,
+   "pledge": 0.0,
+   "pledge_date": "2026-09-30",
+   "prom": 37.01,
+   "prom_date": "2026-09-30",
+   "prom_prev": 37.01,
+   "prom_yr": 37.01,
    "qv": 3,
    "rg": 21.9,
    "roe": 27.06,
@@ -10542,7 +10369,7 @@
    "sector": "Consumer Defensive"
   },
   "VEDPOWER": {
-   "at": "2026-11-27",
+   "at": "2026-12-12",
    "de": 0.65,
    "de_src": "yahoo",
    "eps": -1.09,
@@ -10556,6 +10383,25 @@
    "rg": 34.5,
    "roe": 0.88,
    "sector": "Utilities"
+  },
+  "VEEGALAND": {
+   "at": "2026-12-12",
+   "de": 0.15,
+   "de_src": "yahoo",
+   "eg": 54.9,
+   "eps": 10.48,
+   "industry": "Real Estate - Diversified",
+   "pe": 14.24,
+   "pledge": null,
+   "pledge_note": "NSE par pledge record nahi",
+   "prom": 66.5,
+   "prom_date": "2026-09-30",
+   "prom_prev": 63.69,
+   "qv": 3,
+   "rg": 28.7,
+   "roe": 9.97,
+   "roe_src": "annual",
+   "sector": "Real Estate"
   },
   "VGUARD": {
    "at": "2026-11-19",
@@ -10651,25 +10497,6 @@
    "rg": 23.9,
    "roe": 26.75,
    "sector": "Technology"
-  },
-  "WELENT": {
-   "at": "2026-11-11",
-   "de": 0.59,
-   "de_src": "yahoo",
-   "eg": 218.1,
-   "eps": 39.24,
-   "industry": "Engineering & Construction",
-   "pe": 17.82,
-   "pledge": 0.0,
-   "pledge_date": "2026-09-30",
-   "prom": 56.13,
-   "prom_date": "2026-09-30",
-   "prom_prev": 56.13,
-   "prom_yr": 55.48,
-   "qv": 3,
-   "rg": 32.0,
-   "roe": 18.18,
-   "sector": "Industrials"
   },
   "WELSPUNLIV": {
    "at": "2026-12-08",
@@ -10859,23 +10686,22 @@
    "sector": "Healthcare"
   },
   "ZAGGLE": {
-   "at": "2026-11-11",
-   "de": 0.04,
+   "at": "2026-12-12",
+   "de": 0.02,
    "de_src": "yahoo",
-   "eg": -33.0,
-   "eps": 9.67,
+   "eg": -30.0,
+   "eps": 8.66,
    "industry": "Software - Infrastructure",
-   "pe": 17.69,
-   "pledge": 1.61,
-   "pledge_date": "2026-09-30",
+   "pe": 19.1,
+   "pledge": null,
+   "pledge_note": "NSE par pledge record nahi",
    "prom": 44.3,
    "prom_date": "2026-09-30",
    "prom_prev": 44.3,
    "prom_yr": 44.2,
    "qv": 3,
-   "rg": 27.5,
-   "roe": 9.83,
-   "roe_src": "annual",
+   "rg": 34.2,
+   "roe": 8.6,
    "sector": "Technology"
   },
   "ZENSARTECH": {
@@ -10970,15 +10796,15 @@
   }
  },
  "log": [
-  "candidates: 69",
+  "candidates: 57",
   "warmup fail: HTTP Error 403: Forbidden",
-  "status: {\"shp\": \"15/16\", \"pledge\": \"16/16\", \"de\": \"16/16\", \"cached\": 53}"
+  "status: {\"shp\": \"40/41\", \"pledge\": \"41/41\", \"de\": \"40/41\", \"cached\": 16}"
  ],
  "status": {
-  "cached": 53,
-  "de": "16/16",
-  "pledge": "16/16",
-  "shp": "15/16"
+  "cached": 16,
+  "de": "40/41",
+  "pledge": "41/41",
+  "shp": "40/41"
  },
- "updated": "2026-12-11 06:51 UTC"
+ "updated": "2026-12-12 06:50 UTC"
 }

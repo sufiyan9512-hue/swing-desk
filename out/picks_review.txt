@@ -1,8 +1,8 @@
-PICKS REVIEW (forward test) 2026-12-11
+PICKS REVIEW (forward test) 2026-12-12
 picks read: 7
 date       symbol          entry       sl   target  qty status          exit_date      exit why            R      pnl
 2026-10-13 COFORGE        1945.0   1850.0   2135.0    5 SKIPPED_GAPUP                                                
-2026-10-13 IPCALAB        1940.0   1855.0   2110.0    5 CLOSED          2026-11-06   1941.8 TIME       -0.04    -15.0
+2026-10-13 IPCALAB        1940.0   1855.0   2110.0    5 CLOSED          2026-11-09   1959.7 TIME       -0.12    -71.0
 2026-10-15 NEOGEN         2790.0   2610.0   3150.0    2 NO_TRIGGER                                                   
 2026-10-15 RAIN            253.0    236.0    287.0   29 NO_TRIGGER                                                   
 2026-10-16 HCLTECH        1381.0   1335.0   1473.0   10 SKIPPED_GAPUP                                                
@@ -10,6 +10,6 @@ date       symbol          entry       sl   target  qty status          exit_dat
 2026-10-29 SONACOMS        886.0    848.0    962.0   13 SKIPPED_GAPUP                                                
 
 Status counts: CLOSED=1, NO_TRIGGER=3, SKIPPED_GAPUP=3
-CLOSED trades: 1 | win rate 0% | avg R -0.04 | profit factor 0.00 | total pnl Rs -15
+CLOSED trades: 1 | win rate 0% | avg R -0.12 | profit factor 0.00 | total pnl Rs -71
 Sample size: 1 closed. Below ~30 trades the numbers mean very little; aim for 30-50 before judging.
 Assumptions: daily bars only; if stop and target both fall in one day, stop counts first; entry at max(open, trigger); skip if open >1.5% above trigger; GTT alive 4 trading days; time-stop after 5 days; cost 0.25%. Not financial advice.

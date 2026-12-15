@@ -1,66 +1,71 @@
-NEWS/EVENTS CHECK 2026-12-14 21:34 IST
+NEWS/EVENTS CHECK 2026-12-15 13:21 IST
 screen data date: 2026-12-11 | candidates: 44
 NSE event calendar FAIL: HTTP Error 403: Forbidden
 NSE event calendar (symbol-wise): OK for 59 symbols
 locked stocks added for announcements: PASHUPATI,AURUM,PIIND,PATANJALI,ELITECON,SUDARSHAN,VEEGALAND,ZAGGLE,VIJAYA,PFOCUS,SUVEN,EIMCOELECO,ASIANPAINT
 NSE announcements fetched for 57 of 57 symbols
-BSE announcements: 56 symbols checked, 12 naye (NSE me nahi the)
+BSE announcements: 56 symbols checked, 9 naye (NSE me nahi the)
 RSS ET Markets: OK, 50 items
-RSS Business Standard: OK, 35 items
+RSS Business Standard FAIL: not well-formed (invalid token): line 22, column 27
 RSS Moneycontrol: OK, 15 items
 RSS Moneycontrol: OK, 4 items
 RSS Mint: OK, 35 items
-Google News FAIL (AURUM): HTTP Error 429: Too Many Requests
-Google News: 63 of 64 symbols, 145 headlines
-PDF saar: 3 naye bane, 28 nahi bane, 0 pehle ke reuse (AI key: nahi)
-announcements.json: 29 symbols with announcements in last 3 days
-INDIGO       BREAKOUT   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-14 General Updates | InterGlobe Aviation shares edge lower as Microsoft Azure outage triggers mass IndiGo fligh | Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, A
+Google News FAIL (JYOTHYLAB): HTTP Error 429: Too Many Requests
+Google News: 63 of 64 symbols, 152 headlines
+PDF saar: 0 naye bane, 20 nahi bane, 3 pehle ke reuse (AI key: nahi)
+announcements.json: 23 symbols with announcements in last 3 days
+INDIGO       BREAKOUT   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-14 General Updates | InterGlobe Aviation shares edge lower as Microsoft Azure outage triggers mass IndiGo fligh
 SHADOWFAX    BREAKOUT   IN_NEWS                            |  |  | Omnitech Engineering, Shadowfax Technologies among top 5 stocks to rally up to 187% after 
-JUBLPHARMA   BREAKOUT   IN_NEWS                            |  |  | Jubilant Pharmova High Streak, Valuation and Sector View | Jubilant Pharmova 52 Week High Streak: Valuation View
-JKTYRE       BREAKOUT   IN_NEWS                            |  | 2026-12-14 Shareholders meeting | Stocks to buy today: Ashok Leyland, Kwality Wall's, Netweb Technologies, JK Tyre top picks | JK Tyre & Industries seeks shareholder approval for Dr. Arun Kumar Bajoria re-appointment
+CEATLTD      BREAKOUT   IN_NEWS                            |  | 2026-12-14 Loss of Share Certificates | CEAT CEATLTD Duplicate Share Certificate Filing Dec 2026
+ONEPOINT     BREAKOUT   IN_NEWS                            |  |  | Japan's Nikkei Stock Average falls back, led by AI and semiconductor stocks, at one point  | A costly decision that led to the Bills winning after trailing by 17 at one point
+JKTYRE       BREAKOUT   IN_NEWS                            |  | 2026-12-14 Shareholders meeting | JK Tyre Seeks Postal-Ballot Approval for Bajoria Reappointment
 BANCOINDIA   BREAKOUT   NEW_ANNOUNCEMENT                   |  | 2026-12-14 General | 
-APOLLOTYRE   BREAKOUT   IN_NEWS                            |  |  | Apollo Tyres among 4 stocks showing White Marubozu Pattern | Six Stocks To Buy Today, December 14: Apollo Tyres, Endurance Technologies, Eicher Motors,
-HDFCBANK     PREBREAK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-14 Change in Management | Top Nifty laggards of 2026: Infosys, HDFC Bank and 8 others that weighed on the index. See | HDFC Bank shares holds flat after early gains fade
-ICICIBANK    PREBREAK   IN_NEWS                            |  |  | ICICI Bank Share Price, ICICI Bank Stock Price, ICICI Bank Ltd. Stock Price, Share Price,  | ICICI Bank climbs Monday, outperforms market
-ENRIN        PREBREAK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-14 Updates | Siemens Energy India sets TDS rates for ₹12 per share FY26 dividend | Siemens Energy India (NSE:ENRIN): What Are the TDS Rules on Its Recommended FY26 Dividend?
-RUBICON      PREBREAK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-12 General Updates | Price Action: Rubicon Research gains 2% after receiving US FDA EIR; Tips Music jumps 8% po | Stocks to Watch Today: Rubicon Research, HDFC Life, Prestige Estates, Paras Healthcare, Co
-JYOTHYLAB    PREBREAK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-14 Product launch | Jyothy Labs WOZ Toilet Disinfectant Cleaner Launch 2026
-GEOJITFSL    PREBREAK   IN_NEWS                            |  |  | Buy Bharat Electronics; target of Rs 517: Geojit Financial Services | Buy Bharat Electronics; target of Rs 517: Geojit Financial Services
-ADANIPORTS   PULLBACK   IN_NEWS                            |  |  | SAM advises the committee of creditors of Karanja Terminal & Logistics Pvt. Ltd. on its co | Shardul Amarchand Mangaldas advises CoC as Adani Ports acquires Karanja Port for ₹682 cror
-APOLLO       PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-14 General Updates | Apollo Micro Systems Completes ₹2,265 Crore Preferential Issue; Shares Fall 1.65% | Apollo Micro Systems completes ₹2,265 crore preferential issue to fund Premier Explosives 
-POWERGRID    PULLBACK   IN_NEWS                            |  |  | Stock Picks Today: Hero MotoCorp, Paytm, Sun Pharma, Power Grid And More On Brokerages' Ra | Texas officials weigh shifting more power grid costs to data centers, large electrical use
-IDFCFIRSTB   PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-14 Appointment | IDFC First Bank appoints two non-executive independent directors | Good news for FD investors! Bank of Baroda, DCB Bank, IDFC FIRST Bank and other banks revi
-TRENT        PULLBACK   IN_NEWS                            |  |  | Stock Market Highlights: Sensex ends choppy post CAS, Nifty below 25,900; Trent, ITC drop  | Sun Pharma, Hindalco, Trent, ITC top gainers and losers on Nifty and Sensex on Monday
-NHPC         PULLBACK   IN_NEWS                            |  |  | ACME Solar commissions 25.59 MW BESS capacity for NHPC FDRE project | Adani, Greenko, NHPC & ReNew Bet on Odisha for PSPs; What Makes the State Attractive?
+HIKAL        BREAKOUT   IN_NEWS                            |  |  | Hikal Trader Analysis | StockIQ
+APOLLOTYRE   BREAKOUT   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-15 Updates | Apollo Tyres among 4 stocks showing White Marubozu Pattern | Apollo Tyres seeks shareholder nod for ₹10,000 million NCD private placement
+HDFCBANK     PREBREAK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-14 Change in Management | HDFC Bank, TCS, among 10 most attractive stocks to bet on, Motilal Oswal study shows. See  | Stocks to buy for short term: Bajaj Broking expert picks HDFC Bank, Tata Steel, LIC Housin
+ICICIBANK    PREBREAK   IN_NEWS                            |  | 2026-12-15 ESOP/ESOS/ESPS | ICICI Bank Limited (IBN) Stock Price and Data | ICICI Bank climbs Monday, outperforms market
+ENRIN        PREBREAK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-14 Updates | Siemens Energy India net profit surges 67.8% to ₹441 crore in Q3FY26 | Siemens Energy India sets TDS rates for ₹12 per share FY26 dividend
+SHAILY       PREBREAK   IN_NEWS                            |  |  | Shaily Engineering: How Could New Product Launches and Capacity Expansion Shape Its FY28 O
+JYOTHYLAB    PREBREAK   NEW_ANNOUNCEMENT                   |  | 2026-12-14 Product launch | 
+CDSL         PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-15 Updates | Central Depository Services (India) clarifies misinformation about CEO Nehal Vora
+ADANIPORTS   PULLBACK   IN_NEWS                            |  |  | Adani Ports, BEL among Motilal Oswal’s top 10 least attractive stocks. Do you own any? | Solar Industries - Adani Ports, BEL among Motilal Oswal’s top 10 least attractive stocks. 
+APOLLO       PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-14 General Updates | Apollo Micro Systems publishes Q1FY27 results, reports ₹251.3 crore revenue | Apollo Micro Systems seeks ₹3,322.23 crore via preferential issue
+POWERGRID    PULLBACK   IN_NEWS                            |  |  | Texas officials weigh shifting more power grid costs to data centers, large electrical use
+IDFCFIRSTB   PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-14 Appointment | IDFC FIRST Bank Publishes Business Responsibility and Sustainability Report for FY 2025-26 | IDFC First Bank gets 2 new Ind. Directors
+TRENT        PULLBACK   IN_NEWS                            |  | 2026-12-15 Copy of Newspaper Publication | Stock Market Highlights: Sensex ends choppy post CAS, Nifty below 25,900; Trent, ITC drop  | Sun Pharma, Hindalco, Trent, ITC top gainers and losers on Nifty and Sensex on Monday
+NHPC         PULLBACK   IN_NEWS                            |  |  | ACME Hybrid Urja Pvt Ltd commissions BESS component of NHPC FDRE Power Project | EquityBul | Tata Power vs NHPC Share: P/E, Dividend, Debt and Q2 FY27 Profit
+GODREJPROP   PULLBACK   IN_NEWS                            |  |  | Buy Godrej Properties; target of Rs 2508: ICICI Securities | Buy Godrej Properties; target of Rs 2508: ICICI Securities
 SBILIFE      PULLBACK   IN_NEWS                            |  | 2026-12-14 Analysts/Institutional Investor Meet/Con. Call Updates | SBI Life Insurance to join Goldman Sachs virtual corporate day on Dec 18 | SBI Life Insurance, Muthoot MCred join hands to offer life insurance products
-GESHIP       PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-14 General Updates | Great Eastern Shipping publishes post-buyback announcement for ₹735.6 Cr buyback | Great Eastern Shipping (NSE:GESHIP) Officially Concludes Share Buyback Program
-GABRIEL      PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-14 Disruption of Operations | Gabriel India reports fire at Sanand plant; no casualties, ops restored | Fire Hits Gabriel India's Sanand Facility; One Injured
-GUJENERGY    PULLBACK   IN_NEWS                            |  |  | R S Desai appointed Executive Director of Gujarat Energy
-ICICIGI      PULLBACK   NEW_ANNOUNCEMENT                   |  | 2026-12-12 General Updates | 
-DCBBANK      PULLBACK   IN_NEWS                            |  |  | From DCB Bank to Axis Bank, CEO tenures at 6 of 21 private banks up for renewal in 2027 | DCB Bank FD rates revised: Check latest interest rates for general and senior citizens
-PIIND        DIP        IN_NEWS                            |  | 2026-12-14 Analysts/Institutional Investor Meet/Con. Call Updates | PI Industries among 13 stocks that hit 52-week low and slipped up to 22% in a month | PI Industries share price target cut to among lowest on the street by Citi; Details here
-PIIND        DIP        IN_NEWS                            |  | 2026-12-14 Analysts/Institutional Investor Meet/Con. Call Updates | PI Industries among 13 stocks that hit 52-week low and slipped up to 22% in a month | PI Industries share price target cut to among lowest on the street by Citi; Details here
-PATANJALI    DIP        EVENT_7D NEW_ANNOUNCEMENT IN_NEWS  | 2026-12-16 Buyback | 2026-12-13 Trading Window | Patanjali Foods soars 8% on share buyback plan; board to meet on Dec 16 | Share buyback news boosts Patanjali Foods stock with 6% rally - Check board meeting date i
-PATANJALI    DIP        EVENT_7D NEW_ANNOUNCEMENT IN_NEWS  | 2026-12-16 Buyback | 2026-12-13 Trading Window | Patanjali Foods soars 8% on share buyback plan; board to meet on Dec 16 | Share buyback news boosts Patanjali Foods stock with 6% rally - Check board meeting date i
+GESHIP       PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-14 General Updates | Great Eastern Shipping publishes post-buyback announcement for ₹735.6 Cr buyback | Great Eastern Shipping expands Kamsarmax fleet to 12 with acquisition of Jag Apurva
+GABRIEL      PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-14 Disruption of Operations | Fire incident at Gabriel India’s Plant situated at Sanand, Gujarat | EquityBulls | Fire Hits Gabriel India's Sanand Facility; One Injured
+ICICIGI      PULLBACK   IN_NEWS                            |  | 2026-12-14 ESOP/ESOS/ESPS | ICICI Lombard Allots 23,495 Equity Shares Under Employee Schemes
+SOUTHBANK    PULLBACK   IN_NEWS                            |  |  | South Indian Bank appoints Sibi P M as Chief Risk Officer from Dec 30
+DELTACORP    PULLBACK   IN_NEWS                            |  |  | TSX:SDE – Spartan Delta Corp. Produces Oil and Gas in the Montney and Duvernay
+DCBBANK      PULLBACK   IN_NEWS                            |  |  | Fixed deposit rates up to 8.75%: SBI, BoB, DCB Bank and NBFCs revise rates | From DCB Bank to Axis Bank, CEO tenures at 6 of 21 private banks up for renewal in 2027
+PIIND        DIP        IN_NEWS                            |  | 2026-12-14 Analysts/Institutional Investor Meet/Con. Call Updates | PI Industries among 13 stocks that hit 52-week low and slipped up to 22% in a month | PI Industries' Axeev dependence turns into an earnings headache
+PIIND        DIP        IN_NEWS                            |  | 2026-12-14 Analysts/Institutional Investor Meet/Con. Call Updates | PI Industries among 13 stocks that hit 52-week low and slipped up to 22% in a month | PI Industries' Axeev dependence turns into an earnings headache
+PATANJALI    DIP        EVENT_7D NEW_ANNOUNCEMENT IN_NEWS  | 2026-12-16 Buyback | 2026-12-13 Trading Window | Patanjali Foods Buyback: A Sweet Deal or Stock Market Trap? | Patanjali Foods soars 8% on share buyback plan; board to meet on Dec 16
+PATANJALI    DIP        EVENT_7D NEW_ANNOUNCEMENT IN_NEWS  | 2026-12-16 Buyback | 2026-12-13 Trading Window | Patanjali Foods Buyback: A Sweet Deal or Stock Market Trap? | Patanjali Foods soars 8% on share buyback plan; board to meet on Dec 16
 ELITECON     DIP        IN_NEWS                            |  |  | Elitecon International Shares Hit Upper Circuit at Rs 3.23, Gain 4.87% on NSE
 SUDARSHAN    DIP        IN_NEWS                            |  |  | Sudarshan Pharma Share Price Analysis 2027: Q2, P/E and Risks
-VEEGALAND    DIP        NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-14 Press Release | Veegaland Developers unveils ₹175 crore housing project in Kozhikode | Veegaland Developers launches 88-apartment project in Kerala's Kozhikode with ₹175 crore G
-PFOCUS       DIP        NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-13 Cessation | Prime Focus shares rise 3% as Ranbir Kapoor's Ramayana producer approves 3:1 bonus issue.  | Prime Focus Reports BHL Status Change, Share Agreement Amendments
+VEEGALAND    DIP        NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-14 Press Release | Veegaland Developers Launches 88-Apartment Project 'Veegaland Sarovar' In Kozhikode | Veegaland Developers unveils ₹175 crore housing project in Kozhikode
+PFOCUS       DIP        NEW_ANNOUNCEMENT                   |  | 2026-12-13 Cessation | 
 ASIANPAINT   DIP        IN_NEWS                            |  |  | BPCL, HPCL, ONGC to Asian Paints: Crude oil price below $90; impact on Indian stocks, sect | Asian Paints explores shared journeys through new home makeover series
-Symbols with no flags: 26. Top market headlines:
+PASHUPATI    LOCKED     IN_NEWS                            |  |  | Pashupati Cotspin shareholders approve 3:2 bonus issue via postal ballot
+Symbols with no flags: 21. Top market headlines:
+  [ET Markets] India-US trade deal winners? 6 sectors, 50 listed companies that could become big beneficiaries
+  [ET Markets] HDFC Bank, TCS, among 10 most attractive stocks to bet on, Motilal Oswal study shows. See full list
+  [ET Markets] Adani Ports, BEL among Motilal Oswal’s top 10 least attractive stocks. Do you own any?
+  [ET Markets] Nifty 50 beaters! These 5 large-cap stocks have stayed ahead across 1, 3 and 6 months. Are they in your portfo
+  [ET Markets] Looking to buy? These 5 JM Financial stock picks may deserve a spot in your portfolio
+  [ET Markets] iValue to TAC Infosec: 7 cybersecurity stocks to track in 2027 as AI threats fuel up to 58% rally
+  [ET Markets] Central Bank of India among 3 stocks close crossing below VWAP
+  [ET Markets] Tata Communications among 4 stocks showing RSI trending up
+  [ET Markets] Negative Breakout: These 7 stocks closed below their 200-DMAs
+  [ET Markets] Stock Market Live Updates: Sensex trades flat, Nifty above 25,900; auto stocks gain
   [ET Markets] Extending equity market hours not a priority for Sebi, focus on improving liquidity:Sources
   [ET Markets] PI Industries among 13 stocks that hit 52-week low and slipped up to 22% in a month
   [ET Markets] Bharat Forge, Eternal among the latest stock holdings of Government of Singapore. Check the full list
   [ET Markets] Gold outlook 2027: Can the yellow metal bounce back after a disappointing 2026?
   [ET Markets] Sebi to drop additional disclosure rules for foreign investors next week: Report
-  [ET Markets] 12 IPOs to track this week. Check price bands, issue sizes before subscription
-  [ET Markets] OYO IPO Day 2 Live Updates: OYO IPO gets subscribed over 80% on day 2; retail quota fully booked. Should you a
-  [ET Markets] JSW Energy among 5 stocks closing above VWAP
-  [ET Markets] Apollo Tyres among 4 stocks showing White Marubozu Pattern
-  [ET Markets] TVS Motor Company among 3 stocks showing RSI Trending Up
-  [ET Markets] India rate swaps signal traders see end to RBI’s hiking cycle
-  [ET Markets] Positive Breakout: These 5 stocks closed above their 200-DMAs
-  [ET Markets] Stock Market Highlights: Sensex ends choppy post CAS, Nifty below 25,900; Trent, ITC drop 2% each
-  [ET Markets] Adani Power, HAL, Vedanta among 10 best all-round wealth creators in 5 years, up to 99% CAGR
-  [ET Markets] Market Outlook: Can Nifty bulls reclaim 26,300 this week?
 Note: flags come from public feeds and can be incomplete. Verify before acting. Not financial advice.

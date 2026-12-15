@@ -1,4 +1,4 @@
-GAP CHECK 2026-12-15 01:34 IST (screen data date from screen_latest.csv)
+GAP CHECK 2026-12-16 05:23 IST (screen data date from screen_latest.csv)
 screen data date: 2026-12-11 | candidates: 44
 setup      symbol         status          trigger      open     gap%     ltp      vwap  note
 PREBREAK   ACE            NO_DATA         1369.37                                       no candles yet API: From datetime can't be greater than current datetime

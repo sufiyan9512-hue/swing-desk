@@ -3316,13 +3316,13 @@
    "sector": "Industrials"
   },
   "FSL": {
-   "at": "2026-11-27",
+   "at": "2026-12-16",
    "de": 0.6,
    "de_src": "yahoo",
    "eg": 30.3,
    "eps": 10.28,
    "industry": "Information Technology Services",
-   "pe": 27.67,
+   "pe": 29.14,
    "pledge": 0.0,
    "pledge_date": "2026-09-30",
    "prom": 53.66,
@@ -7805,6 +7805,26 @@
    "roe": 23.96,
    "sector": "Consumer Defensive"
   },
+  "RAIN": {
+   "at": "2026-12-16",
+   "de": 1.3,
+   "de_src": "yahoo",
+   "eg": 98.7,
+   "eps": 19.08,
+   "industry": "Specialty Chemicals",
+   "pe": 7.57,
+   "pledge": 0.0,
+   "pledge_date": "2026-09-30",
+   "prom": 41.35,
+   "prom_date": "2026-09-30",
+   "prom_prev": 41.35,
+   "prom_yr": 41.19,
+   "qv": 3,
+   "rg": 22.6,
+   "roe": 0.57,
+   "roe_src": "annual",
+   "sector": "Basic Materials"
+  },
   "RATNAVEER": {
    "at": "2026-11-23",
    "de": 0.24,
@@ -8378,6 +8398,25 @@
    "pledge": null,
    "pledge_note": "NSE par pledge record nahi",
    "qv": 3
+  },
+  "SCI": {
+   "at": "2026-12-16",
+   "de": 0.24,
+   "de_src": "yahoo",
+   "eg": 205.4,
+   "eps": 43.08,
+   "industry": "Marine Shipping",
+   "pe": 5.12,
+   "pledge": 0.0,
+   "pledge_date": "2026-09-30",
+   "prom": 63.75,
+   "prom_date": "2026-09-30",
+   "prom_prev": 63.75,
+   "prom_yr": 63.75,
+   "qv": 3,
+   "rg": 71.1,
+   "roe": 21.31,
+   "sector": "Industrials"
   },
   "SEDEMAC": {
    "at": "2026-12-08",
@@ -10678,15 +10717,15 @@
   }
  },
  "log": [
-  "candidates: 68",
+  "candidates: 55",
   "warmup fail: HTTP Error 403: Forbidden",
-  "status: {\"shp\": \"21/21\", \"pledge\": \"19/21\", \"de\": \"19/21\", \"cached\": 47}"
+  "status: {\"shp\": \"6/6\", \"pledge\": \"4/6\", \"de\": \"5/6\", \"cached\": 49}"
  ],
  "status": {
-  "cached": 47,
-  "de": "19/21",
-  "pledge": "19/21",
-  "shp": "21/21"
+  "cached": 49,
+  "de": "5/6",
+  "pledge": "4/6",
+  "shp": "6/6"
  },
- "updated": "2026-12-16 06:50 UTC"
+ "updated": "2026-12-16 21:57 UTC"
 }

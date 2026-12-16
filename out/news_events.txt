@@ -1,4 +1,4 @@
-NEWS/EVENTS CHECK 2026-12-16 18:13 IST
+NEWS/EVENTS CHECK 2026-12-17 01:29 IST
 screen data date: 2026-12-11 | candidates: 44
 NSE event calendar FAIL: HTTP Error 403: Forbidden
 NSE event calendar (symbol-wise): OK for 68 symbols
@@ -6,61 +6,60 @@ locked stocks added for announcements: PASHUPATI,AURUM,HIRECT,EBGNG,PIIND,MATANG
 NSE announcements fetched for 68 of 68 symbols
 BSE announcements: 66 symbols checked, 8 naye (NSE me nahi the)
 RSS ET Markets: OK, 50 items
-RSS Business Standard FAIL: not well-formed (invalid token): line 218, column 53
-RSS Moneycontrol: OK, 15 items
-RSS Moneycontrol: OK, 4 items
+RSS Business Standard FAIL: not well-formed (invalid token): line 313, column 53
+RSS Moneycontrol FAIL: HTTP Error 403: Forbidden
+RSS Moneycontrol FAIL: HTTP Error 403: Forbidden
 RSS Mint: OK, 35 items
-Google News: 75 of 75 symbols, 173 headlines
-PDF saar: 0 naye bane, 42 nahi bane, 3 pehle ke reuse (AI key: nahi)
-announcements.json: 36 symbols with announcements in last 3 days
-INDIGO       BREAKOUT   NEW_ANNOUNCEMENT                   |  | 2026-12-14 General Updates | 
-JUBLPHARMA   BREAKOUT   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-16 General Updates | Jubilant Pharmova unit JBI-802 gets FDA Fast Track, presents ASH data | Jubilant Pharmova Highlights JBI-802 ASH 2026 Presentation And Phase 1/2 Study Progress
+Google News: 75 of 75 symbols, 183 headlines
+PDF saar: 0 naye bane, 45 nahi bane, 3 pehle ke reuse (AI key: nahi)
+announcements.json: 39 symbols with announcements in last 3 days
+SHADOWFAX    BREAKOUT   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-16 Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company | Shadowfax Technologies Limited disputes Rs 5.91 crore IBC claim
+JUBLPHARMA   BREAKOUT   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-16 General Updates | Jubilant Pharmova unit JBI-802 gets FDA Fast Track, presents ASH data | Jubilant Pharmova (NSE:JUBLPHARMA): What Did JBI-802 Data at ASH 2026 Show?
 ONEPOINT     BREAKOUT   IN_NEWS                            |  |  | Two Straight Losses on Wall Street Trigger Selloff; Taiwan Stocks Open Lower and Slide, at
-JKTYRE       BREAKOUT   IN_NEWS                            |  | 2026-12-14 Shareholders meeting | JK Tyre & Industries - Negative Breakout: These 8 stocks closed below their 200-DMAs
-BANCOINDIA   BREAKOUT   NEW_ANNOUNCEMENT                   |  | 2026-12-14 General | 
-HIKAL        BREAKOUT   IN_NEWS                            |  | 2026-12-15 Copy of Newspaper Publication | Hikal Publishes Notice on Special Window for Transfer and Dematerialisation of Physical Se
-APOLLOTYRE   BREAKOUT   NEW_ANNOUNCEMENT                   |  | 2026-12-15 Updates | 
+JKTYRE       BREAKOUT   IN_NEWS                            |  | 2026-12-15 Copy of Newspaper Publication | JK Tyre & Industries - Negative Breakout: These 8 stocks closed below their 200-DMAs
+APOLLOTYRE   BREAKOUT   NEW_ANNOUNCEMENT                   |  | 2026-12-16 Action(s) taken or orders passed | 
 HDFCBANK     PREBREAK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-16 Updates | HDFC Bank, Maruti among 10 stocks with fresh ‘buy’ calls offering up to 36% upside | HDFC Bank, TCS, among 10 most attractive stocks to bet on, Motilal Oswal study shows. See 
 ICICIBANK    PREBREAK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-15 Credit Rating | ICICI Bank Limited Reports Credit Rating Assignment for Senior Unsecured Floating Rate Not | Bernstein sees strong 2027 for Indian banks; HDFC Bank, ICICI Bank top preferred picks – C
-ENRIN        PREBREAK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-14 Updates | Stocks to buy today for up to 27%: Jefferies picks IndusInd Bank, Siemens Energy, Manipal  | Stock Picks Today: Siemens Energy, Lenskart, Emami, DMart, Bajaj Auto And More On Brokerag
+ENRIN        PREBREAK   IN_NEWS                            |  |  | Siemens Energy AG (ENR.DE) stock price, news, quote and history | Stock Picks Today: Siemens Energy, Lenskart, Emami, DMart, Bajaj Auto And More On Brokerag
 SHAILY       PREBREAK   IN_NEWS                            |  |  | Shaily Engineering Plastics Ltd. Share Price at 52-week high
 JYOTHYLAB    PREBREAK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-16 Disclosure under SEBI Takeover Regulations | Jyothy Labs promoter group transfers 19,04,000 shares via gift
-GEOJITFSL    PREBREAK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-15 Shareholders meeting | Geojit Financial Services passes four resolutions via postal ballot | Subscribe for Carlsberg India Ltd IPO; Geojit Financial Services
+GEOJITFSL    PREBREAK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-15 Shareholders meeting | Subscribe for Carlsberg India Ltd IPO; Geojit Financial Services
 CDSL         PULLBACK   NEW_ANNOUNCEMENT                   |  | 2026-12-15 Updates | 
 ADANIPORTS   PULLBACK   IN_NEWS                            |  |  | Adani Ports, BEL among Motilal Oswal’s top 10 least attractive stocks. Do you own any? | Coromandel, LIC among Mitessh Thakkar's stock picks; bets against Adani Ports, IDFC First 
-APOLLO       PULLBACK   NEW_ANNOUNCEMENT                   |  | 2026-12-14 General Updates | 
-POWERGRID    PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-15 Acquisition | Power Grid acquires Pune West transmission project in India | Power Grid acquires Pune West Power Transmission for ₹4.18 crore
-JSWSTEEL     PULLBACK   IN_NEWS                            |  |  | Why are steel stocks gaining in a weak market? Jindal Steel, JSW Steel, Tata Steel rise up | Steel Stocks Rise as Tata Steel, Jindal Steel and JSW Steel Gain Despite Weak Market and Q
+POWERGRID    PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-15 Acquisition | Power Grid Corp Share Price - Live NSE: POWERGRID Stock Price & Chart | Power Grid acquires Pune West transmission project in India
+JSWSTEEL     PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-16 Record Date | Steel Stocks Rise as Tata Steel, Jindal Steel and JSW Steel Gain Despite Weak Market and Q | JSW Steel fixes December 29, 2026 as record date for Piombino Steel merger
 LENSKART     PULLBACK   IN_NEWS                            |  |  | Lenskart Solutions Trader Analysis | StockIQ
-IDFCFIRSTB   PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-14 Appointment | IDFC First Bank board approves appointment of two independent directors
+IDFCFIRSTB   PULLBACK   IN_NEWS                            |  |  | IDFC First Bank board approves appointment of two independent directors | Coromandel, LIC among Mitessh Thakkar's stock picks; bets against Adani Ports, IDFC First 
 TRENT        PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-16 Trading Window | Trent seeks shareholder approval for Rajiv Dube and Kalpana Merchant
-NHPC         PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-16 General Updates | NHPC Limited Completes Jalpower Amalgamation After ROC Filing
-SBILIFE      PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-15 General Updates | Stock Market Highlights: Sensex falls 143 pts to close at 84,459 post CAS, Nifty ends flat | SBI Life Insurance Share Price - Live NSE: SBILIFE Stock Price & Chart
-GESHIP       PULLBACK   NEW_ANNOUNCEMENT                   |  | 2026-12-14 General Updates | 
-GABRIEL      PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-14 Disruption of Operations | Gabriel Res (GBRRF) Stock Chart & Technical Analysis | Gabriel Fernández Nears New Cruz Azul Contract After Leading the Team to the Apertura 2026
-ICICIGI      PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-16 Action(s) taken or orders passed | ICICI Lombard receives ₹4.39 crore GST demand for FY23 | Buy, Sell Or Hold: Bosch, Apollo Hospitals, Kansai Nerolac, ICICI Lombard, Waaree Energies
-SOUTHBANK    PULLBACK   IN_NEWS                            |  |  | RVA Telugu Service Documents Christmas Traditions in South Indian Village | Jyotika Says South Indian Film Industry Has No Entourage Problem, Takes a Dig at Bollywood
-VEDPOWER     PULLBACK   IN_NEWS                            |  |  | Vedanta Power Recognised Among Top 50 Companies with Great Managers in India for the Third
-SHRINGARMS   PULLBACK   IN_NEWS                            |  |  | Shringar House of Mangalsutra Limited (SHRINGARMS.BO) Stock Price, News, Quote & History
-BECTORFOOD   PULLBACK   IN_NEWS                            |  |  | Mrs Bectors Food shares: Up 20% in 6 months! FMCG stock jumps despite tepid trends on Dala
-DELTACORP    PULLBACK   IN_NEWS                            |  |  | Delta Corp seeks shareholder approval for ₹300 crore casino sale | Spartan Delta Corp. (TSX:SDE) Focuses on Alberta Oil and Gas
+NHPC         PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-16 General Updates | NHPC completes merger of Jalpower Corporation | NHPC Limited Completes Jalpower Amalgamation After ROC Filing
+SBILIFE      PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-15 General Updates | Stock Market Highlights: Sensex falls 143 pts to close at 84,459 post CAS, Nifty ends flat | SBI Life partners with Muthoot MCred to expand insurance access
+GESHIP       PULLBACK   IN_NEWS                            |  |  | Great Eastern Holdings (SGX:G07) Stock Could Be 26% Below Fair Value
+GABRIEL      PULLBACK   IN_NEWS                            |  |  | Gabriel Holding AS (GABR) Approves DKK 7 Per-Share Dividend
+GUJENERGY    PULLBACK   IN_NEWS                            |  |  | Atlanta Electricals bags ₹305 crore Gujarat Energy Transmission order for 127 power transf | Atlanta Electricals Ltd secures Rs 305 crore order from Gujarat Energy Transmission Corpor
+ICICIGI      PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-16 Action(s) taken or orders passed | ICICI Lombard General Insurance Company Stock Splits: Check Stock Splits History, Ratio, F | ICICI Lombard receives ₹4.39 crore GST demand for FY23
+SOUTHBANK    PULLBACK   IN_NEWS                            |  |  | RVA Telugu Service Documents Christmas Traditions in South Indian Village | Four South Indian Narratives Link Wildlife Conflict to Governance
+VEDPOWER     PULLBACK   IN_NEWS                            |  |  | Vedanta Power makes Top 50 Great Managers list for third year running | Vedanta Power Recognised Among Top 50 Companies with Great Managers in India for the Third
+BECTORFOOD   PULLBACK   IN_NEWS                            |  |  | Mrs Bectors Food shares: Up 20% in 6 months! FMCG stock jumps despite tepid trends on Dala | Mrs Bectors Food Share Price Rs 221: Q2 Profit Up 25%, Valuation
+DELTACORP    PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-16 Scheme of Arrangement | NCLT sanctions Delta Corp scheme to split gaming and hospitality | Delta Corp gets NCLT sanction for 1:1 Delta Penland shares
 BELRISE      PULLBACK   NEW_ANNOUNCEMENT                   |  | 2026-12-16 Credit Rating | 
 DCBBANK      PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-15 Disclosures under Reg. 29(1) of SEBI (SAST) Regulations, 2011 | What DCB Bank Doubters Got Wrong
 EBGNG        DIP        NEW_ANNOUNCEMENT                   |  | 2026-12-15 Action(s) initiated or orders passed | 
 PIIND        DIP        NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-16 Credit Rating- Revision | PI Industries among 13 stocks that hit 52-week low and slipped up to 22% in a month
-MATANGI      DIP        NEW_ANNOUNCEMENT                   |  | 2026-12-14 General Updates | 
 BIRLACABLE   DIP        IN_NEWS                            |  |  | Upper & Lower Circuit Stocks Today, December 16, 2026 at 12:00 PM IST: eMudhra, Birla Cabl
-MANINDS      DIP        IN_NEWS                            |  | 2026-12-16 Analysts/Institutional Investor Meet/Con. Call Updates | Man Industries to host virtual investor meeting with Kotak PCG on Dec 18 | Man Industries MANINDS Kotak PCG Investor Meet December 2026
-MAPMYINDIA   DIP        NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-16 Appointment | CE Info Systems launches Mappls World 3D AI platform for global users | Mappls World 3D AI Platform Launch by CE Info Systems MAPMYINDIA
-VEEGALAND    DIP        NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-14 Press Release | Veegaland Developers Share Price
+MANINDS      DIP        IN_NEWS                            |  | 2026-12-16 Analysts/Institutional Investor Meet/Con. Call Updates | Man Industries to host virtual investor meeting with Kotak PCG on Dec 18 | Man Industries Schedules Virtual Investor Meeting With Kotak PCG for Dec. 18, 2026
+MAPMYINDIA   DIP        NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-16 Appointment | CE Info Systems launches Mappls World 3D AI platform for global users | MAPMYINDIA Share Price and valuation after today’s rise
+HEGAM        DIP        IN_NEWS                            |  |  | HEG Advanced Materials (NSEI:HEGAM) Stock Trades At A Discount On Its 46% YTD Fall
+VEEGALAND    DIP        IN_NEWS                            |  |  | Veegaland Developers Share Price
 TMB          DIP        IN_NEWS                            |  |  | Tamilnad Mercantile Bank Ltd is Rated Buy
 OMPOWER      DIP        NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-15 Bagging/Receiving of orders/contracts | Om Power Transmission (NSEI:OMPOWER) - Stock Analysis
-ATHERENERG   DIP        IN_NEWS                            |  | 2026-12-14 Options to purchase securities | ATHER ENERGY LIMITED Share Price - Live NSE: ATHERENERG Stock Price & Chart | Ather Energy, Laurus Labs, L&T top stock ideas by Motilal Oswal; here's why
-LASERPOWER   DIP        IN_NEWS                            |  |  | Laser Power & Infra Ltd (LASERPOWER) Share Price
+ATHERENERG   DIP        IN_NEWS                            |  |  | ATHER ENERGY LIMITED Share Price - Live NSE: ATHERENERG Stock Price & Chart | Ather Energy, Laurus Labs, L&T top stock ideas by Motilal Oswal; here's why
 QUADFUTURE   DIP        NEW_ANNOUNCEMENT                   |  | 2026-12-15 Disclosures under Reg. 10(6) of SEBI (SAST) Regulations, 2011 | 
-KOPRAN       DIP        NEW_ANNOUNCEMENT                   |  | 2026-12-14 Change in Management | 
-CMPDI        DIP        NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-16 Updates | Central Mine Planning & Design Institute - Jubilant FoodWorks among 6 stocks showing RSI t | Central Mine Plan Investor Analysis | StockIQ
-Symbols with no flags: 21. Top market headlines:
+CMPDI        DIP        NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-16 Updates | Central Mine Plan Investor Analysis | StockIQ
+Symbols with no flags: 26. Top market headlines:
+  [ET Markets] Market Trading Guide: Lupin, Allied Blenders among 5 stocks to buy on Thursday for strong returns
+  [ET Markets] Veritas Finance shares drop nearly 11 pc in market debut trade
+  [ET Markets] InCred Holdings shares bounce back after tepid debut; end 8.5 pc higher
+  [ET Markets] Gold, silver prices tank 30% from all-time peak in 2026, but Indian gold ETFs buck the global trend. Here’s wh
   [ET Markets] Vishal Mega Mart among 5 stocks hitting 52-week low; slipped up to 17% in a month
   [ET Markets] How Sebi is rewriting market rules to attract foreign investors
   [ET Markets] Warren Buffett’s will explained: Who gets what from legendary investor’s fortune?
@@ -72,8 +71,4 @@ Symbols with no flags: 21. Top market headlines:
   [ET Markets] Nifty's next bull run? ICICI Direct flags key signals for 2027
   [ET Markets] Acme Solar Holdings among 5 stocks that dropped below their VWAPs
   [ET Markets] Jubilant FoodWorks among 6 stocks showing RSI trending up
-  [ET Markets] Gold, silver slide up to 2% on MCX amid rising US Fed rate hike bets: Gold Silver Prices Live Updates
-  [ET Markets] Negative Breakout: These 8 stocks closed below their 200-DMAs
-  [ET Markets] Stock Market Highlights: Sensex tanks 922 pts post CAS, Nifty below 25,700; bank, auto stocks among top drags
-  [ET Markets] Sebi demands Rs 10.3 cr from Avadhut Sathe, academy over unregistered advisory services
 Note: flags come from public feeds and can be incomplete. Verify before acting. Not financial advice.

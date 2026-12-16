@@ -1,48 +1,48 @@
-GAP CHECK 2026-12-16 05:23 IST (screen data date from screen_latest.csv)
+GAP CHECK 2026-12-16 20:25 IST (screen data date from screen_latest.csv)
 screen data date: 2026-12-11 | candidates: 44
 setup      symbol         status          trigger      open     gap%     ltp      vwap  note
-PREBREAK   ACE            NO_DATA         1369.37                                       no candles yet API: From datetime can't be greater than current datetime
-PULLBACK   ADANIPORTS     NO_DATA         1891.79                                       no candles yet API: From datetime can't be greater than current datetime
-PREBREAK   AEGISLOG       NO_DATA         1436.84                                       no candles yet API: From datetime can't be greater than current datetime
-PULLBACK   APOLLO         NO_DATA          441.99                                       no candles yet API: From datetime can't be greater than current datetime
-BREAKOUT   APOLLOTYRE     NO_DATA          459.16                                       no candles yet API: From datetime can't be greater than current datetime
-PREBREAK   AVADHSUGAR     NO_DATA          980.93                                       no candles yet API: From datetime can't be greater than current datetime
-BREAKOUT   BANCOINDIA     NO_DATA          834.83                                       no candles yet API: From datetime can't be greater than current datetime
-PULLBACK   BECTORFOOD     NO_DATA          220.31                                       no candles yet API: From datetime can't be greater than current datetime
-PULLBACK   BELRISE        NO_DATA          237.37                                       no candles yet API: From datetime can't be greater than current datetime
-PULLBACK   CDSL           NO_DATA         1424.42                                       no candles yet API: From datetime can't be greater than current datetime
-BREAKOUT   CEATLTD        NO_DATA         3732.13                                       no candles yet API: From datetime can't be greater than current datetime
-PULLBACK   DCBBANK        NO_DATA           219.7                                       no candles yet API: From datetime can't be greater than current datetime
-PULLBACK   DELTACORP      NO_DATA           81.62                                       no candles yet API: From datetime can't be greater than current datetime
-PREBREAK   ENRIN          NO_DATA         3482.48                                       no candles yet API: From datetime can't be greater than current datetime
-PULLBACK   GABRIEL        NO_DATA         1478.88                                       no candles yet API: From datetime can't be greater than current datetime
-PREBREAK   GEOJITFSL      NO_DATA           82.58                                       no candles yet API: From datetime can't be greater than current datetime
-PULLBACK   GESHIP         NO_DATA         1639.74                                       no candles yet API: From datetime can't be greater than current datetime
-PULLBACK   GLAND          NO_DATA         3441.14                                       no candles yet API: From datetime can't be greater than current datetime
-PULLBACK   GODREJCP       NO_DATA          909.81                                       no candles yet API: From datetime can't be greater than current datetime
-PULLBACK   GODREJPROP     NO_DATA         1866.66                                       no candles yet API: From datetime can't be greater than current datetime
-PULLBACK   GUJENERGY      NO_DATA          242.66                                       no candles yet API: From datetime can't be greater than current datetime
-PREBREAK   HDFCBANK       NO_DATA          878.83                                       no candles yet API: From datetime can't be greater than current datetime
-BREAKOUT   HIKAL          NO_DATA          266.75                                       no candles yet API: From datetime can't be greater than current datetime
-PREBREAK   ICICIBANK      NO_DATA         1686.79                                       no candles yet API: From datetime can't be greater than current datetime
-PULLBACK   ICICIGI        NO_DATA         1693.69                                       no candles yet API: From datetime can't be greater than current datetime
-PULLBACK   IDFCFIRSTB     NO_DATA           84.26                                       no candles yet API: From datetime can't be greater than current datetime
-BREAKOUT   INDIGO         NO_DATA         5825.82                                       no candles yet API: From datetime can't be greater than current datetime
-BREAKOUT   JKTYRE         NO_DATA          388.44                                       no candles yet API: From datetime can't be greater than current datetime
-PULLBACK   JSWSTEEL       NO_DATA         1312.71                                       no candles yet API: From datetime can't be greater than current datetime
-BREAKOUT   JUBLPHARMA     NO_DATA         1151.05                                       no candles yet API: From datetime can't be greater than current datetime
-PREBREAK   JYOTHYLAB      NO_DATA          207.62                                       no candles yet API: From datetime can't be greater than current datetime
-PULLBACK   LENSKART       NO_DATA          720.32                                       no candles yet API: From datetime can't be greater than current datetime
-PULLBACK   LODHA          NO_DATA         1207.21                                       no candles yet API: From datetime can't be greater than current datetime
-PULLBACK   NHPC           NO_DATA           78.36                                       no candles yet API: From datetime can't be greater than current datetime
-BREAKOUT   ONEPOINT       NO_DATA           92.49                                       no candles yet API: From datetime can't be greater than current datetime
-PULLBACK   POWERGRID      NO_DATA          267.72                                       no candles yet API: From datetime can't be greater than current datetime
-PREBREAK   RUBICON        NO_DATA         2033.33                                       no candles yet API: From datetime can't be greater than current datetime
-PULLBACK   SBILIFE        NO_DATA          1798.7                                       no candles yet API: From datetime can't be greater than current datetime
-BREAKOUT   SHADOWFAX      NO_DATA          326.13                                       no candles yet API: From datetime can't be greater than current datetime
-PREBREAK   SHAILY         NO_DATA          3607.8                                       no candles yet API: From datetime can't be greater than current datetime
-PULLBACK   SHRINGARMS     NO_DATA          278.28                                       no candles yet API: From datetime can't be greater than current datetime
-PULLBACK   SOUTHBANK      NO_DATA           56.99                                       no candles yet API: From datetime can't be greater than current datetime
-PULLBACK   TRENT          NO_DATA         3248.95                                       no candles yet API: From datetime can't be greater than current datetime
-PULLBACK   VEDPOWER       NO_DATA           34.88                                       no candles yet API: From datetime can't be greater than current datetime
+PULLBACK   BECTORFOOD     TRIGGERED        220.31     218.9     0.16   221.0    219.94  
+PREBREAK   ENRIN          TRIGGERED       3482.48    3422.0     0.38  3422.0   3446.67  below VWAP
+PULLBACK   GABRIEL        TRIGGERED       1478.88    1469.1     0.56  1475.0   1477.99  below VWAP
+PULLBACK   GODREJCP       TRIGGERED        909.81     897.0     0.05   906.5    900.78  
+PREBREAK   HDFCBANK       TRIGGERED        878.83     869.3     0.19   879.0    875.56  
+PULLBACK   ICICIGI        TRIGGERED       1693.69    1659.5    -1.22  1660.0   1670.23  below VWAP
+PULLBACK   JSWSTEEL       TRIGGERED       1312.71    1299.0    -0.63  1312.5   1319.44  below VWAP
+PULLBACK   LENSKART       TRIGGERED        720.32     723.0     0.96   720.2    723.63  below VWAP
+PULLBACK   POWERGRID      TRIGGERED        267.72    262.25    -1.21  264.15    264.94  below VWAP
+PULLBACK   SBILIFE        TRIGGERED        1798.7    1806.0     1.06  1804.1   1811.35  below VWAP
+BREAKOUT   SHADOWFAX      TRIGGERED        326.13     325.0     0.59  324.35    324.55  below VWAP
+PREBREAK   SHAILY         TRIGGERED        3607.8    3536.7     0.31  3467.0   3569.72  below VWAP
+PULLBACK   SHRINGARMS     TRIGGERED        278.28     275.0     1.14  272.15    273.79  below VWAP
+PULLBACK   VEDPOWER       TRIGGERED         34.88      34.2      0.0   34.19     34.64  below VWAP
+PREBREAK   ACE            WAIT            1369.37    1326.2    -0.23  1320.0   1313.14  3.74% below trigger
+BREAKOUT   APOLLOTYRE     WAIT             459.16     453.0    -0.83  446.15    447.99  2.92% below trigger; below VWAP
+PULLBACK   CDSL           WAIT            1424.42    1403.7      0.9  1401.2   1404.82  1.66% below trigger; below VWAP
+BREAKOUT   CEATLTD        WAIT            3732.13    3707.0    -0.23  3660.0   3656.94  1.97% below trigger
+PULLBACK   GLAND          WAIT            3441.14    3349.7     0.88  3323.0   3331.86  3.56% below trigger; below VWAP
+BREAKOUT   INDIGO         WAIT            5825.82    5800.0    -0.34  5800.0   5789.83  0.45% below trigger
+BREAKOUT   JUBLPHARMA     WAIT            1151.05    1129.0     1.42 1118.75   1120.03  2.89% below trigger; below VWAP
+PULLBACK   SOUTHBANK      WAIT              56.99      56.0    -0.66    55.4     55.54  2.87% below trigger; below VWAP
+PULLBACK   GODREJPROP     RUNAWAY         1866.66    1892.5     2.28  1911.1   1913.05  LTP >1.5% above trigger; below VWAP
+BREAKOUT   ONEPOINT       RUNAWAY           92.49     93.65     2.13    94.1     94.02  LTP >1.5% above trigger
+PREBREAK   RUBICON        RUNAWAY         2033.33    2060.0     4.05  2148.0   2131.35  LTP >1.5% above trigger
+PULLBACK   ADANIPORTS     SKIP_GAPDOWN    1891.79    1828.0    -2.38  1837.2   1839.85  gap down; below VWAP
+PREBREAK   AEGISLOG       SKIP_STOP_HIT   1436.84    1382.1    -1.15  1343.0   1372.21  price at/below stop; below VWAP
+PULLBACK   APOLLO         SKIP_GAPDOWN     441.99     418.0    -3.62   418.0    419.13  gap down; below VWAP
+PREBREAK   AVADHSUGAR     SKIP_GAPDOWN     980.93     880.3    -8.24   860.0     857.0  gap down
+BREAKOUT   BANCOINDIA     SKIP_GAPDOWN     834.83     770.0    -3.52  731.65     747.0  gap down; below VWAP
+PULLBACK   BELRISE        SKIP_GAPUP       237.37    241.01     2.75   243.7    244.75  opened >1.5% above trigger; below VWAP
+PULLBACK   DCBBANK        SKIP_GAPDOWN      219.7    213.95     -2.0   205.0    205.86  gap down; below VWAP
+PULLBACK   DELTACORP      SKIP_GAPDOWN      81.62     75.94    -4.61   75.04     75.64  gap down; below VWAP
+PREBREAK   GEOJITFSL      SKIP_GAPDOWN      82.58      77.8    -4.01   76.73     77.13  gap down; below VWAP
+PULLBACK   GESHIP         SKIP_GAPDOWN    1639.74    1549.0    -2.14  1546.0    1537.2  gap down
+PULLBACK   GUJENERGY      SKIP_STOP_HIT    242.66    235.98     0.57   229.0    230.92  price at/below stop; below VWAP
+BREAKOUT   HIKAL          SKIP_GAPDOWN     266.75    247.01    -3.93  239.35    241.18  gap down; below VWAP
+PREBREAK   ICICIBANK      SKIP_STOP_HIT   1686.79    1654.6    -1.16  1633.3    1641.4  price at/below stop; below VWAP
+PULLBACK   IDFCFIRSTB     SKIP_GAPDOWN      84.26     81.83    -2.39   80.35      80.6  gap down; below VWAP
+BREAKOUT   JKTYRE         SKIP_GAPDOWN     388.44     377.5    -2.34  369.95    373.12  gap down; below VWAP
+PREBREAK   JYOTHYLAB      SKIP_GAPDOWN     207.62    197.58    -2.26   200.0     199.0  gap down
+PULLBACK   LODHA          SKIP_GAPUP      1207.21    1247.7     3.48  1249.0   1251.39  opened >1.5% above trigger; below VWAP
+PULLBACK   NHPC           SKIP_STOP_HIT     78.36      76.2    -1.12   76.28     76.41  price at/below stop; below VWAP
+PULLBACK   TRENT          SKIP_GAPDOWN    3248.95    3176.1    -1.52  3155.3   3142.89  gap down
 Status guide: TRIGGERED = price crossed trigger and is within 1.5%; WAIT = not yet; SKIP_* / RUNAWAY = do not enter. Not financial advice.

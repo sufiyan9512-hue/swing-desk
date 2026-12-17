@@ -1,69 +1,56 @@
 setup,symbol,flags,next_event,last_announcement,headlines
 BREAKOUT,INDIGO,none,,,
-BREAKOUT,SHADOWFAX,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-16 Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company,Shadowfax Technologies Limited disputes Rs 5.91 crore IBC claim
+BREAKOUT,SHADOWFAX,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-16 Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company,Shadowfax Technologies Disputes ₹5.91 Crore Insolvency Claim by Vivriti Capital | EquityBu | Shadowfax Technologies Limited disputes Rs 5.91 crore IBC claim
 BREAKOUT,JUBLPHARMA,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-16 General Updates,"Jubilant Pharmova unit JBI-802 gets FDA Fast Track, presents ASH data | Jubilant Pharmova (NSE:JUBLPHARMA): What Did JBI-802 Data at ASH 2026 Show?"
 BREAKOUT,CEATLTD,none,,2026-12-15 Loss of Share Certificates,
-BREAKOUT,ONEPOINT,IN_NEWS,,,"Two Straight Losses on Wall Street Trigger Selloff; Taiwan Stocks Open Lower and Slide, at"
-BREAKOUT,JKTYRE,IN_NEWS,,2026-12-15 Copy of Newspaper Publication,JK Tyre & Industries - Negative Breakout: These 8 stocks closed below their 200-DMAs
+BREAKOUT,ONEPOINT,none,,,
+BREAKOUT,JKTYRE,none,,2026-12-15 Copy of Newspaper Publication,
 BREAKOUT,BANCOINDIA,none,,,
-BREAKOUT,HIKAL,none,,2026-12-15 Copy of Newspaper Publication,
-BREAKOUT,APOLLOTYRE,NEW_ANNOUNCEMENT,,2026-12-16 Action(s) taken or orders passed,
-PREBREAK,HDFCBANK,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-16 Updates,"HDFC Bank, Maruti among 10 stocks with fresh ‘buy’ calls offering up to 36% upside | HDFC Bank, TCS, among 10 most attractive stocks to bet on, Motilal Oswal study shows. See "
-PREBREAK,ICICIBANK,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-15 Credit Rating,"ICICI Bank Limited Reports Credit Rating Assignment for Senior Unsecured Floating Rate Not | Bernstein sees strong 2027 for Indian banks; HDFC Bank, ICICI Bank top preferred picks – C"
-PREBREAK,ENRIN,IN_NEWS,,,"Siemens Energy AG (ENR.DE) stock price, news, quote and history | Stock Picks Today: Siemens Energy, Lenskart, Emami, DMart, Bajaj Auto And More On Brokerag"
+BREAKOUT,HIKAL,IN_NEWS,,2026-12-15 Copy of Newspaper Publication,Hikal Trader Analysis | StockIQ
+BREAKOUT,APOLLOTYRE,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-16 Action(s) taken or orders passed,"Apollo Tyres Share Price Today, Apollo Tyres Stock Price Live NSE/BSE Updates | Apollo Tyres Publishes Postal Ballot Notice and Remote E-Voting Details"
+PREBREAK,HDFCBANK,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-16 Updates,"From HDFC Bank to Groww: Jefferies bets on these 10 stocks for 2027 | HDFC Bank, Maruti among 10 stocks with fresh ‘buy’ calls offering up to 36% upside"
+PREBREAK,ICICIBANK,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-15 Credit Rating,"ICICI Bank revises FD interest rates: What depositors can earn across tenures | Bernstein sees strong 2027 for Indian banks; HDFC Bank, ICICI Bank top preferred picks – C"
+PREBREAK,ENRIN,IN_NEWS,,,"Siemens Energy AG (ENR.DE) stock price, news, quote and history | Could A Share Buyback Alter The Investment Case For Siemens Energy Shares?"
 PREBREAK,AEGISLOG,none,,,
-PREBREAK,SHAILY,IN_NEWS,,,Shaily Engineering Plastics Ltd. Share Price at 52-week high
+PREBREAK,SHAILY,NEW_ANNOUNCEMENT,,2026-12-17 Memorandum of Understanding /Agreements,
 PREBREAK,ACE,none,,,
-PREBREAK,RUBICON,none,,,
+PREBREAK,RUBICON,IN_NEWS,,,"Trade Spotlight: How should you trade Rubicon Research, Data Patterns, BHEL, Sun Pharma, S"
 PREBREAK,AVADHSUGAR,none,,,
-PREBREAK,JYOTHYLAB,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-16 Disclosure under SEBI Takeover Regulations,"Jyothy Labs promoter group transfers 19,04,000 shares via gift"
-PREBREAK,GEOJITFSL,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-15 Shareholders meeting,Subscribe for Carlsberg India Ltd IPO; Geojit Financial Services
+PREBREAK,JYOTHYLAB,NEW_ANNOUNCEMENT,,2026-12-16 Disclosure under SEBI Takeover Regulations,
+PREBREAK,GEOJITFSL,NEW_ANNOUNCEMENT,,2026-12-15 Shareholders meeting,
 PULLBACK,CDSL,NEW_ANNOUNCEMENT,,2026-12-15 Updates,
-PULLBACK,ADANIPORTS,IN_NEWS,,,"Adani Ports, BEL among Motilal Oswal’s top 10 least attractive stocks. Do you own any? | Coromandel, LIC among Mitessh Thakkar's stock picks; bets against Adani Ports, IDFC First "
-PULLBACK,APOLLO,none,,,
-PULLBACK,POWERGRID,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-15 Acquisition,Power Grid Corp Share Price - Live NSE: POWERGRID Stock Price & Chart | Power Grid acquires Pune West transmission project in India
-PULLBACK,JSWSTEEL,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-16 Record Date,"Steel Stocks Rise as Tata Steel, Jindal Steel and JSW Steel Gain Despite Weak Market and Q | JSW Steel fixes December 29, 2026 as record date for Piombino Steel merger"
-PULLBACK,LENSKART,IN_NEWS,,,Lenskart Solutions Trader Analysis | StockIQ
-PULLBACK,IDFCFIRSTB,IN_NEWS,,,"IDFC First Bank board approves appointment of two independent directors | Coromandel, LIC among Mitessh Thakkar's stock picks; bets against Adani Ports, IDFC First "
+PULLBACK,ADANIPORTS,IN_NEWS,,,"Adani Ports, BEL among Motilal Oswal’s top 10 least attractive stocks. Do you own any? | India Trade Deal Puts Adani Ports Stock And 2 Rail Freight Plays In View"
+PULLBACK,APOLLO,IN_NEWS,,,"Apollo Micro Systems publishes Q1FY27 results, reports ₹251.3 crore revenue | Apollo Micro Systems secures Make-II order for SAVIOR-ASW"
+PULLBACK,POWERGRID,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-15 Acquisition,Power Grid Corp Share Price - Live NSE: POWERGRID Stock Price & Chart | Power Finance Corporation transfers Pune West transmission SPV to Power Grid for ₹4.18 cro
+PULLBACK,JSWSTEEL,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-16 Record Date,"JSW Steel Share Price - Live NSE: JSWSTEEL Stock Price & Chart | JSW Steel fixes December 29, 2026 as record date for Piombino Steel merger"
+PULLBACK,LENSKART,none,,,
+PULLBACK,IDFCFIRSTB,IN_NEWS,,,IDFC First Bank board approves appointment of two independent directors
 PULLBACK,GLAND,none,,,
-PULLBACK,TRENT,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-16 Trading Window,Trent seeks shareholder approval for Rajiv Dube and Kalpana Merchant
-PULLBACK,LODHA,none,,,
+PULLBACK,TRENT,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-16 Trading Window,"Stock Market Today: Sensex Flat, Nifty 50 Near 25,600; Trent Rises 3%, SBI Gains 2% | Buy, Sell Or Hold: BHEL, Reliance Industries, Trent, Eternal, GAIL And Vishal Mega Mart — "
+PULLBACK,LODHA,IN_NEWS,,,"M&M, Polycab, Lodha Developers among top stock picks; check fresh targets"
 PULLBACK,GODREJCP,none,,,
-PULLBACK,NHPC,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-16 General Updates,NHPC completes merger of Jalpower Corporation | NHPC Limited Completes Jalpower Amalgamation After ROC Filing
+PULLBACK,NHPC,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-16 General Updates,"NHPC completes merger of Jalpower Corporation | Grasim, Honasa, Hindalco, Lalbaba, Jio Financial, Fibe, NHPC, Relaxo among top stocks in f"
 PULLBACK,GODREJPROP,none,,,
-PULLBACK,SBILIFE,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-15 General Updates,"Stock Market Highlights: Sensex falls 143 pts to close at 84,459 post CAS, Nifty ends flat | SBI Life partners with Muthoot MCred to expand insurance access"
-PULLBACK,GESHIP,IN_NEWS,,,Great Eastern Holdings (SGX:G07) Stock Could Be 26% Below Fair Value
+PULLBACK,SBILIFE,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-15 General Updates,SBI Life Insurance Company - Negative Breakout: These 6 stocks closed below their 200-DMAs
+PULLBACK,GESHIP,IN_NEWS,,,Great Eastern Shipping completes ₹735.6 Cr buyback; shares extinguished | Great Eastern Holdings (SGX:G07) Stock Could Be 26% Below Fair Value
 PULLBACK,GABRIEL,IN_NEWS,,,Gabriel Holding AS (GABR) Approves DKK 7 Per-Share Dividend
 PULLBACK,GUJENERGY,IN_NEWS,,,Atlanta Electricals bags ₹305 crore Gujarat Energy Transmission order for 127 power transf | Atlanta Electricals Ltd secures Rs 305 crore order from Gujarat Energy Transmission Corpor
-PULLBACK,ICICIGI,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-16 Action(s) taken or orders passed,"ICICI Lombard General Insurance Company Stock Splits: Check Stock Splits History, Ratio, F | ICICI Lombard receives ₹4.39 crore GST demand for FY23"
-PULLBACK,SOUTHBANK,IN_NEWS,,,RVA Telugu Service Documents Christmas Traditions in South Indian Village | Four South Indian Narratives Link Wildlife Conflict to Governance
-PULLBACK,VEDPOWER,IN_NEWS,,,Vedanta Power makes Top 50 Great Managers list for third year running | Vedanta Power Recognised Among Top 50 Companies with Great Managers in India for the Third
+PULLBACK,ICICIGI,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-16 Action(s) taken or orders passed,ICICI Lombard General Insurance Company Bonus Shares
+PULLBACK,SOUTHBANK,IN_NEWS,,,Four South Indian Narratives Link Wildlife Conflict to Governance
+PULLBACK,VEDPOWER,IN_NEWS,,,Vedanta Power Trader Analysis | StockIQ | Vedanta Power makes Top 50 Great Managers list for third year running
 PULLBACK,SHRINGARMS,none,,,
 PULLBACK,BECTORFOOD,IN_NEWS,,,"Mrs Bectors Food shares: Up 20% in 6 months! FMCG stock jumps despite tepid trends on Dala | Mrs Bectors Food Share Price Rs 221: Q2 Profit Up 25%, Valuation"
 PULLBACK,DELTACORP,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-16 Scheme of Arrangement,NCLT sanctions Delta Corp scheme to split gaming and hospitality | Delta Corp gets NCLT sanction for 1:1 Delta Penland shares
-PULLBACK,BELRISE,NEW_ANNOUNCEMENT,,2026-12-16 Credit Rating,
-PULLBACK,DCBBANK,NEW_ANNOUNCEMENT IN_NEWS,,"2026-12-15 Disclosures under Reg. 29(1) of SEBI (SAST) Regulations, 2011",What DCB Bank Doubters Got Wrong
+PULLBACK,BELRISE,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-16 Credit Rating,"Belrise Industries Ltd (BELRISE) Financials: Income Statement, Balance Sheet and Cash Flow"
+PULLBACK,DCBBANK,NEW_ANNOUNCEMENT,,"2026-12-15 Disclosures under Reg. 29(1) of SEBI (SAST) Regulations, 2011",
 DIP,HIRECT,none,,,
-DIP,EBGNG,NEW_ANNOUNCEMENT,,2026-12-15 Action(s) initiated or orders passed,
-DIP,PIIND,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-16 Credit Rating- Revision,PI Industries among 13 stocks that hit 52-week low and slipped up to 22% in a month
 DIP,MATANGI,none,,,
-DIP,BIRLACABLE,IN_NEWS,,,"Upper & Lower Circuit Stocks Today, December 16, 2026 at 12:00 PM IST: eMudhra, Birla Cabl"
-DIP,MANINDS,IN_NEWS,,2026-12-16 Analysts/Institutional Investor Meet/Con. Call Updates,"Man Industries to host virtual investor meeting with Kotak PCG on Dec 18 | Man Industries Schedules Virtual Investor Meeting With Kotak PCG for Dec. 18, 2026"
-DIP,MAPMYINDIA,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-16 Appointment,CE Info Systems launches Mappls World 3D AI platform for global users | MAPMYINDIA Share Price and valuation after today’s rise
-DIP,ENNATURE,none,,,
-DIP,HEGAM,IN_NEWS,,,HEG Advanced Materials (NSEI:HEGAM) Stock Trades At A Discount On Its 46% YTD Fall
-DIP,VEEGALAND,IN_NEWS,,,Veegaland Developers Share Price
-DIP,TRUALT,none,,,
-DIP,TMB,IN_NEWS,,,Tamilnad Mercantile Bank Ltd is Rated Buy
-DIP,PENIND,none,,,
-DIP,OMPOWER,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-15 Bagging/Receiving of orders/contracts,Om Power Transmission (NSEI:OMPOWER) - Stock Analysis
-DIP,AHCL,none,,,
-DIP,PRICOLLTD,none,,,
-DIP,MACPOWER,none,,,
-DIP,ATHERENERG,IN_NEWS,,,"ATHER ENERGY LIMITED Share Price - Live NSE: ATHERENERG Stock Price & Chart | Ather Energy, Laurus Labs, L&T top stock ideas by Motilal Oswal; here's why"
-DIP,LASERPOWER,none,,,
-DIP,QUADFUTURE,NEW_ANNOUNCEMENT,,"2026-12-15 Disclosures under Reg. 10(6) of SEBI (SAST) Regulations, 2011",
-DIP,KOPRAN,none,,,
-DIP,CMPDI,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-16 Updates,Central Mine Plan Investor Analysis | StockIQ
-LOCKED,PASHUPATI,none,,,
+DIP,EBGNG,NEW_ANNOUNCEMENT,,2026-12-15 Action(s) initiated or orders passed,
+DIP,SCI,IN_NEWS,,,"Major Fire Breaks Out At Shipping Corporation Of India Building In Kolkata, Several Feared | Fire breaks out at Shipping Corporation building in Kolkata's Strand Road, fire brigade ru"
+DIP,TRUALT,IN_NEWS,,,TruAlt Bioenergy Trader Analysis | StockIQ
+DIP,RAIN,none,,,
+DIP,TMB,none,,,
+DIP,PIIND,NEW_ANNOUNCEMENT,,2026-12-16 Credit Rating- Revision,
+DIP,FSL,NEW_ANNOUNCEMENT,,2026-12-15 Credit Rating,
+LOCKED,PASHUPATI,IN_NEWS,,,Pashupati Cotspin Trader Analysis | StockIQ
 LOCKED,AURUM,none,,,

@@ -1,79 +1,113 @@
-NEWS/EVENTS CHECK 2026-12-21 13:08 IST
+NEWS/EVENTS CHECK 2026-12-22 01:23 IST
 screen data date: 2026-12-18 | candidates: 53
 NSE event calendar FAIL: HTTP Error 403: Forbidden
-NSE event calendar (symbol-wise): OK for 79 symbols
+event calendar (symbol-wise) bhi FAIL: result dates is run me nahi mile
+event calendar check nahi hua: ABCAPITAL,ACE,AEGISLOG,AEGISVOPAK,AETHER,AKUMS,ALKEM,ANANDRATHI,ANGELONE,ASIANENE,ASIANPAINT,ATHERENERG,AURUM,AXISBANK,BALKRISIND,BIOCON,BLS,BRITANNIA,CENTUM,CHOLAFIN,CHOLAHLDNG,COROMANDEL,DABUR,ENGINERSIN,FACT,FREDUN,GAIL,GLAND,GODREJPROP,GRANULES,GRAPHITE,GROWW,HCLTECH,HDFCNIFTY,HIRECT,HONASA,INDIGO,INDOMIM,INDUSINDBK,JSWSTEEL,KALYANKJIL,KERNEX,LALITHAA,LALPATHLAB,MANINFRA,MEDANTA,MOCAPITAL,MODEFENCE,MOTHERSON,NATCOPHARM,NAUKRI,OBEROIRLTY,PASHUPATI,POWERGRID,PPLPHARMA,PWL,RATEGAIN,RPEL,SATIN,SBIFUNDS,SBILIFE,SCI,SHAILY,SHREEJISPG,SOLARA,STALLION,TCIEXP,TCS,TEMPSENS,TRENT,TRUALT,TVSMOTOR,UNIMECH,UNIONBANK,UNITDSPR,UNOMINDA,URBANCO,VOGL,WAAREEENER
 locked stocks added for announcements: PASHUPATI,AURUM,RPEL,SCI,RATEGAIN,ASIANENE,MANINFRA,LALITHAA,TRUALT,WAAREEENER,TCIEXP,KERNEX,VOGL,HIRECT,SATIN,HDFCNIFTY,FREDUN,PWL,CHOLAHLDNG,ANGELONE,PPLPHARMA,STALLION,COROMANDEL,BALKRISIND,FACT,MOCAPITAL
-NSE announcements fetched for 79 of 79 symbols
-BSE scrip list: 5296 codes
-BSE announcements: 79 symbols checked, 10 naye (NSE me nahi the)
+NSE announcements FAIL: HTTP Error 403: Forbidden
+NSE announcements fetched for 0 of 79 symbols
+BSE announcements: 79 symbols checked, 35 naye (NSE me nahi the)
 RSS ET Markets: OK, 50 items
 RSS Business Standard: OK, 35 items
-RSS Moneycontrol: OK, 15 items
-RSS Moneycontrol: OK, 4 items
+RSS Moneycontrol FAIL: HTTP Error 403: Forbidden
+RSS Moneycontrol FAIL: HTTP Error 403: Forbidden
 RSS Mint: OK, 35 items
-Google News FAIL (ACE): HTTP Error 429: Too Many Requests
-Google News: 81 of 85 symbols, 228 headlines
-PDF saar: 6 naye bane, 30 nahi bane, 0 pehle ke reuse (AI key: nahi)
-announcements.json: 25 symbols with announcements in last 3 days
-GROWW        BREAKOUT   IN_NEWS                            |  |  | Billionbrains Garage Ventures - Groww among 5 stocks showing White Marubozu Pattern
-BLS          BREAKOUT   EVENT_7D                           | 2026-12-22 Fund Raising |  | 
-URBANCO      BREAKOUT   IN_NEWS                            |  |  | Six Stocks To Buy Today, Dec 21: IRCTC, IndusInd Bank, Urban Company & More
-SBIFUNDS     BREAKOUT   IN_NEWS                            |  |  | SBI FUNDS MANAGEMENT LTD Share Price | SBI Funds Management Ltd. Share Price Today - SBI Funds Management Ltd. Stock Price Live N
-INDUSINDBK   BREAKOUT   IN_NEWS                            |  |  | Buzzing Stocks: Wipro, Reliance, PSP Projects, Bajaj Electricals, Hero MotoCorp, TCP, Mahi | Six Stocks To Buy Today, Dec 21: IRCTC, IndusInd Bank, Urban Company & More
-GRAPHITE     BREAKOUT   IN_NEWS                            |  |  | Sarytogan Graphite EBRD Raises Stake to 19.99% via Entitlement at $0.058 Per Share
-BIOCON       BREAKOUT   IN_NEWS                            |  |  | Biocon Limited Stock Price Prediction: Today, Tomorrow, Next Week (BIOCON/INR)
-NATCOPHARM   BREAKOUT   IN_NEWS                            |  |  | Natco Pharma Ltd. Technical Momentum Shifts Amid Mixed Market Signals
-GRANULES     BREAKOUT   IN_NEWS                            |  |  | RNA Granules Temporarily Restrain an Apoptosis-Linked Protein in Stressed Cells
-HONASA       BREAKOUT   IN_NEWS                            |  |  | Best smallcap stocks of 2026! HFCL, Honasa Consumer, and 8 others make the list. Own any?
-ANANDRATHI   BREAKOUT   IN_NEWS                            |  |  | Brokerage houses Anand Rathi, Centrum, others bullish on Shalimar Paints | Eternal, HDFC Bank & Anand Rathi: Are the Bulls Running Out of Road
-ALKEM        BREAKOUT   IN_NEWS                            |  |  | Alkem Laboratories - Positive Breakout: These 4 stocks closed above their 200-DMAs
-AEGISLOG     BREAKOUT   IN_NEWS                            |  |  | Trade Spotlight: How should you trade Avalon Technologies, Alkem Labs, Data Patterns, Aegi | Trade Spotlight: How should you trade Avalon Technologies, Alkem Labs, Data Patterns, Aegi
-UNIMECH      BREAKOUT   IN_NEWS                            |  |  | Unimech Aerospace hits 52-week high, gains 4%; MOFSL reiterates BUY rating
-AKUMS        BREAKOUT   NEW_ANNOUNCEMENT                   |  | 2026-12-19 Commencement of commercial production/operations | 
-TRENT        PULLBACK   IN_NEWS                            |  |  | Sensex rejig: Shriram Finance replaces Trent today on 30-stock index. Should you buy? | Top Gainers & Losers Today, December 21, 2026 at 12:00 PM IST: Trent Gains 2.10%, Adani En
-AXISBANK     PULLBACK   IN_NEWS                            |  |  | Weekly Recap: Axis Bank gets first Baa3.xg rating and Bernstein downgrades to Market Perfo
-TCS          PULLBACK   IN_NEWS                            |  |  | Rs 1.17 lakh crore wipeout! TCS, Adani Green, among top 10 biggest wealth eroders in 5 yea | TCS Share Price
-INDIGO       PULLBACK   NEW_ANNOUNCEMENT                   |  | 2026-12-19 General Updates | 
-TVSMOTOR     PULLBACK   IN_NEWS                            |  |  | TVS Motor Company Launches TVS King EV MAX Electric Three-Wheeler in Nepal
-HCLTECH      PULLBACK   IN_NEWS                            |  |  | Weekly Recap: HCL Technologies gets mixed ratings and scores 72 for AI and data
-UNIONBANK    PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-21 General Updates | Union Bank of India Share Price - Live NSE: UNIONBANK Stock Price & Chart | Top 3 stocks to buy on Mon, Dec 21: Stock market expert recommends Poly Medicure, ACI and 
-MOTHERSON    PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-19 General Updates | Samvardhana Motherson’s twin buys could power growth beyond auto components
-ASIANPAINT   PULLBACK   IN_NEWS                            |  |  | Asian Paints Ltd (ASIANPAINT: NSE) Stock price and news – Google Finance
-GAIL         PULLBACK   IN_NEWS                            |  |  | Stock to buy today: GAIL (India) (₹189.75) | Stock to buy today: GAIL (India) (₹189.75)
-JSWSTEEL     PULLBACK   NEW_ANNOUNCEMENT                   |  | 2026-12-20 Updates | 
-BRITANNIA    PULLBACK   IN_NEWS                            |  |  | Britannia Industries, Godrej Properties, Nykaa Q3 Results Today — Earnings Estimates
-UNITDSPR     PULLBACK   IN_NEWS                            |  |  | Allied Blenders, United Spirits among Karan Taurani’s top AlcoBev picks; prefers spirits o
-SBILIFE      PULLBACK   IN_NEWS                            |  |  | SBI Life Stock: Goldman Sachs keeps Buy with a ₹2,955 target after a management meeting on | Stocks to buy, sell, or hold today, December 21: HAL, SBI Life, Dr Reddy's Lab, others
-GODREJPROP   PULLBACK   IN_NEWS                            |  |  | Britannia Industries, Godrej Properties, Nykaa Q3 Results Today — Earnings Estimates
-ENGINERSIN   PULLBACK   IN_NEWS                            |  |  | Diffusion Engineers consolidated profit rises 36%, standalone falls 30% in Q1FY26 | Hy-Tech Engineers (NSEI:HTEL) - Stock Analysis
-DABUR        PULLBACK   IN_NEWS                            |  |  | DABUR Share Price Today - Dabur India on NSE/BSE | Sachin Budhraja Named CEO of Dabur International
-ABCAPITAL    PULLBACK   IN_NEWS                            |  |  | Dhabriya Polywood wins Rs 3.98 crore work order from Aditya Birla Group for window and doo
-GLAND        PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-19 General Updates | Price Action: Gland Pharma falls after USFDA EIR; media, defence stocks outperform
-TRUALT       DIP        NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-19 General Updates | TRUALT.BO interactive stock chart | TRUALT BIOENERGY LIMITED stock
-WAAREEENER   DIP        IN_NEWS                            |  |  | Premier, Waaree Energies, Emmvee Photovoltaic tank up to 12%; here's why | Waaree Energies, Premier Energies, Vikram Solar, other solar stocks tank up to 9%. What’s 
-TCIEXP       DIP        NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-21 Disclosures under Reg. 29(2) of SEBI (SAST) Regulations, 2011 | TCI Express promoters transfer 46,000 shares in open market deal
-KERNEX       DIP        NEW_ANNOUNCEMENT                   |  | 2026-12-19 Updates | 
-VOGL         DIP        IN_NEWS                            |  |  | Metal sector stocks today, December 21: Vedanta Oil and Gas plunges 7.61%, NMDC falls 1.94
-HDFCNIFTY    DIP        NEW_ANNOUNCEMENT                   |  | 2026-12-19 Reg. 90 (2) (a) - Movement in unit Capital of Schemes (listed) | 
-FREDUN       DIP        IN_NEWS                            |  |  | Brickwork Ratings Upgrades Fredun Pharmaceuticals’ Long-Term Rating to BWR A-/Stable and S
-PWL          DIP        NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-19 Acquisition | Stock to buy this week: Physicswallah shares up 25% in six months - SBI Securities sees fu
-ANGELONE     DIP        IN_NEWS                            |  |  | Here's why Angel One is bullish on Hindalco, Medanta, KFin Technologies
-PPLPHARMA    DIP        IN_NEWS                            |  |  | Deutsche Bank releases pledge on 7.53% Piramal Pharma shares after loan repayment
-COROMANDEL   DIP        IN_NEWS                            |  |  | Coromandel International Limited Stock Price Prediction: Today, Tomorrow, Next Week (COROM
-Symbols with no flags: 34. Top market headlines:
+Google News: 85 of 85 symbols, 239 headlines
+PDF saar: 21 naye bane, 7 nahi bane, 2 pehle ke reuse (AI key: nahi)
+announcements.json: 21 symbols with announcements in last 3 days
+GROWW        BREAKOUT   EVENT_UNKNOWN                      |  |  | 
+BLS          BREAKOUT   EVENT_UNKNOWN                      |  |  | 
+ATHERENERG   BREAKOUT   EVENT_UNKNOWN IN_NEWS              |  |  | Ather Energy Futures – Live Price Quote, Chart, OI & Performance | Ather Energy Share Price Today Near Peak: Price and Analysis
+URBANCO      BREAKOUT   EVENT_UNKNOWN IN_NEWS              |  |  | Six Stocks To Buy Today, Dec 21: IRCTC, IndusInd Bank, Urban Company & More | URBAN COMPANY LIMITED (URBANCO) 52 Week High Streak: Second Straight Session Near One-Year
+SBIFUNDS     BREAKOUT   EVENT_UNKNOWN IN_NEWS              |  |  | SBI FUNDS MANAGEMENT LTD Share Price - Live NSE: SBIFUNDS Stock Price & Chart | SBI Funds Management Ltd. Share Price Today - SBI Funds Management Ltd. Stock Price Live N
+INDUSINDBK   BREAKOUT   EVENT_UNKNOWN IN_NEWS              |  |  | Six Stocks To Buy Today, Dec 21: IRCTC, IndusInd Bank, Urban Company & More | Stocks to watch, Dec 21: Bank of Maharashtra, Kotak Bank, IndusInd Bank, Aurobindo Phama, 
+GRAPHITE     BREAKOUT   EVENT_UNKNOWN IN_NEWS              |  |  | Graphite India Share Price Today Down 5% | First Canadian Graphite Inc. (FCI) Receives $3.462M in Flow-Through Financing Subscription
+BIOCON       BREAKOUT   EVENT_UNKNOWN IN_NEWS              |  |  | Lupin vs Biocon Share: P/E, ROE and Q2 FY27 Profit Fall | Biocon Limited Stock Price Prediction: Today, Tomorrow, Next Week (BIOCON/INR)
+INDOMIM      BREAKOUT   EVENT_UNKNOWN IN_NEWS              |  |  | INDO-MIM LIMITED Share Price - Live NSE: INDOMIM Stock Price & Chart | INDO-MIM (NSEI:INDOMIM) - Stock Analysis
+NATCOPHARM   BREAKOUT   EVENT_UNKNOWN                      |  |  | 
+GRANULES     BREAKOUT   EVENT_UNKNOWN IN_NEWS              |  |  | Dr Shabnam Sinha Joins Granules India as Independent Director
+HONASA       BREAKOUT   EVENT_UNKNOWN IN_NEWS              |  |  | Best smallcap stocks of 2026! HFCL, Honasa Consumer, and 8 others make the list. Own any?
+SHAILY       BREAKOUT   EVENT_UNKNOWN IN_NEWS              |  |  | Shaily Engineering Plastics Ltd. 52 Week High Streak View
+CENTUM       BREAKOUT   EVENT_UNKNOWN                      |  |  | 
+SHREEJISPG   BREAKOUT   EVENT_UNKNOWN IN_NEWS              |  |  | Shreeji Shipping Glo Investor Analysis | StockIQ
+ANANDRATHI   BREAKOUT   EVENT_UNKNOWN IN_NEWS              |  |  | Brokerage houses Anand Rathi, Centrum, others bullish on Shalimar Paints | Eternal, HDFC Bank & Anand Rathi: Are the Bulls Running Out of Road
+ALKEM        BREAKOUT   EVENT_UNKNOWN IN_NEWS              |  |  | Alkem Laboratories Appoints Bipin Lokegaonkar As CISO
+AEGISLOG     BREAKOUT   EVENT_UNKNOWN IN_NEWS              |  |  | Trade Spotlight: How should you trade Avalon Technologies, Alkem Labs, Data Patterns, Aegi | Trade Spotlight: How should you trade Avalon Technologies, Alkem Labs, Data Patterns, Aegi
+ACE          BREAKOUT   EVENT_UNKNOWN IN_NEWS              |  | 2026-12-21 Analyst / Investor Meet | ACE Share Price Analysis 2027: Q2 Results, Levels and Risks | ACE Expands Its Defence Portfolio With New Orders: Can the Segment Become a Meaningful Con
+MEDANTA      BREAKOUT   EVENT_UNKNOWN IN_NEWS              |  |  | Brunel unveils plans for degree exploring global health and wellbeing challenges
+AETHER       BREAKOUT   EVENT_UNKNOWN NEW_ANNOUNCEMENT IN_NEWS |  | 2026-12-21 General | Aether Industries Ltd Hits All-Time High of Rs 2,074.40 as Momentum Builds Across Timefram
+TEMPSENS     BREAKOUT   EVENT_UNKNOWN NEW_ANNOUNCEMENT     |  | 2026-12-21 Change in Management | 
+UNIMECH      BREAKOUT   EVENT_UNKNOWN IN_NEWS              |  |  | Unimech Aerospace Eyes 15-25% Revenue From Semiconductors, Breaks Ground On Rs 320 Cr Plan | UNIMECH 52 Week High Streak: Second Straight Session
+SOLARA       BREAKOUT   EVENT_UNKNOWN IN_NEWS              |  |  | Solara Active Pharma Share Price Target 2027 to 2030
+AKUMS        BREAKOUT   EVENT_UNKNOWN IN_NEWS              |  |  | Akums Drugs moves up as its arm commences commercial production of OSD at new unit in Badd
+KALYANKJIL   PREBREAK   EVENT_UNKNOWN IN_NEWS              |  |  | Kalyan Jewellers India Stock Splits: Check Stock Splits History, Ratio, Face Value & Split
+MODEFENCE    PREBREAK   EVENT_UNKNOWN                      |  |  | 
+AEGISVOPAK   PREBREAK   EVENT_UNKNOWN IN_NEWS              |  |  | Aegis Vopak Share Price Analysis 2027: Q2, Levels, Risks | Aegis Vopak Terminals Ltd. Share Price: 52-week high update
+TRENT        PULLBACK   EVENT_UNKNOWN IN_NEWS              |  |  | Sensex rejig: Trent gains 3%, Shriram Finance slips post changes | Sensex rejig: Shriram Finance replaces Trent today on 30-stock index. Should you buy?
+AXISBANK     PULLBACK   EVENT_UNKNOWN IN_NEWS              |  |  | Axis Bank falls Monday, underperforms market | Axis Bank Ltd (AXISBANK) Financials: Income Statement, Balance Sheet and Cash Flow
+TCS          PULLBACK   EVENT_UNKNOWN IN_NEWS              |  |  | Rs 1.17 lakh crore wipeout! TCS, Adani Green, among top 10 biggest wealth eroders in 5 yea | Tata Consultancy Services slips Monday, underperforms competitors
+INDIGO       PULLBACK   EVENT_UNKNOWN                      |  |  | 
+TVSMOTOR     PULLBACK   EVENT_UNKNOWN IN_NEWS              |  |  | TVS Motor To Invest Rs 500 Cr In RCB Acquisition Consortium | TVS Motor bets on lifestyle ecosystem to accelerate premium motorcycle growth
+HCLTECH      PULLBACK   EVENT_UNKNOWN NEW_ANNOUNCEMENT IN_NEWS |  | 2026-12-21 Board Meeting | Weekly Recap: HCL Technologies gets mixed ratings and scores 72 for AI and data | HCL Technologies rises Monday, outperforms market
+UNIONBANK    PULLBACK   EVENT_UNKNOWN NEW_ANNOUNCEMENT IN_NEWS |  | 2026-12-21 General | City Union Bank shares sink 9% to 6-month low despite no bank-specific trigger; here's wha | City Union Bank Shares Crash 10% As RBI Tightens Gold Loan Rules, Triggering Biggest Fall 
+CHOLAFIN     PULLBACK   EVENT_UNKNOWN NEW_ANNOUNCEMENT IN_NEWS |  | 2026-12-21 Qualified Institutional Placement | Cholamandalam Investment and Finance launches QIP to raise ₹5,000 crore | Cholamandalam Investment & Finance launches QIP upto $541 mn in equity and CCD tranches
+MOTHERSON    PULLBACK   EVENT_UNKNOWN IN_NEWS              |  |  | Samvardhana Motherson’s twin buys could power growth beyond auto components | Samvardhana Motherson Share Price: IMI and Akebono Deals
+ASIANPAINT   PULLBACK   EVENT_UNKNOWN IN_NEWS              |  |  | Asian Paints Q2 Results: PAT Grows 7.5% YoY to Rs 1,068 Crore; Co. Declares Rs 5.75/Share  | Asian Paints Share Price Analysis 2027: Q2, Levels, Risks
+NAUKRI       PULLBACK   EVENT_UNKNOWN IN_NEWS              |  |  | Live Info Edge (India) Limited (NAUKRI/INR) Technical Analysis
+GAIL         PULLBACK   EVENT_UNKNOWN IN_NEWS              |  |  | Stock to buy today: GAIL (India) (₹189.75) | GAIL Share Price
+JSWSTEEL     PULLBACK   EVENT_UNKNOWN NEW_ANNOUNCEMENT IN_NEWS |  | 2026-12-21 Disclosures under Reg. 29(2) of SEBI (SAST) Regulations, 2011 | Hindustan Copper vs JSW Steel Share: Metal Profit Surge | JSW Steel Shares Fall 1.88% as Metals Sector Faces Selling Pressure
+BRITANNIA    PULLBACK   EVENT_UNKNOWN                      |  |  | 
+UNOMINDA     PULLBACK   EVENT_UNKNOWN                      |  |  | 
+POWERGRID    PULLBACK   EVENT_UNKNOWN IN_NEWS              |  |  | Power Grid board approves ₹10,000 crore unsecured loan from SBI | Power Grid Corp. of India rises Monday, outperforms market
+UNITDSPR     PULLBACK   EVENT_UNKNOWN IN_NEWS              |  |  | Allied Blenders, United Spirits among Karan Taurani’s top AlcoBev picks; prefers spirits o | Carlsberg IPO: Can Tuborg Maker Beat United Spirits, Radico, Other Rivals After Listing? C
+SBILIFE      PULLBACK   EVENT_UNKNOWN IN_NEWS              |  |  | SBI Life, Muthoot MCred Partner To Expand Insurance Reach | BEL retiree gets ₹63 less than promised pension; consumer court orders SBI Life, BEL to pa
+GODREJPROP   PULLBACK   EVENT_UNKNOWN                      |  |  | 
+OBEROIRLTY   PULLBACK   EVENT_UNKNOWN NEW_ANNOUNCEMENT IN_NEWS |  | 2026-12-21 Acquisition | Oberoi Realty to Fully Own Two JVs by December 31, 2026 | Oberoi Realty to acquire remaining stakes in Homexchange, Moveup Real Estate
+ENGINERSIN   PULLBACK   EVENT_UNKNOWN IN_NEWS              |  |  | Stocks Radar: Engineers India, GVK Power, PNB Housing, Quess Corp | Hy-Tech Engineers (NSEI:HTEL) - Stock Analysis
+DABUR        PULLBACK   EVENT_UNKNOWN NEW_ANNOUNCEMENT IN_NEWS |  | 2026-12-21 Allotment of Equity Shares | Dabur India DABUR Postal Ballot Results December 2026 | Sachin Budhraja Named CEO of Dabur International
+LALPATHLAB   PULLBACK   EVENT_UNKNOWN                      |  | 2026-12-21 Newspaper Publication | 
+ABCAPITAL    PULLBACK   EVENT_UNKNOWN NEW_ANNOUNCEMENT IN_NEWS |  | 2026-12-21 Postal Ballot | Aditya Birla Sun Life AMC Bonus Shares: Check Bonus History, Ratio Announcement, Record Re
+GLAND        PULLBACK   EVENT_UNKNOWN IN_NEWS              |  |  | Price Action: Gland Pharma falls after USFDA EIR; media, defence stocks outperform | Gland Pharma Trader Analysis | StockIQ
+RPEL         DIP        EVENT_UNKNOWN IN_NEWS              |  |  | Raghav Productivity Trader Analysis | StockIQ
+SCI          DIP        EVENT_UNKNOWN IN_NEWS              |  |  | Shipping Corporation of India Land & Assets Ltd Faces Bearish Momentum Amid Technical Dete | A 26.7% Year-to-Date Decline Pushes Shipping Corporation of India Land & Assets Ltd to Its
+RATEGAIN     DIP        EVENT_UNKNOWN                      |  |  | 
+ASIANENE     DIP        EVENT_UNKNOWN                      |  |  | 
+MANINFRA     DIP        EVENT_UNKNOWN                      |  |  | 
+LALITHAA     DIP        EVENT_UNKNOWN IN_NEWS              |  |  | LALITHAA JEWELLERY MART L Share Price | Lalithaa Jewellery Mart Ltd. Share Price Live Today
+TRUALT       DIP        EVENT_UNKNOWN                      |  |  | 
+WAAREEENER   DIP        EVENT_UNKNOWN IN_NEWS              |  |  | Why Are Solar Stocks Down Today: Premier Energies, Waaree Energies, and Emmvee Shares Fall | Waaree Energies, Premier Energies, Vikram Solar, other solar stocks tank up to 9%. What’s 
+TCIEXP       DIP        EVENT_UNKNOWN NEW_ANNOUNCEMENT IN_NEWS |  | 2026-12-21 Disclosures under Reg. 29(2) of SEBI (SAST) Regulations, 2011 | TCI Express Limited (NSE:TCIEXP) Discloses Inter-Se Transfer of 2,700 Shares Between Two P
+KERNEX       DIP        EVENT_UNKNOWN                      |  |  | 
+VOGL         DIP        EVENT_UNKNOWN IN_NEWS              |  |  | Vedanta Oil and Gas shares: Anil Agarwal-owned stock crashes 6%; opportunity to buy or wai | Vedanta Oil and Gas shares tank 8% to 52-week low; stock tumbles 15% in a month
+HIRECT       DIP        EVENT_UNKNOWN                      |  |  | 
+SATIN        DIP        EVENT_UNKNOWN NEW_ANNOUNCEMENT IN_NEWS |  | 2026-12-21 Analyst / Investor Meet | Satin Creditcare SATIN Analyst Day 2026 Key Highlights | Satin Creditcare Network Ltd. reports 100% cashless disbursement
+HDFCNIFTY    DIP        EVENT_UNKNOWN NEW_ANNOUNCEMENT     |  | 2026-12-21 Reg. 90 (2) (a) - Movement in unit Capital of Schemes (listed) | 
+FREDUN       DIP        EVENT_UNKNOWN IN_NEWS              |  |  | Brickwork Ratings Upgrades Fredun Pharmaceuticals' Long-Term Rating to BWR A-/Stable and S | Fredun Pharmaceuticals (BSE:539730) Rating Upgraded to A-/Stable and A2
+PWL          DIP        EVENT_UNKNOWN IN_NEWS              |  |  | PhysicsWallah Share Price Target 2027, 2028, 2029, 2030 | PhysicsWallah Acquires 30% College Vidya Stake, Plans Further Ownership Expansion
+CHOLAHLDNG   DIP        EVENT_UNKNOWN                      |  |  | 
+ANGELONE     DIP        EVENT_UNKNOWN IN_NEWS              |  |  | Here's why Angel One is bullish on Hindalco, Medanta, KFin Technologies | Want to invest in bonds? Angel One, Upstox widen fixed-income offerings
+PPLPHARMA    DIP        EVENT_UNKNOWN                      |  |  | 
+STALLION     DIP        EVENT_UNKNOWN                      |  |  | 
+COROMANDEL   DIP        EVENT_UNKNOWN                      |  |  | 
+BALKRISIND   DIP        EVENT_UNKNOWN                      |  |  | 
+FACT         DIP        EVENT_UNKNOWN                      |  |  | 
+MOCAPITAL    DIP        EVENT_UNKNOWN                      |  |  | 
+PASHUPATI    LOCKED     EVENT_UNKNOWN                      |  |  | 
+AURUM        LOCKED     EVENT_UNKNOWN                      |  |  | 
+Symbols with no flags: 0. Top market headlines:
+  [ET Markets] 6 IPOs to open for subscription this week to collectively raise Rs 4,089 crore. Check the list
+  [ET Markets] Patanjali Foods among 7 stocks that hit 52-week low and slipped up to 24% in a month
+  [ET Markets] Stocks to buy: Jefferies lists HDFC Bank, Groww among its 10 top stock picks for 2027
   [ET Markets] Stocks to buy in 2027: HDFC Bank, Nestle, and 4 others with up to 36% upside potential. Own any?
   [ET Markets] Raymond, KSH International among 5 smallcap stocks that turned every Rs 1 lakh into over Rs 2 lakh in 2026
   [ET Markets] Yes Bank among 5 stocks showing RSI trending up. Do you own any?
-  [ET Markets] Gold &amp; silver gain as dollar retreats; US inflation data, Fed rate outlook in focus: Gold Silver Rates Liv
+  [ET Markets] Gold, silver pare gains, slip up to 0.5%; US inflation data, Fed rate outlook in focus: Gold Silver Rates High
   [ET Markets] Rajiv Jain’s GQG faces test of conviction after $41 billion exodus
   [ET Markets] Groww among 5 stocks showing White Marubozu Pattern
   [ET Markets] Positive Trend: BSE among 6 stocks that closed above VWAP
   [ET Markets] Positive Breakout: These 4 stocks closed above their 200-DMAs
-  [ET Markets] Stock Market Live Updates: Sensex drops over 500 pts, Nifty below 25,550; PSU bank stocks lead losses
+  [ET Markets] Stock Market Highlights: Sensex settles 377 pts lower post CAS, Nifty below 25,600
   [ET Markets] 5 penny stocks plunge up to 66% in the last 1 year
   [ET Markets] Nifty stuck in 25,000-26,100 range; consolidation may likely continue
   [ET Markets] India's future growth hinges on effective mobilisation of savings, investments: NSE CEO
-  [ET Markets] Weight loss drug boom sends these 5 pharma stocks surging up to 145% in 2026. What lies ahead for the sector?
-  [ET Markets] Concurrent Gainers: 9 stocks gained for 5 days in a row
-  [ET Markets] Best smallcap stocks of 2026! HFCL, Honasa Consumer, and 8 others make the list. Own any?
 Note: flags come from public feeds and can be incomplete. Verify before acting. Not financial advice.

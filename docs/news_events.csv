@@ -1,74 +1,80 @@
 setup,symbol,flags,next_event,last_announcement,headlines
-BREAKOUT,WAKEFIT,none,,,
-BREAKOUT,XPROINDIA,none,,2026-12-17 Copy of Newspaper Publication,
-BREAKOUT,LUPIN,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-18 General Updates,"Market Trading Guide: Lupin, Allied Blenders among 5 stocks to buy on Thursday for strong  | Nifty prediction for Monday, December 21: Experts see pullback towards 26,000; Lupin, L&am"
-BREAKOUT,INA,EVENT_7D NEW_ANNOUNCEMENT,2026-12-18 Fund Raising,2026-12-18 Allotment of ESOP / ESPS,
-BREAKOUT,ANANDRATHI,IN_NEWS,,,"Brokerage houses Anand Rathi, Centrum, others bullish on Shalimar Paints | I-T Dept examining fund transfers between Anand Rathi Group businesses; company responds"
-BREAKOUT,SEDEMAC,IN_NEWS,,,Sedemac Mechatronics - Multibagger IPOs: 11 stocks deliver up to 200% gains in 2026; do yo | SEDEMAC Mechatronics Investor Analysis | StockIQ
-BREAKOUT,THELEELA,none,,,
-BREAKOUT,APLLTD,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-18 Press Release,Alembic Pharmaceuticals Limited gets final USFDA Riociguat approval | Alembic Pharmaceuticals Ltd. (APLLTD) 52 Week High Streak Builds for Second Straight Sessi
-BREAKOUT,AKUMS,none,,,
-BREAKOUT,SOLARA,NEW_ANNOUNCEMENT,,2026-12-18 Shareholders meeting,
-BREAKOUT,ARMEE,none,,,
-BREAKOUT,KIRLPNU,IN_NEWS,,,Kirloskar Pneumatic Investor Analysis | StockIQ
-BREAKOUT,MANOMAY,none,,,
-BREAKOUT,LAXMIDENTL,none,,,
-BREAKOUT,INOXINDIA,NEW_ANNOUNCEMENT,,2026-12-17 Options to purchase securities,
-BREAKOUT,BLS,EVENT_7D NEW_ANNOUNCEMENT IN_NEWS,2026-12-22 Fund Raising,2026-12-17 Board Meeting,BLS International Share Price Jumps 12.9% on Fundraise News | BLS International Services - ITC among 4 stocks closed above VWAP. Do you own any?
-BREAKOUT,ATHERENERG,IN_NEWS,,,"Ather Energy hits record high for third day, overbought on charts; here's what brokerages "
-BREAKOUT,ZYDUSLIFE,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-17 Press Release,"Zydus Lifesciences share price: Nomura sees further upside after USFDA, Canada regulatory  | Regulatory clearances, new drug launches to drive Zydus Lifesciences gains"
-BREAKOUT,GLENMARK,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-17 General Updates,Glenmark Pharma (NSEI:GLENMARK) Climbed While Profit Fell | Glenmark Pharmaceuticals - APL Apollo Tubes among 5 stocks flashing White Marubozu signal
-BREAKOUT,HUBTOWN,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-18 General Updates,Hubtown Share Price Today: Price Action and Fundamentals | Hubtown Ltd. 52 Week High Streak: Second Straight Session
-BREAKOUT,INDOMIM,IN_NEWS,,,INDO-MIM (NSEI:INDOMIM) - Stock Analysis
-BREAKOUT,HLEGLAS,NEW_ANNOUNCEMENT,,2026-12-18 Price movement,
-PREBREAK,COFORGE,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-16 Press Release,"IT Stocks in 2026: Coforge Gains, Infosys Falls 32%"
-PREBREAK,BEL,IN_NEWS,,,BEL bags fresh defence orders worth ₹755 crore | Avantel Limited Receives ₹2.18 Crore BEL Satcom Supply Order
-PREBREAK,TECHNOCRAF,IN_NEWS,,,Technocraft Ventures (NSEI:TECHNOCRAF) - Stock Analysis | Technocraft Ventures - Multibagger IPOs: 11 stocks deliver up to 200% gains in 2026; do yo
+BREAKOUT,GROWW,IN_NEWS,,,Billionbrains Garage Ventures - Groww among 5 stocks showing White Marubozu Pattern
+BREAKOUT,BLS,EVENT_7D,2026-12-22 Fund Raising,,
+BREAKOUT,ATHERENERG,none,,,
+BREAKOUT,URBANCO,IN_NEWS,,,"Six Stocks To Buy Today, Dec 21: IRCTC, IndusInd Bank, Urban Company & More"
+BREAKOUT,SBIFUNDS,IN_NEWS,,,SBI FUNDS MANAGEMENT LTD Share Price | SBI Funds Management Ltd. Share Price Today - SBI Funds Management Ltd. Stock Price Live N
+BREAKOUT,INDUSINDBK,IN_NEWS,,,"Buzzing Stocks: Wipro, Reliance, PSP Projects, Bajaj Electricals, Hero MotoCorp, TCP, Mahi | Six Stocks To Buy Today, Dec 21: IRCTC, IndusInd Bank, Urban Company & More"
+BREAKOUT,GRAPHITE,IN_NEWS,,,Sarytogan Graphite EBRD Raises Stake to 19.99% via Entitlement at $0.058 Per Share
+BREAKOUT,BIOCON,IN_NEWS,,,"Biocon Limited Stock Price Prediction: Today, Tomorrow, Next Week (BIOCON/INR)"
+BREAKOUT,INDOMIM,none,,,
+BREAKOUT,NATCOPHARM,IN_NEWS,,,Natco Pharma Ltd. Technical Momentum Shifts Amid Mixed Market Signals
+BREAKOUT,GRANULES,IN_NEWS,,,RNA Granules Temporarily Restrain an Apoptosis-Linked Protein in Stressed Cells
+BREAKOUT,HONASA,IN_NEWS,,,"Best smallcap stocks of 2026! HFCL, Honasa Consumer, and 8 others make the list. Own any?"
+BREAKOUT,SHAILY,none,,,
+BREAKOUT,CENTUM,none,,,
+BREAKOUT,SHREEJISPG,none,,,
+BREAKOUT,ANANDRATHI,IN_NEWS,,,"Brokerage houses Anand Rathi, Centrum, others bullish on Shalimar Paints | Eternal, HDFC Bank & Anand Rathi: Are the Bulls Running Out of Road"
+BREAKOUT,ALKEM,IN_NEWS,,,Alkem Laboratories - Positive Breakout: These 4 stocks closed above their 200-DMAs
+BREAKOUT,AEGISLOG,IN_NEWS,,,"Trade Spotlight: How should you trade Avalon Technologies, Alkem Labs, Data Patterns, Aegi | Trade Spotlight: How should you trade Avalon Technologies, Alkem Labs, Data Patterns, Aegi"
+BREAKOUT,ACE,none,,,
+BREAKOUT,MEDANTA,none,,,
+BREAKOUT,AETHER,none,,2026-12-21 Analysts/Institutional Investor Meet/Con. Call Updates,
+BREAKOUT,TEMPSENS,none,,,
+BREAKOUT,UNIMECH,IN_NEWS,,,"Unimech Aerospace hits 52-week high, gains 4%; MOFSL reiterates BUY rating"
+BREAKOUT,SOLARA,none,,,
+BREAKOUT,AKUMS,NEW_ANNOUNCEMENT,,2026-12-19 Commencement of commercial production/operations,
+PREBREAK,KALYANKJIL,none,,,
 PREBREAK,MODEFENCE,none,,,
-PREBREAK,CARERATING,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-18 Analysts/Institutional Investor Meet/Con. Call Updates,CARE Ratings Investor Analysis | StockIQ
-PULLBACK,BSE,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-18 Shareholders meeting,"BSE overhauls transaction and MPS charges from January 2027. All you need to know | Stock Market Highlights: Sensex ends 49 pts higher post CAS, Nifty near 25,650; Trent rise"
-PULLBACK,BHARTIARTL,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-18 Action(s) taken or orders passed,"Bharti Airtel closes 1.75% lower at ₹2,002.40 on NSE | Bharti Airtel pays ₹2.18 lakh DoT penalty for verification norms breach"
-PULLBACK,BAJFINANCE,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-16 Allotment of Securities,UBS issues #39;sell#39; tag on Bajaj Finance before housing unit board meet over listing | Smiti Holding pledges 4.03 Cr Asian Paints shares to Bajaj Finance
-PULLBACK,TATAELXSI,none,,,
-PULLBACK,INDHOTEL,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-18 Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company,"Indian Hotels, Lemon Tree, Ventive: Why Motilal Oswal is bullish on hospitality stocks, se | Indian Hotels Company Limited Faces ₹217.44 Crore Tax Demand"
-PULLBACK,TRENT,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-16 Trading Window,"Stock Market Highlights: Sensex ends 49 pts higher post CAS, Nifty near 25,650; Trent rise | Last day before BSE SENSEX rejig: Shriram Finance to replace Trent among top 30 stocks nex"
-PULLBACK,TVSMOTOR,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-18 Acquisition,TVS Motor completes 44.64% stake acquisition in Times Cricket LLP | TVS Motor Completes Acquisition of 44.64% Stake in Times Cricket
-PULLBACK,PNB,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-16 Action(s) taken or orders passed,"PSU Bank stocks rally on proposed FDI limit hike to 49%; Bank of India, PNB, SBI gain up t | Mumbai court declares Mehul Choksi ‘fugitive economic offender’ in Punjab National Bank fr"
-PULLBACK,PROTEAN,NEW_ANNOUNCEMENT,,2026-12-18 Change in Management,
-PULLBACK,JSWSTEEL,NEW_ANNOUNCEMENT,,2026-12-16 Record Date,
-PULLBACK,WOCKPHARMA,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-18 General,Wockhardt plans US launch of novel antibiotic Zaynich in April
-PULLBACK,GODREJPROP,IN_NEWS,,,"Phoenix Mills vs Godrej Properties Share: Q2 Profit, P/E, Returns | Godrej Properties stock: INR 100 billion Telangana plan"
-PULLBACK,BANKINDIA,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-18 Credit Rating,"PSU Bank stocks rally on proposed FDI limit hike to 49%; Bank of India, PNB, SBI gain up t | Reserve Bank of Australia Sells Nearly Half of Its Gold Reserves"
-PULLBACK,GRASIM,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-18 General Updates,Grasim Industries repays ₹400 crore commercial papers on maturity | Grasim Industries Says Kolkata NCLT Sanctions Composite Scheme
-PULLBACK,GLAND,IN_NEWS,,2026-12-18 Analysts/Institutional Investor Meet/Con. Call Updates,What Has Actually Changed At Gland Pharma (NSEI:GLAND) After A 103% Jump | Gland Pharma Trader Analysis | StockIQ
-PULLBACK,ASIANPAINT,NEW_ANNOUNCEMENT IN_NEWS,,"2026-12-16 Disclosures under Reg. 31(1) and 31(2) of SEBI (SAST) Regulations, 2011","Asian Paints Ltd. Stock 12‑Month Price Target Cut to INR 2,670.97, Implies 4% Upside | Smiti Holding pledges 4.03 Cr Asian Paints shares to Bajaj Finance"
-PULLBACK,GODREJCP,none,,,
-PULLBACK,DMART,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-16 General Updates,Radhakishan Damani-owned stock gets bearish call; brokerage sees shift in consumer habits 
-PULLBACK,IOC,EVENT_7D NEW_ANNOUNCEMENT IN_NEWS,2026-12-23 Dividend,2026-12-17 Press Release,Indian Oil Dividend 2026: IOC Board to Consider Interim Payout on 23 December; Check Divid | Indian Oil dividend 2026: IOC board meeting date announced; check yield & history
-PULLBACK,SYNGENE,none,,,
-PULLBACK,VEDPOWER,none,,,
-PULLBACK,ZENTEC,IN_NEWS,,,Waaree Renewable to Zen Technologies: 8 Stocks With Strong 5-Year EPS Growth of Up to 563%
-PULLBACK,OBEROIRLTY,IN_NEWS,,,Oberoi Realty Ltd is Rated Hold by MarketsMOJO | Oberoi Realty Investor Analysis | StockIQ
-PULLBACK,DABUR,IN_NEWS,,2026-12-17 Copy of Newspaper Publication,Delhi HC Issues Notice In Emami's Contempt Plea Against Dabur Over Continued Online Sale O
-PULLBACK,PGEL,IN_NEWS,,,PG Electroplast Investor Analysis | StockIQ
-DIP,MAHABANK,IN_NEWS,,2026-12-18 Copy of Newspaper Publication,"PSU Bank stocks rally on proposed FDI limit hike to 49%; Bank of India, PNB, SBI gain up t | Reserve Bank of Australia Sells Nearly Half of Its Gold Reserves"
-DIP,SCI,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-18 Registrar & Share Transfer Agent Update,Shipping Corporation of India SCI RTA Change Bigshare Services
-DIP,PATANJALI,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-16 Buyback,Patanjali Foods Stock Hits 52-Week Low After Buyback
-DIP,IGLSPIRITS,IN_NEWS,,,IGL Spirits Ltd 52 Week Low Streak: Key Data and Context
+PREBREAK,AEGISVOPAK,none,,,
+PULLBACK,TRENT,IN_NEWS,,,"Sensex rejig: Shriram Finance replaces Trent today on 30-stock index. Should you buy? | Top Gainers & Losers Today, December 21, 2026 at 12:00 PM IST: Trent Gains 2.10%, Adani En"
+PULLBACK,AXISBANK,IN_NEWS,,,Weekly Recap: Axis Bank gets first Baa3.xg rating and Bernstein downgrades to Market Perfo
+PULLBACK,TCS,IN_NEWS,,,"Rs 1.17 lakh crore wipeout! TCS, Adani Green, among top 10 biggest wealth eroders in 5 yea | TCS Share Price"
+PULLBACK,INDIGO,NEW_ANNOUNCEMENT,,2026-12-19 General Updates,
+PULLBACK,TVSMOTOR,IN_NEWS,,,TVS Motor Company Launches TVS King EV MAX Electric Three-Wheeler in Nepal
+PULLBACK,HCLTECH,IN_NEWS,,,Weekly Recap: HCL Technologies gets mixed ratings and scores 72 for AI and data
+PULLBACK,UNIONBANK,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-21 General Updates,"Union Bank of India Share Price - Live NSE: UNIONBANK Stock Price & Chart | Top 3 stocks to buy on Mon, Dec 21: Stock market expert recommends Poly Medicure, ACI and "
+PULLBACK,CHOLAFIN,none,,,
+PULLBACK,MOTHERSON,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-19 General Updates,Samvardhana Motherson’s twin buys could power growth beyond auto components
+PULLBACK,ASIANPAINT,IN_NEWS,,,Asian Paints Ltd (ASIANPAINT: NSE) Stock price and news – Google Finance
+PULLBACK,NAUKRI,none,,,
+PULLBACK,GAIL,IN_NEWS,,,Stock to buy today: GAIL (India) (₹189.75) | Stock to buy today: GAIL (India) (₹189.75)
+PULLBACK,JSWSTEEL,NEW_ANNOUNCEMENT,,2026-12-20 Updates,
+PULLBACK,BRITANNIA,IN_NEWS,,,"Britannia Industries, Godrej Properties, Nykaa Q3 Results Today — Earnings Estimates"
+PULLBACK,UNOMINDA,none,,,
+PULLBACK,POWERGRID,none,,,
+PULLBACK,UNITDSPR,IN_NEWS,,,"Allied Blenders, United Spirits among Karan Taurani’s top AlcoBev picks; prefers spirits o"
+PULLBACK,SBILIFE,IN_NEWS,,,"SBI Life Stock: Goldman Sachs keeps Buy with a ₹2,955 target after a management meeting on | Stocks to buy, sell, or hold today, December 21: HAL, SBI Life, Dr Reddy's Lab, others"
+PULLBACK,GODREJPROP,IN_NEWS,,,"Britannia Industries, Godrej Properties, Nykaa Q3 Results Today — Earnings Estimates"
+PULLBACK,OBEROIRLTY,none,,,
+PULLBACK,ENGINERSIN,IN_NEWS,,,"Diffusion Engineers consolidated profit rises 36%, standalone falls 30% in Q1FY26 | Hy-Tech Engineers (NSEI:HTEL) - Stock Analysis"
+PULLBACK,DABUR,IN_NEWS,,,DABUR Share Price Today - Dabur India on NSE/BSE | Sachin Budhraja Named CEO of Dabur International
+PULLBACK,LALPATHLAB,none,,2026-12-21 Copy of Newspaper Publication,
+PULLBACK,ABCAPITAL,IN_NEWS,,,Dhabriya Polywood wins Rs 3.98 crore work order from Aditya Birla Group for window and doo
+PULLBACK,GLAND,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-19 General Updates,"Price Action: Gland Pharma falls after USFDA EIR; media, defence stocks outperform"
+DIP,RPEL,none,,,
+DIP,SCI,none,,,
+DIP,RATEGAIN,none,,,
+DIP,ASIANENE,none,,,
+DIP,MANINFRA,none,,,
+DIP,LALITHAA,none,,,
+DIP,TRUALT,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-19 General Updates,TRUALT.BO interactive stock chart | TRUALT BIOENERGY LIMITED stock
+DIP,WAAREEENER,IN_NEWS,,,"Premier, Waaree Energies, Emmvee Photovoltaic tank up to 12%; here's why | Waaree Energies, Premier Energies, Vikram Solar, other solar stocks tank up to 9%. What’s "
+DIP,TCIEXP,NEW_ANNOUNCEMENT IN_NEWS,,"2026-12-21 Disclosures under Reg. 29(2) of SEBI (SAST) Regulations, 2011","TCI Express promoters transfer 46,000 shares in open market deal"
+DIP,KERNEX,NEW_ANNOUNCEMENT,,2026-12-19 Updates,
+DIP,VOGL,IN_NEWS,,,"Metal sector stocks today, December 21: Vedanta Oil and Gas plunges 7.61%, NMDC falls 1.94"
 DIP,HIRECT,none,,,
-DIP,LALITHAA,IN_NEWS,,,LALITHAA JEWELLERY MART L Share Price | Lalithaa Jewellery Mart Ltd. Share Price Live Today
-DIP,TRUALT,IN_NEWS,,,TruAlt Bioenergy Ltd Hits Intraday Low Amid Price Pressure | TruAlt Bioenergy Trader Analysis | StockIQ
-DIP,KFINTECH,none,,,
-DIP,ARIS,IN_NEWS,,,Arisinfra Solutions bags Rs 100 crore order from Arsh Greens and Eternity Group | Arisinfra Solutions Investor Analysis | StockIQ
-DIP,MARKSANS,IN_NEWS,,,"Marksans Pharma Q2FY27 Results: Revenue hits record ₹940 crore, EBITDA up 48%"
-DIP,GRSE,IN_NEWS,,,"Meson Valves wins Rs 23.55 crore order from Garden Reach Shipbuilders for Naval Project | GRSE-Built ‘Amini’ Joins the Indian Navy, Strengthening India’s Maritime Security"
-DIP,ITCHOTELS,IN_NEWS,,2026-12-18 ESOP/ESOS/ESPS,"Stocks to buy: IHCL, ITC Hotels, Leela and Chalet - Nomura turns bullish on 4 hotel stocks | ITC Hotels EPIQ Collection Exceeds 1,000 Keys, Adds 3 New Properties"
-DIP,ICIL,IN_NEWS,,,Indo Count Ind Trader Analysis | StockIQ
-DIP,GMMPFAUDLR,IN_NEWS,,,"Trade Spotlight: How should you trade Physicswallah, Blue Star, Alembic Pharma, GMM Pfaudl | GMM Pfaudler Trader Analysis | StockIQ"
-DIP,SONACOMS,NEW_ANNOUNCEMENT,,2026-12-16 Trading Window,
-DIP,WELSPUNLIV,none,,,
-DIP,INDOBORAX,NEW_ANNOUNCEMENT,,2026-12-18 General,
-DIP,QPOWER,none,,,
-DIP,FAZE3Q,none,,,
-LOCKED,PASHUPATI,IN_NEWS,,,Craft Emerging Market Fund acquires 3.55% stake in Pashupati Cotspin
+DIP,SATIN,none,,,
+DIP,HDFCNIFTY,NEW_ANNOUNCEMENT,,2026-12-19 Reg. 90 (2) (a) - Movement in unit Capital of Schemes (listed),
+DIP,FREDUN,IN_NEWS,,,Brickwork Ratings Upgrades Fredun Pharmaceuticals’ Long-Term Rating to BWR A-/Stable and S
+DIP,PWL,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-19 Acquisition,Stock to buy this week: Physicswallah shares up 25% in six months - SBI Securities sees fu
+DIP,CHOLAHLDNG,none,,,
+DIP,ANGELONE,IN_NEWS,,,"Here's why Angel One is bullish on Hindalco, Medanta, KFin Technologies"
+DIP,PPLPHARMA,IN_NEWS,,,Deutsche Bank releases pledge on 7.53% Piramal Pharma shares after loan repayment
+DIP,STALLION,none,,,
+DIP,COROMANDEL,IN_NEWS,,,"Coromandel International Limited Stock Price Prediction: Today, Tomorrow, Next Week (COROM"
+DIP,BALKRISIND,none,,,
+DIP,FACT,none,,,
+DIP,MOCAPITAL,none,,,
+LOCKED,PASHUPATI,none,,,
 LOCKED,AURUM,none,,,

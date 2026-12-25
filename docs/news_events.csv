@@ -1,88 +1,81 @@
 setup,symbol,flags,next_event,last_announcement,headlines
 BREAKOUT,GROWW,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-24 Trading Window,Billionbrains Garage Ventures Limited Market Cap – NSE:GROWW
 BREAKOUT,BLS,NEW_ANNOUNCEMENT,,2026-12-24 General Updates,
-BREAKOUT,ATHERENERG,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-24 Trading Window,Ather Energy ATHERENERG Trading Window Closure Jan 2027
-BREAKOUT,URBANCO,IN_NEWS,,,"Trade Spotlight: How should you trade Urban Company, eClerx Services, Medanta, Aegis Logis"
-BREAKOUT,SBIFUNDS,IN_NEWS,,,SBI Funds Management Ltd. | SBI FUNDS MANAGEMENT LTD Share Price
-BREAKOUT,INDUSINDBK,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-22 Board Meeting,"IndusInd Bank stock gains 4% in weak market, hits four-month high | Buzzing Stocks: Wipro, Reliance, PSP Projects, Bajaj Electricals, Hero MotoCorp, TCP, Mahi"
-BREAKOUT,GRAPHITE,IN_NEWS,,,"Abasca Resources Shares Rally with Uranium and Graphite Project Potential in Focus | Quantum Graphite Director Bruno Ruggiero Reports 153,497-Share On-Market Purchase for $57,"
-BREAKOUT,BIOCON,none,,,
-BREAKOUT,INDOMIM,IN_NEWS,,,INDO-MIM LIMITED Share Price - Live NSE: INDOMIM Stock Price & Chart | INDO-MIM (NSEI:INDOMIM) - Stock Analysis
+BREAKOUT,ATHERENERG,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-24 Trading Window,ATHER ENERGY LIMITED Option Chain
+BREAKOUT,URBANCO,none,,,
+BREAKOUT,SBIFUNDS,IN_NEWS,,,SBI FUNDS MANAGEMENT LTD Share Price | SBI Funds Management Ltd.
+BREAKOUT,INDUSINDBK,IN_NEWS,,,"IndusInd Bank stock gains 4% in weak market, hits four-month high | Buzzing Stocks: Wipro, Reliance, PSP Projects, Bajaj Electricals, Hero MotoCorp, TCP, Mahi"
+BREAKOUT,GRAPHITE,IN_NEWS,,,Abasca Resources Shares Rally with Uranium and Graphite Project Potential in Focus
+BREAKOUT,BIOCON,IN_NEWS,,,stock insights iifl finance biocon support icici bank dec24
+BREAKOUT,INDOMIM,none,,,
 BREAKOUT,NATCOPHARM,none,,,
 BREAKOUT,GRANULES,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-24 Trading Window,Live Granules India Limited (GRANULES/INR) Technical Analysis
-BREAKOUT,HONASA,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-24 Trading Window,Honasa Consumer Limited Market Cap – NSE:HONASA | Honasa Consumer HONASA Trading Window Closure Jan 2027
-BREAKOUT,SHAILY,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-24 Agreements,Shaily Engineering targets weight-loss drug market with Abu Dhabi facility; supplies to be | Shaily Engineering Plastics (NSE:SHAILY): Why Did It Extend a Loan to Its UAE Subsidiary?
-BREAKOUT,CENTUM,none,,,
+BREAKOUT,HONASA,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-24 Trading Window,Honasa Consumer Limited Market Cap – NSE:HONASA
+BREAKOUT,SHAILY,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-24 Agreements,Shaily Engineering targets weight-loss drug market with Abu Dhabi facility; supplies to be
+BREAKOUT,CENTUM,IN_NEWS,,,Centum Electronics Limited Market Cap – NSE:CENTUM
 BREAKOUT,SHREEJISPG,none,,,
-BREAKOUT,ANANDRATHI,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-23 Trading Window,Anand Rathi Share & Stock Brokers board approves reclassification of 16 entities | Anand Rathi Share and Stock Brokers Limited Market Cap – NSE:ARSSBL
-BREAKOUT,ALKEM,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-23 Trading Window,Alkem Laboratories Ltd. Market Cap – NSE:ALKEM
-BREAKOUT,AEGISLOG,IN_NEWS,,,"Trade Spotlight: How should you trade Urban Company, eClerx Services, Medanta, Aegis Logis | Aegis Logistics Ltd. (AEGISLOG) 52 Week High Streak: Consecutive High Analysis"
-BREAKOUT,ACE,IN_NEWS,,,"BEML to ACE: Which 4 equipment stocks can gain most from India’s Rs 11,000 cr push?"
-BREAKOUT,MEDANTA,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-22 Trading Window,PT Soho Global Health Tbk Market Cap – IDX:SOHO
+BREAKOUT,ANANDRATHI,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-23 Trading Window,"Anand Rathi Share & Stock Brokers board approves reclassification of 16 entities | Carlsberg India shares: Anand Rathi, Elara & 6 others initiate coverage; check price targe"
+BREAKOUT,ALKEM,NEW_ANNOUNCEMENT,,2026-12-23 Trading Window,
+BREAKOUT,AEGISLOG,none,,,
+BREAKOUT,ACE,none,,,
+BREAKOUT,MEDANTA,IN_NEWS,,,"Global Health Limited Market Cap – NSE:MEDANTA | Climate change is a 'global health emergency' and the harms are accelerating, Lancet repor"
 BREAKOUT,AETHER,none,,,
-BREAKOUT,TEMPSENS,IN_NEWS,,,Tempsens Instruments Trader Analysis | StockIQ
-BREAKOUT,UNIMECH,IN_NEWS,,,Unimech Aerospace reshuffles senior management amid restructuring
+BREAKOUT,TEMPSENS,IN_NEWS,,,TEMPSENS INSTRUMENTS (INDIA) L (TEMPSENS.BO) cash flow
+BREAKOUT,UNIMECH,none,,,
 BREAKOUT,SOLARA,NEW_ANNOUNCEMENT,,2026-12-24 Trading Window,
-BREAKOUT,AKUMS,IN_NEWS,,,Akums Drugs Q1FY27 net profit surges 56%; concall flags API turnaround
-PREBREAK,KALYANKJIL,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-22 Trading Window,"Ajit Mishra, Sacchitanand Uttekar share trading ideas: Kalyan Jewellers, IndusInd Bank, Pe"
+BREAKOUT,AKUMS,none,,,
+PREBREAK,KALYANKJIL,IN_NEWS,,,Kalyan Jewellers ties up with Nita Mukesh Ambani Cultural Centre to honour India’s artisti
 PREBREAK,MODEFENCE,none,,,
-PREBREAK,AEGISVOPAK,IN_NEWS,,,"Stock Picks Today: HAL, Carlsberg India, Jindal Steel, Aegis Vopak, Coromandel Internation | Aegis Vopak Terminals (AEGISVOPAK) 52 Week High Streak: Second Straight Session"
+PREBREAK,AEGISVOPAK,none,,,
 PULLBACK,TRENT,IN_NEWS,,,"Buy, Sell Or Hold: Aster DM, Havells, Tata Steel, Indian Overseas Bank, Lenskart, Trent —  | Radcliffe on Trent approves 10.5% parish council tax cut"
-PULLBACK,AXISBANK,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-23 Shareholders meeting,Axis Bank Share Price - Live NSE: AXISBANK Stock Price & Chart
-PULLBACK,TCS,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-23 Record Date,"Q3 Results Preview: TCS, Infosys, HCLTech, TechM: What does Motilal Oswal expects in Q3 am | Tata Consultancy Services Limited (TCS.NS) stock price, news, quote and history"
-PULLBACK,INDIGO,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-24 Action(s) taken or orders passed,InterGlobe Aviation INDIGO Trading Window Closure Q3 FY27 | InterGlobe Aviation Route Fares Surge Up To 60% On Holiday Demand
-PULLBACK,TVSMOTOR,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-24 Acquisition,TVS Motor Completes Full Acquisition of STPL Trading and Services | TVS Motor Company Limited Completes 100% STPL Acquisition
-PULLBACK,HCLTECH,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-22 Updates,"HCL Technologies Limited (HCLTECH.NS) stock price, news, quote and history"
-PULLBACK,UNIONBANK,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-24 General Updates,"RBI imposes ₹3,74,231 penalty on Union Bank over currency chest lapses"
+PULLBACK,AXISBANK,NEW_ANNOUNCEMENT,,2026-12-23 Shareholders meeting,
+PULLBACK,TCS,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-23 Record Date,"Tata Consultancy Services Limited (TCS.NS) stock price, news, quote and history | Tata Consultancy Services slips Thursday, outperforms competitors"
+PULLBACK,INDIGO,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-24 Action(s) taken or orders passed,Interglobe Aviation Share Price - Live NSE: INDIGO Stock Price & Chart | InterGlobe Aviation INDIGO Trading Window Closure Q3 FY27
+PULLBACK,TVSMOTOR,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-24 Acquisition,"TVS Motor completes acquisition of 100% equity shares in STPL Trading and Services Pvt Ltd | SEBI flags Sundaram-Clayton company secretary’s TVS Motor payroll, echoing Lakshmi Venu’s "
+PULLBACK,HCLTECH,IN_NEWS,,,"HCL Technologies Limited (HCLTECH.NS) stock price, news, quote and history | HCL Technologies falls Thursday, underperforms market"
+PULLBACK,UNIONBANK,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-24 General Updates,Union Bank of India Share Price - Live NSE: UNIONBANK Stock Price & Chart
 PULLBACK,CHOLAFIN,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-24 Qualified Institutional Placement,"Cholamandalam Investment closes QIP, allocates shares at ₹1,730 | Cholamandalam Investment closes Rs 2,300 crore QIP Dec 24"
-PULLBACK,MOTHERSON,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-24 Trading Window,Samvardhana Motherson's subsidiary acquires 50.1% stake in Rotary Connectors for ₹500.4 cr
+PULLBACK,MOTHERSON,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-24 General Updates,Samvardhana Motherson's subsidiary acquires 50.1% stake in Rotary Connectors for ₹500.4 cr | Samvardhana Motherson Postal Ballot Notice Published
 PULLBACK,ASIANPAINT,IN_NEWS,,2026-12-24 Copy of Newspaper Publication,"Sensex Today | Nifty 50 | Stock Market Highlights: Sensex ends 446 pts lower post CAS, Nif"
-PULLBACK,NAUKRI,IN_NEWS,,,"NAUKRI Option Chain: Live NSE Option Chain Data, OI & Price"
-PULLBACK,GAIL,none,,,
-PULLBACK,JSWSTEEL,NEW_ANNOUNCEMENT IN_NEWS,,"2026-12-22 Disclosures under Reg. 29(2) of SEBI (SAST) Regulations, 2011","Most Active Stocks Today: JSW Steel Falls 7%, Syngene Gains 3%"
+PULLBACK,NAUKRI,IN_NEWS,,,"NAUKRI Futures – Live Price Quote, Chart, OI & Performance"
+PULLBACK,GAIL,IN_NEWS,,,"GAIL, PNB, HAL: Best PSU stocks to buy before Budget in 2027;  check target prices | GAIL, PNB, HAL: Best PSU stocks to buy before Budget in 2027; check target prices"
+PULLBACK,JSWSTEEL,none,,,
 PULLBACK,BRITANNIA,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-24 Action(s) taken or orders passed,Britannia Industries receives ₹2.93 crore tax penalty for capital gains
-PULLBACK,UNOMINDA,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-24 Issue of Securities,Uno Minda completes full redemption of ₹100 crore commercial paper
-PULLBACK,POWERGRID,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-22 Trading Window,Biggest US Power Grid Proposes Plan to Regulators to Cut Wait Times for Data Center Power
+PULLBACK,UNOMINDA,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-24 Issue of Securities,Uno Minda completes full redemption of ₹100 crore commercial paper | Uno Minda Ltd Sees Sharp Open Interest Surge Amid Mixed Price Action
+PULLBACK,POWERGRID,IN_NEWS,,,"Generac’s ‘Bulk Power Overhang Is Over,’ Says Jefferies After DOE’s Power Grid Security Pr"
 PULLBACK,UNITDSPR,IN_NEWS,,,"Liquor stock United Spirits tanks 8%, trades near 52-week low; here's why | United Spirits Shares Sink to Rs 1,263 After RCB Sale"
-PULLBACK,SBILIFE,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-24 General Updates,"Sensex Today | Nifty 50 | Stock Market Highlights: Sensex ends 446 pts lower post CAS, Nif | Bank of India temporarily suspends fund transfer services after suspected cyber incident; "
+PULLBACK,SBILIFE,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-24 General Updates,"Sensex Today | Nifty 50 | Stock Market Highlights: Sensex ends 446 pts lower post CAS, Nif | BOI halts fund transfers after cyber scare; SBI Life flags security event"
 PULLBACK,GODREJPROP,none,,,
 PULLBACK,OBEROIRLTY,none,,,
-PULLBACK,ENGINERSIN,IN_NEWS,,,"How much does Nvidia pay? Software engineers can earn up to ₹4 crore, while VP of legal sa"
-PULLBACK,DABUR,NEW_ANNOUNCEMENT,,2026-12-23 Trading Window,
+PULLBACK,ENGINERSIN,IN_NEWS,,,Core4 Engineers Limited Share Price
+PULLBACK,DABUR,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-23 Trading Window,Dabur India Sees Sharp Open Interest Surge Amid Mixed Market Signals
 PULLBACK,LALPATHLAB,NEW_ANNOUNCEMENT,,2026-12-24 Trading Window,
-PULLBACK,ABCAPITAL,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-24 Trading Window,"Oswal Cables raises Rs 130.5 crore from Carnelian, Bandhan MF, Aditya Birla Sun Life AMC a"
-PULLBACK,GLAND,IN_NEWS,,,"Gland Pharma schedules investor meets with Premji Invest, Matthews for Dec 9-17"
-DIP,TECHNOCRAF,IN_NEWS,,,Technocraft Ventures (NSEI:TECHNOCRAF) - Stock Analysis
+PULLBACK,ABCAPITAL,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-24 Trading Window,"Aditya Birla Fashion and Retail receives ₹11.44 crore tax demand for ITC mismatches | Oswal Cables raises Rs 130.5 crore from Carnelian, Bandhan MF, Aditya Birla Sun Life AMC a"
+PULLBACK,GLAND,IN_NEWS,,,Gland Pharma Recalls Two Batches of Phytonadione Injectable Emulsion Due to Shattering Amp
+DIP,AGIIL,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-24 Press Release,"Shalimar Paints, Hubtown, Ratnaveer, AGI Infra tank up to 42% in 3 days"
+DIP,RATNAVEER,none,,,
+DIP,SUNSHINE,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-24 Price movement,SUNSHINE PICTURES LIMITED Share Price
+DIP,COMSYN,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-23 General Updates,Commercial Syn Bags Limited Market Cap – NSE:COMSYN
 DIP,MOTISONS,NEW_ANNOUNCEMENT,,2026-12-23 General,
-DIP,MOTISONS,NEW_ANNOUNCEMENT,,2026-12-23 General,
-DIP,COMSYN,NEW_ANNOUNCEMENT,,2026-12-23 General Updates,
-DIP,COMSYN,NEW_ANNOUNCEMENT,,2026-12-23 General Updates,
-DIP,HUBTOWN,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-23 Trading Window,"Shalimar Paints, Hubtown, Ratnaveer, AGI Infra tank up to 42% in 3 days | Ratnaveer Precision, Hubtown, AGI Infra, Motisons, Marsons hit lower circuit for third str"
-DIP,SUNSHINE,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-24 Price movement,SUNSHINE PICTURES LIMITED Share Price | SUNSHINE PICTURES Share Price News on Third-Day Decline
-DIP,SUNSHINE,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-24 Price movement,SUNSHINE PICTURES LIMITED Share Price | SUNSHINE PICTURES Share Price News on Third-Day Decline
-DIP,RATNAVEER,IN_NEWS,,2026-12-22 Rumour Verification - Regulation 30(11),"Stock Crash: AGI Infra, Ratnaveer Precision, Motisons shares tank another 10% after price "
-DIP,RATNAVEER,IN_NEWS,,2026-12-22 Rumour Verification - Regulation 30(11),"Stock Crash: AGI Infra, Ratnaveer Precision, Motisons shares tank another 10% after price "
-DIP,MARSONS,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-24 Shareholders meeting,"Marsons shareholders approve Rajiv Gupta as independent director | Ratnaveer Precision, Hubtown, AGI Infra, Motisons, Marsons hit lower circuit for third str"
-DIP,AGIIL,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-24 Press Release,"Shalimar Paints, Hubtown, Ratnaveer, AGI Infra tank up to 42% in 3 days | Bloodbath in 7 unlucky smallcaps: Why AGI Infra and others crashed up to 42% in 3 days"
-DIP,MANAKCOAT,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-22 Shareholders meeting,Manaksia Coated Metals & Industries Ltd Market Cap – NSE:MANAKCOAT
-DIP,SOUTHBANK,none,,2026-12-22 Analysts/Institutional Investor Meet/Con. Call Updates,
-DIP,RATEGAIN,NEW_ANNOUNCEMENT,,2026-12-22 Press Release,
-DIP,VOGL,IN_NEWS,,,"Metal sector stocks today, December 24: Vedanta Oil and Gas falls 3.44%, Welspun Corp drop"
-DIP,KTKBANK,IN_NEWS,,2026-12-22 General Updates,Karnataka Bank Ltd. Market Cap – BSE:KTKBANK
+DIP,SHALPAINTS,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-24 Trading Window,"Shalimar Paints, Hubtown, Ratnaveer, AGI Infra tank up to 42% in 3 days"
+DIP,TRAVELPLUS,none,,2026-12-23 Copy of Newspaper Publication,
+DIP,APOLLOPIPE,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-23 Trading Window,Apollo Pipes Ltd. Market Cap – NSE:APOLLOPIPE
 DIP,AONESTEELS,NEW_ANNOUNCEMENT,,2026-12-24 General Updates,
-DIP,WAAREEENER,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-24 Updates,Waaree Energies among 11 stocks that hit 52-week lows and slipped up to 22% in a month | Waaree Energies vs Vikram Solar vs Acme Solar: Top solar stock to buy as PM Surya Ghar por
-DIP,ASIANTILES,none,,,
-DIP,CRYSTALCP,IN_NEWS,,2026-12-22 Investor Presentation,CRYSTAL CROP PROTECTION L Share Price | Crystal Crop Protection Limited Market Cap – NSE:CRYSTALCP
-DIP,WAAREERTL,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-24 Bagging/Receiving of orders/contracts,Waaree Renewable Wins Transmission Order Due in FY 2028-29 | Waaree Renewable Technologies Back to Back 52 Week Lows
-DIP,SUDARSHAN,none,,,
-DIP,CEINSYS,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-24 Trading Window,Kanchan Bhalla Appointed Business Head – Product Domain at Ceinsys Tech
-DIP,BLUECLOUDS,NEW_ANNOUNCEMENT,,2026-12-22 Press Release,
-DIP,NEWGEN,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-24 Trading Window,Newgen Software NSE:NEWGEN Trading Window Closure Q3 FY27
-DIP,PATANJALI,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-24 General Updates,Patanjali Foods among 7 stocks that hit 52-week low and slipped up to 24% in a month | Patanjali Foods Faces Mustard Oil Sales Ban At Agra Depot
-DIP,HIRECT,IN_NEWS,,,Hirect Limited Market Cap – NSE:HIRECT
-DIP,TORNTPHARM,NEW_ANNOUNCEMENT,,2026-12-22 Updates,
-DIP,HIKAL,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-24 Trading Window,Hikal NSE:HIKAL Trading Window Closure January 2027
-DIP,JYOTHYLAB,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-24 Disclosure under SEBI Takeover Regulations,Jyothy Labs JYOTHYLAB Promoter Share Gift December 2026
-DIP,BLUESTONE,IN_NEWS,,,"BlueStone Jewellery Share Price Today: Growth Story, Q2 FY27 Results, Store Plans, Valuati"
+DIP,CRYSTALCP,IN_NEWS,,2026-12-23 Analysts/Institutional Investor Meet/Con. Call Updates,CRYSTAL CROP PROTECTION L Share Price
+DIP,JKSHAH,none,,,
+DIP,WAAREERTL,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-24 Bagging/Receiving of orders/contracts,Waaree Renewable Technologies Ltd subsidiary receives contracts | EquityBulls | Waaree Renewable Wins Transmission Order Due in FY 2028-29
+DIP,SOUTHBANK,IN_NEWS,,2026-12-24 Analysts/Institutional Investor Meet/Con. Call Updates,South Indian Bank (NSE:SOUTHBANK): What Came Out of Its Analyst Meet on 24 December 2026?
+DIP,RATEGAIN,none,,,
+DIP,BLUECLOUDS,none,,,
+DIP,HIRECT,none,,,
+DIP,FINCABLES,IN_NEWS,,,Finolex Cables Limited Market Cap – NSE:FINCABLES
+DIP,VOGL,none,,,
+DIP,WAAREEENER,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-24 Updates,Waaree Energies among 11 stocks that hit 52-week lows and slipped up to 22% in a month
+DIP,TIRUMALCHM,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-24 Updates,Thirumalai Chemicals Ltd. Share Price Today - Thirumalai Chemicals Ltd. Stock Price Live N | Thirumalai Chemicals TIRUMALCHM Promoter Reclassification 2026
+DIP,SAFARI,IN_NEWS,,,Safari Industries (India) Limited Market Cap – NSE:SAFARI
+DIP,PATANJALI,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-24 General Updates,Patanjali Foods among 7 stocks that hit 52-week low and slipped up to 24% in a month | PATANJALI Share Price Today - Patanjali Foods on NSE/BSE
+DIP,MFSL,IN_NEWS,,,Max Financial Services Sees Significant Open Interest Surge Amid Mixed Market Signals
+DIP,KRSNAA,none,,,
+DIP,SHRIPISTON,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-23 Trading Window,"SPR Auto Technologies Ltd Market Cap – NSE:SHRIPISTON | New Year 2027 Stock Picks: BSE, Tech Mahindra, Adani Ports to SPR Auto - 10 stocks MOFSL r"
 LOCKED,PASHUPATI,IN_NEWS,,,Pashupati Cotspin Ltd. Market Cap – NSE:PASHUPATI
 LOCKED,AURUM,none,,,

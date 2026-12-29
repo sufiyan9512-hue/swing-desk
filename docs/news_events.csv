@@ -1,89 +1,89 @@
 setup,symbol,flags,next_event,last_announcement,headlines
-BREAKOUT,GROWW,EVENT_UNKNOWN,,,
-BREAKOUT,BLS,EVENT_UNKNOWN,,2026-12-28 Closure of Trading Window,
-BREAKOUT,ATHERENERG,EVENT_UNKNOWN,,,
-BREAKOUT,URBANCO,EVENT_UNKNOWN NEW_ANNOUNCEMENT,,2026-12-29 Closure of Trading Window,
-BREAKOUT,SBIFUNDS,EVENT_UNKNOWN,,,
-BREAKOUT,INDUSINDBK,EVENT_UNKNOWN IN_NEWS,,,"Buzzing Stocks: Wipro, Reliance, PSP Projects, Bajaj Electricals, Hero MotoCorp, TCP, Mahi"
-BREAKOUT,GRAPHITE,EVENT_UNKNOWN,,2026-12-28 Closure of Trading Window,
-BREAKOUT,BIOCON,EVENT_UNKNOWN,,,
-BREAKOUT,INDOMIM,EVENT_UNKNOWN NEW_ANNOUNCEMENT,,2026-12-28 Closure of Trading Window,
-BREAKOUT,NATCOPHARM,EVENT_UNKNOWN NEW_ANNOUNCEMENT,,2026-12-28 Closure of Trading Window,
-BREAKOUT,GRANULES,EVENT_UNKNOWN,,,
-BREAKOUT,HONASA,EVENT_UNKNOWN,,,
-BREAKOUT,SHAILY,EVENT_UNKNOWN,,,
-BREAKOUT,CENTUM,EVENT_UNKNOWN,,,
-BREAKOUT,SHREEJISPG,EVENT_UNKNOWN,,,
-BREAKOUT,ANANDRATHI,EVENT_UNKNOWN,,,
-BREAKOUT,ALKEM,EVENT_UNKNOWN,,,
-BREAKOUT,AEGISLOG,EVENT_UNKNOWN NEW_ANNOUNCEMENT,,2026-12-28 General,
-BREAKOUT,ACE,EVENT_UNKNOWN,,,
-BREAKOUT,MEDANTA,EVENT_UNKNOWN,,,
-BREAKOUT,AETHER,EVENT_UNKNOWN,,,
-BREAKOUT,TEMPSENS,EVENT_UNKNOWN NEW_ANNOUNCEMENT,,2026-12-29 Change in Management,
-BREAKOUT,UNIMECH,EVENT_UNKNOWN,,,
-BREAKOUT,SOLARA,EVENT_UNKNOWN,,,
-BREAKOUT,AKUMS,EVENT_UNKNOWN,,,
-PREBREAK,KALYANKJIL,EVENT_UNKNOWN,,,
-PREBREAK,MODEFENCE,EVENT_UNKNOWN,,,
-PREBREAK,AEGISVOPAK,EVENT_UNKNOWN NEW_ANNOUNCEMENT,,2026-12-28 General,
-PULLBACK,TRENT,EVENT_UNKNOWN,,,
-PULLBACK,AXISBANK,EVENT_UNKNOWN NEW_ANNOUNCEMENT IN_NEWS,,2026-12-27 General,Axis Bank shares decline after lender reports cyber security incident
-PULLBACK,TCS,EVENT_UNKNOWN IN_NEWS,,,TCS and Infosys among 5 stocks with highest dividend yield. Check these income generators
-PULLBACK,INDIGO,EVENT_UNKNOWN NEW_ANNOUNCEMENT,,2026-12-28 General,
-PULLBACK,TVSMOTOR,EVENT_UNKNOWN,,,
-PULLBACK,HCLTECH,EVENT_UNKNOWN,,,
-PULLBACK,UNIONBANK,EVENT_UNKNOWN,,,
-PULLBACK,CHOLAFIN,EVENT_UNKNOWN,,,
-PULLBACK,MOTHERSON,EVENT_UNKNOWN,,,
-PULLBACK,ASIANPAINT,EVENT_UNKNOWN NEW_ANNOUNCEMENT,,2026-12-29 General,
-PULLBACK,NAUKRI,EVENT_UNKNOWN NEW_ANNOUNCEMENT,,2026-12-29 General,
-PULLBACK,GAIL,EVENT_UNKNOWN,,,
-PULLBACK,JSWSTEEL,EVENT_UNKNOWN NEW_ANNOUNCEMENT,,2026-12-29 Closure of Trading Window,
-PULLBACK,BRITANNIA,EVENT_UNKNOWN NEW_ANNOUNCEMENT,,2026-12-28 Allotment of Warrants,
-PULLBACK,UNOMINDA,EVENT_UNKNOWN NEW_ANNOUNCEMENT IN_NEWS,,2026-12-28 General,"Havells, Uno Minda among three stock trading ideas by Geojit's Anand James"
-PULLBACK,POWERGRID,EVENT_UNKNOWN,,,
-PULLBACK,UNITDSPR,EVENT_UNKNOWN,,2026-12-28 Closure of Trading Window,
-PULLBACK,SBILIFE,EVENT_UNKNOWN NEW_ANNOUNCEMENT,,2026-12-28 General,
-PULLBACK,GODREJPROP,EVENT_UNKNOWN,,,
-PULLBACK,OBEROIRLTY,EVENT_UNKNOWN,,,
-PULLBACK,ENGINERSIN,EVENT_UNKNOWN,,2026-12-28 Closure of Trading Window,
-PULLBACK,DABUR,EVENT_UNKNOWN,,,
-PULLBACK,LALPATHLAB,EVENT_UNKNOWN,,,
-PULLBACK,ABCAPITAL,EVENT_UNKNOWN NEW_ANNOUNCEMENT,,2026-12-28 Allotment of Equity Shares,
-PULLBACK,GLAND,EVENT_UNKNOWN,,,
-DIP,HUBTOWN,EVENT_UNKNOWN IN_NEWS,,2026-12-28 General,"Hubtown stock tanks 51% in four days, nears 52-week low; here's why"
-DIP,MARSONS,EVENT_UNKNOWN,,,
-DIP,AGIIL,EVENT_UNKNOWN,,,
-DIP,RATNAVEER,EVENT_UNKNOWN,,,
-DIP,SUNSHINE,EVENT_UNKNOWN NEW_ANNOUNCEMENT,,2026-12-28 General,
-DIP,MOTISONS,EVENT_UNKNOWN,,,
-DIP,ONEPOINT,EVENT_UNKNOWN,,,
-DIP,GCSL,EVENT_UNKNOWN,,,
-DIP,GCSL,EVENT_UNKNOWN,,,
-DIP,CYIENTDLM,EVENT_UNKNOWN IN_NEWS,,,"Cyient DLM share price plunges 35% in 2 days, hits 5-month low; here's why | Cyient DLM shares have crashed over 35% in the past three trading sessions…lets understand"
-DIP,BLSPOLY,EVENT_UNKNOWN,,,
-DIP,AONESTEELS,EVENT_UNKNOWN NEW_ANNOUNCEMENT,,2026-12-28 Closure of Trading Window,
-DIP,FOODLINK,EVENT_UNKNOWN,,2026-12-28 Closure of Trading Window,
-DIP,MONEYVIEW,EVENT_UNKNOWN,,2026-12-28 Closure of Trading Window,
-DIP,DREDGECORP,EVENT_UNKNOWN NEW_ANNOUNCEMENT,,2026-12-29 Change in Management,
-DIP,EIEL,EVENT_UNKNOWN,,2026-12-29 Closure of Trading Window,
-DIP,WAAREERTL,EVENT_UNKNOWN NEW_ANNOUNCEMENT,,2026-12-29 Credit Rating,
-DIP,TRAVELPLUS,EVENT_UNKNOWN,,2026-12-29 Earnings Call Transcript,
-DIP,TONBO,EVENT_UNKNOWN,,,
-DIP,GMMPFAUDLR,EVENT_UNKNOWN,,,
-DIP,BLUECLOUDS,EVENT_UNKNOWN NEW_ANNOUNCEMENT,,2026-12-28 Outcome without intimation,
-DIP,RATEGAIN,EVENT_UNKNOWN,,2026-12-28 Closure of Trading Window,
-DIP,TEGA,EVENT_UNKNOWN,,,
-DIP,FINCABLES,EVENT_UNKNOWN NEW_ANNOUNCEMENT,,2026-12-29 General,
-DIP,VOGL,EVENT_UNKNOWN NEW_ANNOUNCEMENT,,2026-12-28 Resignation of Chief Financial Officer (CFO),
-DIP,HIRECT,EVENT_UNKNOWN,,2026-12-29 Closure of Trading Window,
-DIP,ASIANTILES,EVENT_UNKNOWN,,2026-12-28 Closure of Trading Window,
-DIP,SOUTHBANK,EVENT_UNKNOWN NEW_ANNOUNCEMENT,,2026-12-28 Allotment of ESOP / ESPS,
-DIP,THELEELA,EVENT_UNKNOWN,,2026-12-29 Closure of Trading Window,
-DIP,ACI,EVENT_UNKNOWN,,,
-DIP,METROPOLIS,EVENT_UNKNOWN,,,
-DIP,ECLERX,EVENT_UNKNOWN,,2026-12-29 Closure of Trading Window,
-DIP,SUDEEPPHRM,EVENT_UNKNOWN NEW_ANNOUNCEMENT,,2026-12-28 Press Release / Media Release,
-LOCKED,PASHUPATI,EVENT_UNKNOWN,,,
-LOCKED,AURUM,EVENT_UNKNOWN,,,
+BREAKOUT,GROWW,none,,,
+BREAKOUT,BLS,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-28 Trading Window,"BLS International Q2FY27 Results: Revenue up 32% YoY; FY30 target set at ₹6,500 crore | Sypha AI and BLS International Partner on Visa Technology Upgrade"
+BREAKOUT,ATHERENERG,IN_NEWS,,,"Ather Energy Q2FY27 Results: Turns profitable, capacity to hit 11.4 lakh units | Ather Energy to host investor meet from June 24 to June 26"
+BREAKOUT,URBANCO,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-29 Trading Window,Urban Company Share Price Target at Rs 235: Motilal Oswal Stock Research
+BREAKOUT,SBIFUNDS,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-29 Trading Window,"SBI FUNDS MANAGEMENT LTD Share Price | SBI Funds Management Ltd Share Price Today,, SBIFUNDS Share Price NSE, BSE"
+BREAKOUT,INDUSINDBK,IN_NEWS,,,"Buzzing Stocks: Wipro, Reliance, PSP Projects, Bajaj Electricals, Hero MotoCorp, TCP, Mahi | IndusInd Bank falls Tuesday, underperforms market"
+BREAKOUT,GRAPHITE,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-28 Trading Window,Graphite Miners News For The Month Of December 2026 | Nouveau Monde Graphite: The Next Catalyst Investors Cannot Ignore (TSX:NOU)
+BREAKOUT,BIOCON,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-29 Trading Window,"F&O Trading Gets Costlier: BSE Adds Anand Rathi, Godrej Properties, Biocon Among Others To"
+BREAKOUT,INDOMIM,NEW_ANNOUNCEMENT,,2026-12-28 Trading Window,
+BREAKOUT,NATCOPHARM,NEW_ANNOUNCEMENT,,2026-12-28 Trading Window,
+BREAKOUT,GRANULES,IN_NEWS,,,"Granules India Q2FY27 Results: Net profit up 39% YoY to ₹1,818 crore"
+BREAKOUT,HONASA,IN_NEWS,,,"Honasa Consumer - Brokerages' choice: Kotak Neo, Motilal Oswal, ICICI Direct pick 15 stock"
+BREAKOUT,SHAILY,IN_NEWS,,,Strong Momentum Meets Stretched Valuations as Shaily Engineering Plastics Ltd Reaches All-
+BREAKOUT,CENTUM,IN_NEWS,,,"Sigma Advanced, MTAR Technologies, Centum Electronics: Defence stocks rise up to 400% in 2"
+BREAKOUT,SHREEJISPG,IN_NEWS,,,Shreeji Shipping Global Share Price Fall Streak and
+BREAKOUT,ANANDRATHI,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-29 Board Meeting,Anand Rathi Share Price Near Low: Fundamentals and Sector
+BREAKOUT,ALKEM,IN_NEWS,,2026-12-29 Analysts/Institutional Investor Meet/Con. Call Updates,Alkem Laboratories Schedules Face-To-Face Investor Meetings With Citigroup And Nippon Life
+BREAKOUT,AEGISLOG,NEW_ANNOUNCEMENT,,2026-12-28 General Updates,
+BREAKOUT,ACE,NEW_ANNOUNCEMENT,,2026-12-29 Trading Window,
+BREAKOUT,MEDANTA,IN_NEWS,,,"Age-Related Disease Burden Falls, but Global Health Disparities Widen: New Study | Parl panel seeks global health insurance portability under Heal in India"
+BREAKOUT,AETHER,IN_NEWS,,,Aether Industries Share Price Near All-Time High Analysis
+BREAKOUT,TEMPSENS,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-29 Change in Auditors,"Tempsens Instruments (India) Share Price, Stock Price Today - NSE/BSE Live"
+BREAKOUT,UNIMECH,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-29 Trading Window,Unimech Aerospace UNIMECH Trading Window Closed Q3 FY27
+BREAKOUT,SOLARA,none,,,
+BREAKOUT,AKUMS,none,,,
+PREBREAK,KALYANKJIL,IN_NEWS,,,"Gold rate today Tanishq vs Malabar vs Kalyan Jewellers December 29, Tuesday: Check 22k gol"
+PREBREAK,MODEFENCE,none,,,
+PREBREAK,AEGISVOPAK,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-28 General Updates,Aegis Vopak Terminals - Syrma SGS Technology among 6 stocks closing above VWAP
+PULLBACK,TRENT,IN_NEWS,,,"Trent, Bajaj Auto, BEL, Tata Consumer top gainers and losers on Nifty and Sensex on Tuesda | Brandon “Trent” Harrison — The Exponent Telegram"
+PULLBACK,AXISBANK,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-27 General Updates,AXISBANK Share Price Today - Axis Bank on NSE/BSE | REG - Axis Bank Ltd Axis Bank Ltd (AXBA) - Updates
+PULLBACK,TCS,IN_NEWS,,2026-12-29 Copy of Newspaper Publication,"TCS and Infosys among 5 stocks with highest dividend yield. Check these income generators | Tata Group's 2026 roller coaster:  ₹3 lakh crore market-cap loss, TCS selloff and 10 defin"
+PULLBACK,INDIGO,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-29 Action(s) taken or orders passed,"InterGlobe Aviation FY26 Net Loss Narrows; Q4 EBITDA Margin Drops to 3.3% | Buy InterGlobe Aviation Ltd for the Target 6,900 by Emkay Global Financial Services Ltd"
+PULLBACK,TVSMOTOR,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-29 Trading Window,"Stocks to buy today: TVS Motor, Bajaj Finance, Cummins India and Swiggy among analysts' to | TVS Motor to M&M: January price hikes are coming—Will they save mass-market auto margins?"
+PULLBACK,HCLTECH,IN_NEWS,,,"HCL Technologies Files BRSR, Schedules 34th AGM on August 12, 2026 | HCL Technologies Share Price - Live NSE: HCLTECH Stock Price & Chart"
+PULLBACK,UNIONBANK,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-29 Appointment,"Union Bank of India eyes $1 billion infrastructure bond sale, bankers say | Union Bank of India eyes $1 billion infrastructure bond sale, bankers say"
+PULLBACK,CHOLAFIN,IN_NEWS,,,Hogan Lovells Cadwalader advises on the US$540 million QIP of Cholamandalam Investment and | Cholamandalam Investment & Finance Sees Significant Open Interest Surge Amid Mixed Market 
+PULLBACK,MOTHERSON,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-29 General Updates,"M&M, Samvardhana Motherson, Tata Motors CV: BofA Picks Four Auto Stocks As Growth Moderate | Samvardhana Motherson Updates Paraguay Deal Completion Date"
+PULLBACK,ASIANPAINT,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-29 Action(s) taken or orders passed,"Smiti Holding pledges 4.03 Cr Asian Paints shares to Bajaj Finance | Asian Paints (India) falls Tuesday, underperforms market"
+PULLBACK,NAUKRI,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-29 Updates,"Attack after attack! Info Edge shares in focus after firm becomes latest to report cyberat | Stocks to Watch Today: Info Edge, Bharat Forge, FSN E-Commerce, Shipping Corporation and M"
+PULLBACK,GAIL,IN_NEWS,,,"Carlsberg India, OYO, Servotech, Delta Corp, HUDCO, Emami, Moneyview, GAIL Share में क्या "
+PULLBACK,JSWSTEEL,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-29 Trading Window,"Vedanta, Tata Steel, Hindalco, JSW Steel, SAIL: Check fresh price targets for top metal st"
+PULLBACK,BRITANNIA,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-29 Trading Window,"Britannia Industries Names MUFG Intime India as New RTA Effective Dec. 28, 2026"
+PULLBACK,UNOMINDA,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-29 Action(s) initiated or orders passed,"Havells, Uno Minda among three stock trading ideas by Geojit's Anand James | UNO Minda - Dr. Reddy's Laboratories among 3 stocks showing White Marubozu Pattern. Do you"
+PULLBACK,POWERGRID,IN_NEWS,,,"POWERGRID promotes Sunil Kumar to Executive Director | Power Grid Corp. of India falls Tuesday, outperforms competitors"
+PULLBACK,UNITDSPR,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-28 Trading Window,"Export Of Alcoholic Liquor Is Zero-Rated, United Spirits Entitled To Input Tax Refund: GST | United Spirits Announces Trading Window Closure From Jan. 1, 2027, Until 48 Hours After Qu"
+PULLBACK,SBILIFE,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-29 Trading Window,SBI Life profit surges 22% in Q1FY27 on premium growth | SBI Life Insurance SBILIFE Trading Window Closure Jan 2027
+PULLBACK,GODREJPROP,IN_NEWS,,,"Godrej Properties approves amalgamation of housing subsidiary | F&O Trading Gets Costlier: BSE Adds Anand Rathi, Godrej Properties, Biocon Among Others To"
+PULLBACK,OBEROIRLTY,none,,,
+PULLBACK,ENGINERSIN,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-29 Change in Management,"Harsha Engineers Q4 FY26 Earnings Call: Engineering Revenue at ₹382 Cr, Solar at ₹183 Cr | AESTHETIK ENGINEERS LTD (AESTHETIK-SM.NS) Stock Price, News, Quote & History"
+PULLBACK,DABUR,IN_NEWS,,,Zaggle Prepaid shares jump 4% after deal with Dabur India for Zaggle Zoyer platform | Zaggle gains on entering into agreement with Dabur India
+PULLBACK,LALPATHLAB,none,,,
+PULLBACK,ABCAPITAL,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-28 Allotment of Securities,Aditya Birla Closes $1.8 Billion Sprng Energy Deal | Is upskilling becoming obsolete? Aditya Birla Group and Sun Pharma leaders on AI at work
+PULLBACK,GLAND,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-29 Trading Window,"Pharma Stocks Rally Over 35% in 2026; Outperform Nifty as Divi's Labs, Laurus Labs and Gla | Gland Pharma approves staged US$10 million JTW investment"
+DIP,HUBTOWN,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-28 Action(s) initiated or orders passed,"Hubtown shares continue to dwindle, crack 53% in five sessions; what's next for this small | Hubtown Share Price Target 2027 to 2030"
+DIP,MARSONS,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-29 Trading Window,"Marsons Ltd. Share Price Near 52-Week Low, Price Action | Marsons Lower Circuit Streak: Day 2 Price and Data"
+DIP,AGIIL,IN_NEWS,,,AGI Infra Share Price hits fresh 52-week low; valuation | AGI Infra Ltd Opens 10% Lower in Sharp Gap Down as Technicals Point to Further Weakness
+DIP,RATNAVEER,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-29 Trading Window,"Ratnaveer Precision targets ₹3,914 crore revenue and ₹775 crore EBITDA by FY29 | Ratnaveer Precision approves ₹329.99 crore rights issue allotment"
+DIP,SUNSHINE,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-29 Price movement,SUNSHINE PICTURES LIMITED Share Price | SUNSHINE Share Price Today - Sunshine Pictures on NSE/BSE
+DIP,MOTISONS,IN_NEWS,,,"Motisons Jewellers Upper Circuit Today: Price, Data and Peers | Motisons Jewellers Ltd Locks at Upper Circuit With 9.99% Gain — Buyers Queue, Sellers Abse"
+DIP,ONEPOINT,IN_NEWS,,,One Point One Solutions (ONEPOINT) Share Price Fall Streak: 2nd Straight Decline | One Point One Solutions Ltd Sees Technical Momentum Shift Amid Sharp Price Correction
+DIP,GCSL,IN_NEWS,,,Gretex Corporate Services Share Price Fall Streak Explained | Top Losers Today 29 Dec 2026: Gretex Corporate falls 19.99%
+DIP,GCSL,IN_NEWS,,,Gretex Corporate Services Share Price Fall Streak Explained | Top Losers Today 29 Dec 2026: Gretex Corporate falls 19.99%
+DIP,CYIENTDLM,IN_NEWS,,,"Cyient DLM shares have crashed over 35% in the past three trading sessions…lets understand | Cyient DLM shares crash 42% in 3 days; ₹1,790 crore m-cap gone; what went wrong? Should yo"
+DIP,BLSPOLY,IN_NEWS,,,BLS POLYMERS LIMITED Share Price | BLS Polymers Ltd. Share Price Today - BLS Polymers Ltd. Stock Price Live NSE/BSE
+DIP,AONESTEELS,NEW_ANNOUNCEMENT,,2026-12-28 Trading Window,
+DIP,FOODLINK,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-28 Trading Window,FOODLINK F&B HOLD IND L Share Price
+DIP,MONEYVIEW,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-28 Trading Window,"Moneyview Ltd. Share Price Today - Moneyview Ltd. Stock Price Live NSE/BSE | Carlsberg India, OYO, Servotech, Delta Corp, HUDCO, Emami, Moneyview, GAIL Share में क्या "
+DIP,DREDGECORP,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-29 Appointment,Dredging Corporation Appoints Cmde Mohit Goel as Executive Director With 27 Years Experien | Dredging Corporation of India DREDGECORP: New ED Appointment
+DIP,EIEL,NEW_ANNOUNCEMENT,,2026-12-29 Trading Window,
+DIP,WAAREERTL,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-29 Credit Rating,Waaree Renewable Technologies ESG Rating 66.90 Grade B Disclosed
+DIP,TRAVELPLUS,IN_NEWS,,2026-12-29 Analysts/Institutional Investor Meet/Con. Call Updates,TRAVELSTACK TECH LIMITED Share Price - Live NSE: TRAVELPLUS Stock Price & Chart
+DIP,TONBO,NEW_ANNOUNCEMENT,,2026-12-29 Trading Window,
+DIP,GMMPFAUDLR,none,,,
+DIP,BLUECLOUDS,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-28 General Updates,"Blue Cloud Softech Solutions Share Price, Stock Price Today - NSE/BSE Live | Blue Cloud Softech Share Price Gaps Up on Praptham Deal"
+DIP,RATEGAIN,NEW_ANNOUNCEMENT,,2026-12-28 Trading Window,
+DIP,TEGA,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-29 General Updates,Tega Industries Shares Skyrocket 10% as Stock Rebounds from 52-Week Low
+DIP,FINCABLES,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-29 General Updates,Finolex Cables Q2FY27 Results: Net profit jumps 53% to ₹286.4 crore | Finolex Cables FINCABLES GST Demand Order Lucknow 2026
+DIP,VOGL,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-28 Trading Window,"CFOs of Vedanta Oil and Gas, Aluminium Metal resign from their positions | Two CFO resignations in a single day at 2 Vedanta Group companies – Vedanta Aluminium Meta"
+DIP,HIRECT,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-29 Trading Window,"Hirect Ltd Hits Intraday Low Amid Price Pressure, Declines 7.19% | Hirect NSE:HIRECT Trading Window Closed for Q3 FY27"
+DIP,ASIANTILES,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-28 Trading Window,Asian Granito India Ltd Falls to 52-Week Low of Rs 32.2 as Sell-Off Deepens
+DIP,SOUTHBANK,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-28 Trading Window,SOUTHBANK Share Price Today - South Indian Bank on NSE/BSE | Beyond idli and dosa: 6 South Indian dishes you need to try
+DIP,THELEELA,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-29 Trading Window,Leela Palaces (NSE:THELEELA) Trading Window Closure Jan 2027
+DIP,ACI,none,,,
+DIP,METROPOLIS,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-29 Trading Window,Metropolis Healthcare METROPOLIS Trading Window Closure Dec 2026
+DIP,ECLERX,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-29 Trading Window,eClerx Services - Syrma SGS Technology among 6 stocks closing above VWAP | eClerx Services ECLERX Trading Window Closure January 2027
+DIP,SUDEEPPHRM,NEW_ANNOUNCEMENT IN_NEWS,,2026-12-28 Press Release,"Stocks to Watch Today Dec 29: ₹750 Crore in Defence and Infra Orders; Sudeep Pharma, Meesh | Sudeep Pharma subsidiary signs $400 mn battery-grade iron phosphate supply deal with South"
+LOCKED,PASHUPATI,none,,,
+LOCKED,AURUM,NEW_ANNOUNCEMENT,,2026-12-29 Trading Window,

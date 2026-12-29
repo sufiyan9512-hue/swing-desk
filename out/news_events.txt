@@ -1,82 +1,118 @@
-NEWS/EVENTS CHECK 2026-12-29 02:28 IST
+NEWS/EVENTS CHECK 2026-12-29 14:10 IST
 screen data date: 2026-12-18 | candidates: 53
 NSE event calendar FAIL: HTTP Error 403: Forbidden
-NSE event calendar (symbol-wise): OK for 80 symbols
-locked stocks added for announcements: PASHUPATI,AURUM,AGIIL,RATNAVEER,SUNSHINE,COMSYN,MOTISONS,SHALPAINTS,TRAVELPLUS,APOLLOPIPE,AONESTEELS,CRYSTALCP,JKSHAH,WAAREERTL,SOUTHBANK,RATEGAIN,BLUECLOUDS,HIRECT,FINCABLES,VOGL,WAAREEENER,TIRUMALCHM,SAFARI,PATANJALI,MFSL,KRSNAA,SHRIPISTON
-NSE announcements fetched for 80 of 80 symbols
-BSE announcements: 80 symbols checked, 4 naye (NSE me nahi the)
+event calendar (symbol-wise) bhi FAIL: result dates is run me nahi mile
+event calendar check nahi hua: ABCAPITAL,ACE,ACI,AEGISLOG,AEGISVOPAK,AETHER,AGIIL,AKUMS,ALKEM,ANANDRATHI,AONESTEELS,ASIANPAINT,ASIANTILES,ATHERENERG,AURUM,AXISBANK,BIOCON,BLS,BLSPOLY,BLUECLOUDS,BRITANNIA,CENTUM,CHOLAFIN,CYIENTDLM,DABUR,DREDGECORP,ECLERX,EIEL,ENGINERSIN,FINCABLES,FOODLINK,GAIL,GCSL,GLAND,GMMPFAUDLR,GODREJPROP,GRANULES,GRAPHITE,GROWW,HCLTECH,HIRECT,HONASA,HUBTOWN,INDIGO,INDOMIM,INDUSINDBK,JSWSTEEL,KALYANKJIL,LALPATHLAB,MARSONS,MEDANTA,METROPOLIS,MODEFENCE,MONEYVIEW,MOTHERSON,MOTISONS,NATCOPHARM,NAUKRI,OBEROIRLTY,ONEPOINT,PASHUPATI,POWERGRID,RATEGAIN,RATNAVEER,SBIFUNDS,SBILIFE,SHAILY,SHREEJISPG,SOLARA,SOUTHBANK,SUDEEPPHRM,SUNSHINE,TCS,TEGA,TEMPSENS,THELEELA,TONBO,TRAVELPLUS,TRENT,TVSMOTOR,UNIMECH,UNIONBANK,UNITDSPR,UNOMINDA,URBANCO,VOGL,WAAREERTL
+locked stocks added for announcements: PASHUPATI,AURUM,HUBTOWN,MARSONS,AGIIL,RATNAVEER,SUNSHINE,MOTISONS,ONEPOINT,GCSL,CYIENTDLM,BLSPOLY,AONESTEELS,FOODLINK,MONEYVIEW,DREDGECORP,EIEL,WAAREERTL,TRAVELPLUS,TONBO,GMMPFAUDLR,BLUECLOUDS,RATEGAIN,TEGA,FINCABLES,VOGL,HIRECT,ASIANTILES,SOUTHBANK,THELEELA,ACI,METROPOLIS,ECLERX,SUDEEPPHRM
+NSE announcements FAIL: HTTP Error 403: Forbidden
+NSE announcements fetched for 0 of 87 symbols
+BSE announcements: 87 symbols checked, 55 naye (NSE me nahi the)
 RSS ET Markets: OK, 50 items
 RSS Business Standard: OK, 35 items
-RSS Moneycontrol FAIL: HTTP Error 403: Forbidden
-RSS Moneycontrol FAIL: HTTP Error 403: Forbidden
+RSS Moneycontrol: OK, 15 items
+RSS Moneycontrol: OK, 4 items
 RSS Mint: OK, 35 items
-Google News FAIL (COFORGE): HTTP Error 429: Too Many Requests
-Google News: 85 of 86 symbols, 216 headlines
-PDF saar: 0 naye bane, 41 nahi bane, 1 pehle ke reuse (AI key: nahi)
-announcements.json: 34 symbols with announcements in last 3 days
-BLS          BREAKOUT   NEW_ANNOUNCEMENT                   |  | 2026-12-28 Trading Window | 
-ATHERENERG   BREAKOUT   IN_NEWS                            |  |  | Ather Energy: From Volumes to Profits
-URBANCO      BREAKOUT   IN_NEWS                            |  |  | Urban Company: Why Motilal sees 17% upside after a 48% rally in 3 months? | Buy Urban Company; target of Rs 235: Motilal Oswal
-SBIFUNDS     BREAKOUT   IN_NEWS                            |  |  | SBI FUNDS MANAGEMENT LTD Share Price | SBI Funds to manage $200 million social impact fund for Global South’s digital infrastruct
-INDUSINDBK   BREAKOUT   IN_NEWS                            |  |  | IndusInd Bank slips Monday, underperforms competitors | Weekly Recap: IndusInd Bank's stake deal approved and targets ROA above 1.5% by FY30
-GRAPHITE     BREAKOUT   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-28 Trading Window | Graphite India Trading Window Closure Q3 FY27 | Graphite Nanoparticle Anode Market Demand Accelerates Toward 2035 as Fast-Charging Battery
-BIOCON       BREAKOUT   IN_NEWS                            |  |  | Biocon Ltd Sees Significant Open Interest Surge Amid Mixed Market Signals | Zee Business. . Stock Insights
-
-मजबूत सपोर्ट से दौड़ा IIFL Finance, क्या जारी रहेगी तेजी?
-
-INDOMIM      BREAKOUT   NEW_ANNOUNCEMENT                   |  | 2026-12-28 Trading Window | 
-NATCOPHARM   BREAKOUT   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-28 Trading Window | Natco Pharma Ltd. Technical Momentum Shifts Amid Mixed Market Signals
-GRANULES     BREAKOUT   IN_NEWS                            |  |  | TRAD CHI MED (00570.HK)'s Jinye Baidu Granules Approved for Clinical Trial on Pediatric Me | New study reveals how reoviruses hijack host autophagy to dismantle antiviral stress granu
-HONASA       BREAKOUT   IN_NEWS                            |  |  | Honasa Consumer, Marico are Elara Capital's top FMCG picks for 2027; sees 25% earnings gro | Honasa Consumer gets ₹685 target from Elara Capital; analyst sees faster margin growth
-CENTUM       BREAKOUT   IN_NEWS                            |  |  | Centum Electronics Advances from EMS to High-Value Defence Mission Systems | From EMS to Mission-Critical Defence Systems: How Centum Electronics Is Moving Up the Valu
-SHREEJISPG   BREAKOUT   IN_NEWS                            |  |  | Shreeji Shipping Global Ltd (SHREEJISPG) Financials: Income Statement, Balance Sheet and C
-ANANDRATHI   BREAKOUT   IN_NEWS                            |  |  | Anand Rathi Share Price: Price Action, Fundamentals, Sector | Anand Rathi Wealth Ltd Sees Notable Surge in Derivatives Open Interest Amid Market Stabili
-AEGISLOG     BREAKOUT   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-28 General Updates | Aegis Logistics’ 120% dream run faces a cooldown test as LPG windfalls fade | SEBI warns Aegis Logistics over non-disclosure of subsidiary events
-MEDANTA      BREAKOUT   IN_NEWS                            |  |  | Stock Radar: Global Health stock hits fresh record high in December 2026. Will the rally c | 30 International Donors and Foundations Supporting Epidemic Preparedness and Global Health
-AETHER       BREAKOUT   IN_NEWS                            |  |  | Six Stocks To Buy: Exide Industries, ABB India, Aether Industries, FirstCry & More
-TEMPSENS     BREAKOUT   NEW_ANNOUNCEMENT                   |  | 2026-12-28 Trading Window | 
-KALYANKJIL   PREBREAK   IN_NEWS                            |  |  | Kalyan Jewellers, PC Jeweller, Senco Gold: Why Jewellery Stocks Fall Up To 10% In Today's  | Kalyan Jewellers ties up with Nita Mukesh Ambani Cultural Centre to honour India’s artisti
-AEGISVOPAK   PREBREAK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-28 General Updates | Aegis Vopak Terminals receives SEBI advisory for alleged disclosure violations
-TRENT        PULLBACK   IN_NEWS                            |  |  | Has Trent Boult increased his bowling speed? PBKS' new IPL 2027 signing hits near 150kph i | Severn Trent Water to contribute £1.3m to nature charities
-AXISBANK     PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-27 General Updates | Axis Bank shares decline after lender reports cyber security incident | Axis Bank Shares Fall 2% After Cybersecurity Incident; Other Major Banks Also Report Simil
-TCS          PULLBACK   IN_NEWS                            |  |  | TCS and Infosys among 5 stocks with highest dividend yield. Check these income generators | Tata Consultancy Services rallies Monday, underperforms market
-INDIGO       PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-28 Action(s) taken or orders passed | IndiGo NSE:INDIGO GST Demand Order Punjab December 2026
-TVSMOTOR     PULLBACK   IN_NEWS                            |  |  | TVS Motor's Rs 530-Crore STPL Buyout Set To Enter TVS Family Partition Battle | TVS Motor STPL Acquisition: Rs 530 Crore Deal Completed
-HCLTECH      PULLBACK   IN_NEWS                            |  |  | HCL Technologies advances Monday, outperforms competitors
-UNIONBANK    PULLBACK   IN_NEWS                            |  |  | UCO Bank CGM Saroj Ranjan Nayak deputed to Union Bank as CVO | L&T, Union Bank, Zydus Lifesciences: Top stocks to buy; check price targets
-CHOLAFIN     PULLBACK   IN_NEWS                            |  |  | Cholamandalam Investment vs Mahindra Finance Share: NBFC Check | Cholamandalam Investment Allots ₹5,000 Crore QIP Securities
-ASIANPAINT   PULLBACK   IN_NEWS                            |  |  | Asian Paints (India) climbs Monday, underperforms market | TCS, HUL, Asian Paints among India's biggest wealth destroyers of 2021-26
-NAUKRI       PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-29 Updates | Info Edge Shares Fall over 3% After Trump Orders Review of US Job Offshoring and Its Impac | Info Edge shares fall 3% as Trump's offshoring review risks India's $100 billion GCC indus
-GAIL         PULLBACK   IN_NEWS                            |  |  | Rajan Mishra Employment Verified at GAIL India Ltd
-BRITANNIA    PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-28 Registrar & Share Transfer Agent Update | Britannia Industries appoints MUFG Intime India as new RTA
-UNOMINDA     PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-28 Action(s) initiated or orders passed | UNO Minda Shares Jump 4% on Strong Q2 Growth and Automotive Demand | Uno Minda receives ₹1.68 crore tax demand from Haryana authorities
-POWERGRID    PULLBACK   IN_NEWS                            |  |  | Power Grid Corp. of India rallies Monday, outperforms competitors | China Southern Power Grid Energy to Cut Unit Guangxi New Energy's Registered Capital
-UNITDSPR     PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-28 Trading Window | United Spirits NSE:UNITDSPR Trading Window Closure Q3 FY27
-SBILIFE      PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-28 General Updates | SBI Life receives ₹2.36 crore tax demand order for FY23, plans appeal | SBI Life Insurance GST Demand Order Rs 2.36 Crore FY23
-GODREJPROP   PULLBACK   IN_NEWS                            |  |  | Godrej Properties - Negative Breakout: These 6 stocks closed below their 200-DMAs | Bajaj Auto, BHEL to buy; Godrej Properties, GE Vernova T&D India to sell: Analysts' tradin
-ENGINERSIN   PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-28 Trading Window | Nifty stays under pressure as SBI Securities flags Engineers India and Astra Microwave for | Stock of the day : Engineers India Ltd by Target Rs. 358 - Religare Broking Ltd
-DABUR        PULLBACK   IN_NEWS                            |  |  | Zaggle Prepaid signs 3-year agreement with Dabur India to provide Zaggle Zoyer platform | Zaggle Prepaid signs 3-year agreement with Dabur India to provide Zaggle Zoyer platform - 
-ABCAPITAL    PULLBACK   NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-28 Allotment of Securities | Stocks To Watch Today: Shriram Finance, PC Jeweller, Canara Bank, Aditya Birla Capital, TV | Aditya Birla Chairman: The opportunity is clear on the India–U.S. interim trade agreement.
-RATNAVEER    DIP        IN_NEWS                            |  |  | Ratnaveer Precision Engineering Lower Circuit Today
-SUNSHINE     DIP        NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-28 General | SUNSHINE Share Price Today - SUNSHINE PICTURES LIMITED Stock Price Live NSE/BSE | Sunshine Pictures Ltd Extends Losing Streak to Six Sessions, Hits All-Time Low at Rs 299.9
-COMSYN       DIP        NEW_ANNOUNCEMENT                   |  | 2026-12-28 Trading Window | 
-MOTISONS     DIP        IN_NEWS                            |  |  | Motisons Jewellers Share Price near 52-week low, RSI weak | Motisons Jewellers Ltd Extends Losing Streak to 5 Sessions, Touches All-Time Low
-SHALPAINTS   DIP        IN_NEWS                            |  | 2026-12-28 Analysts/Institutional Investor Meet/Con. Call Updates | Shalimar Paints stock hits 10% upper circuit on UAE project update; should you buy or wait | Shalimar Paints shares hit 10% upper circuit as company says Fujairah plant may start by A
-TRAVELPLUS   DIP        IN_NEWS                            |  |  | TRAVELSTACK TECH LIMITED Share Price - Live NSE: TRAVELPLUS Stock Price & Chart | TRAVELSTACK TECH LIMITED (TRAVELPLUS.NS) stock price, news, quote and history
-AONESTEELS   DIP        NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-28 Trading Window | AONESTEELS Share Price News: Price Fall and Fundamentals | Nanobiotix shares post the best performance in the SBF 120, with a one-month decline intac
-CRYSTALCP    DIP        IN_NEWS                            |  | 2026-12-28 Analysts/Institutional Investor Meet/Con. Call Updates | CRYSTAL CROP PROTECTION L Share Price | Crystal Crop Protection Ltd. Share Price Today - Crystal Crop Protection Ltd. Stock Price 
-WAAREERTL    DIP        IN_NEWS                            |  |  | Waaree Renewable Subsidiary Associated Power Structures Receives Transmission Line Package
-SOUTHBANK    DIP        NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-28 Trading Window | South Indian Bank SOUTHBANK ESOS Share Allotment Dec 2026
-RATEGAIN     DIP        NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-28 Trading Window | RateGain Travel Technologies Trading Window Closure Jan 2027
-BLUECLOUDS   DIP        NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-28 General Updates | Blue Cloud Softech seeks shareholder nod for ESOP Plan 2026 and MoA changes | Blue Cloud Softech to buy telecom firm Praptham for $1.22M
-FINCABLES    DIP        NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-28 Trading Window | Finolex Cables FINCABLES Trading Window Closure Q3 FY27
-VOGL         DIP        NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-28 Trading Window | Double exit at Vedanta group: CFOs of Vedanta Oil & Gas and Vedanta Aluminium resign | Vedanta Oil And Gas CFO Arpit Mundra Resigns Effective December 28 2026
-WAAREEENER   DIP        NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-28 Trading Window | Where Could Waaree Energies Share Price be in the Next 5 Years? | India's ₹2.5 lakh crore green energy push: Adani Green, Waaree Energies and other stocks i
-SAFARI       DIP        NEW_ANNOUNCEMENT                   |  | 2026-12-28 Trading Window | 
-PATANJALI    DIP        EVENT_7D IN_NEWS                   | 2027-01-04 Buyback |  | Patanjali Foods Share Price Near Yearly Low With Sector View | Patanjali Foods Faces Mustard Oil Sales Ban At Agra Depot Following Regulatory Notice
-MFSL         DIP        NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-28 Trading Window | Max Financial Services Sees Sharp Open Interest Surge Amid Mixed Market Signals
-KRSNAA       DIP        NEW_ANNOUNCEMENT IN_NEWS           |  | 2026-12-28 Trading Window | Krsnaa Diagnostics: How Company Is Changing the Way It Gets Paid? | Krsnaa Diagnostics KRSNAA Trading Window Closure Q3 FY27
-Symbols with no flags: 21. Top market headlines:
+Google News FAIL (GROWW): HTTP Error 429: Too Many Requests
+Google News: 0 of 93 symbols, 0 headlines
+PDF saar: 34 naye bane, 1 nahi bane, 1 pehle ke reuse (AI key: nahi)
+announcements.json: 42 symbols with announcements in last 3 days
+GROWW        BREAKOUT   EVENT_UNKNOWN                      |  |  | 
+BLS          BREAKOUT   EVENT_UNKNOWN                      |  | 2026-12-28 Closure of Trading Window | 
+ATHERENERG   BREAKOUT   EVENT_UNKNOWN                      |  |  | 
+URBANCO      BREAKOUT   EVENT_UNKNOWN NEW_ANNOUNCEMENT     |  | 2026-12-29 Closure of Trading Window | 
+SBIFUNDS     BREAKOUT   EVENT_UNKNOWN                      |  |  | 
+INDUSINDBK   BREAKOUT   EVENT_UNKNOWN IN_NEWS              |  |  | Buzzing Stocks: Wipro, Reliance, PSP Projects, Bajaj Electricals, Hero MotoCorp, TCP, Mahi
+GRAPHITE     BREAKOUT   EVENT_UNKNOWN                      |  | 2026-12-28 Closure of Trading Window | 
+BIOCON       BREAKOUT   EVENT_UNKNOWN                      |  |  | 
+INDOMIM      BREAKOUT   EVENT_UNKNOWN NEW_ANNOUNCEMENT     |  | 2026-12-28 Closure of Trading Window | 
+NATCOPHARM   BREAKOUT   EVENT_UNKNOWN NEW_ANNOUNCEMENT     |  | 2026-12-28 Closure of Trading Window | 
+GRANULES     BREAKOUT   EVENT_UNKNOWN                      |  |  | 
+HONASA       BREAKOUT   EVENT_UNKNOWN                      |  |  | 
+SHAILY       BREAKOUT   EVENT_UNKNOWN                      |  |  | 
+CENTUM       BREAKOUT   EVENT_UNKNOWN                      |  |  | 
+SHREEJISPG   BREAKOUT   EVENT_UNKNOWN                      |  |  | 
+ANANDRATHI   BREAKOUT   EVENT_UNKNOWN                      |  |  | 
+ALKEM        BREAKOUT   EVENT_UNKNOWN                      |  |  | 
+AEGISLOG     BREAKOUT   EVENT_UNKNOWN NEW_ANNOUNCEMENT     |  | 2026-12-28 General | 
+ACE          BREAKOUT   EVENT_UNKNOWN                      |  |  | 
+MEDANTA      BREAKOUT   EVENT_UNKNOWN                      |  |  | 
+AETHER       BREAKOUT   EVENT_UNKNOWN                      |  |  | 
+TEMPSENS     BREAKOUT   EVENT_UNKNOWN NEW_ANNOUNCEMENT     |  | 2026-12-29 Change in Management | 
+UNIMECH      BREAKOUT   EVENT_UNKNOWN                      |  |  | 
+SOLARA       BREAKOUT   EVENT_UNKNOWN                      |  |  | 
+AKUMS        BREAKOUT   EVENT_UNKNOWN                      |  |  | 
+KALYANKJIL   PREBREAK   EVENT_UNKNOWN                      |  |  | 
+MODEFENCE    PREBREAK   EVENT_UNKNOWN                      |  |  | 
+AEGISVOPAK   PREBREAK   EVENT_UNKNOWN NEW_ANNOUNCEMENT     |  | 2026-12-28 General | 
+TRENT        PULLBACK   EVENT_UNKNOWN                      |  |  | 
+AXISBANK     PULLBACK   EVENT_UNKNOWN NEW_ANNOUNCEMENT IN_NEWS |  | 2026-12-27 General | Axis Bank shares decline after lender reports cyber security incident
+TCS          PULLBACK   EVENT_UNKNOWN IN_NEWS              |  |  | TCS and Infosys among 5 stocks with highest dividend yield. Check these income generators
+INDIGO       PULLBACK   EVENT_UNKNOWN NEW_ANNOUNCEMENT     |  | 2026-12-28 General | 
+TVSMOTOR     PULLBACK   EVENT_UNKNOWN                      |  |  | 
+HCLTECH      PULLBACK   EVENT_UNKNOWN                      |  |  | 
+UNIONBANK    PULLBACK   EVENT_UNKNOWN                      |  |  | 
+CHOLAFIN     PULLBACK   EVENT_UNKNOWN                      |  |  | 
+MOTHERSON    PULLBACK   EVENT_UNKNOWN                      |  |  | 
+ASIANPAINT   PULLBACK   EVENT_UNKNOWN NEW_ANNOUNCEMENT     |  | 2026-12-29 General | 
+NAUKRI       PULLBACK   EVENT_UNKNOWN NEW_ANNOUNCEMENT     |  | 2026-12-29 General | 
+GAIL         PULLBACK   EVENT_UNKNOWN                      |  |  | 
+JSWSTEEL     PULLBACK   EVENT_UNKNOWN NEW_ANNOUNCEMENT     |  | 2026-12-29 Closure of Trading Window | 
+BRITANNIA    PULLBACK   EVENT_UNKNOWN NEW_ANNOUNCEMENT     |  | 2026-12-28 Allotment of Warrants | 
+UNOMINDA     PULLBACK   EVENT_UNKNOWN NEW_ANNOUNCEMENT IN_NEWS |  | 2026-12-28 General | Havells, Uno Minda among three stock trading ideas by Geojit's Anand James
+POWERGRID    PULLBACK   EVENT_UNKNOWN                      |  |  | 
+UNITDSPR     PULLBACK   EVENT_UNKNOWN                      |  | 2026-12-28 Closure of Trading Window | 
+SBILIFE      PULLBACK   EVENT_UNKNOWN NEW_ANNOUNCEMENT     |  | 2026-12-28 General | 
+GODREJPROP   PULLBACK   EVENT_UNKNOWN                      |  |  | 
+OBEROIRLTY   PULLBACK   EVENT_UNKNOWN                      |  |  | 
+ENGINERSIN   PULLBACK   EVENT_UNKNOWN                      |  | 2026-12-28 Closure of Trading Window | 
+DABUR        PULLBACK   EVENT_UNKNOWN                      |  |  | 
+LALPATHLAB   PULLBACK   EVENT_UNKNOWN                      |  |  | 
+ABCAPITAL    PULLBACK   EVENT_UNKNOWN NEW_ANNOUNCEMENT     |  | 2026-12-28 Allotment of Equity Shares | 
+GLAND        PULLBACK   EVENT_UNKNOWN                      |  |  | 
+HUBTOWN      DIP        EVENT_UNKNOWN IN_NEWS              |  | 2026-12-28 General | Hubtown stock tanks 51% in four days, nears 52-week low; here's why
+MARSONS      DIP        EVENT_UNKNOWN                      |  |  | 
+AGIIL        DIP        EVENT_UNKNOWN                      |  |  | 
+RATNAVEER    DIP        EVENT_UNKNOWN                      |  |  | 
+SUNSHINE     DIP        EVENT_UNKNOWN NEW_ANNOUNCEMENT     |  | 2026-12-28 General | 
+MOTISONS     DIP        EVENT_UNKNOWN                      |  |  | 
+ONEPOINT     DIP        EVENT_UNKNOWN                      |  |  | 
+GCSL         DIP        EVENT_UNKNOWN                      |  |  | 
+GCSL         DIP        EVENT_UNKNOWN                      |  |  | 
+CYIENTDLM    DIP        EVENT_UNKNOWN IN_NEWS              |  |  | Cyient DLM share price plunges 35% in 2 days, hits 5-month low; here's why | Cyient DLM shares have crashed over 35% in the past three trading sessions…lets understand
+BLSPOLY      DIP        EVENT_UNKNOWN                      |  |  | 
+AONESTEELS   DIP        EVENT_UNKNOWN NEW_ANNOUNCEMENT     |  | 2026-12-28 Closure of Trading Window | 
+FOODLINK     DIP        EVENT_UNKNOWN                      |  | 2026-12-28 Closure of Trading Window | 
+MONEYVIEW    DIP        EVENT_UNKNOWN                      |  | 2026-12-28 Closure of Trading Window | 
+DREDGECORP   DIP        EVENT_UNKNOWN NEW_ANNOUNCEMENT     |  | 2026-12-29 Change in Management | 
+EIEL         DIP        EVENT_UNKNOWN                      |  | 2026-12-29 Closure of Trading Window | 
+WAAREERTL    DIP        EVENT_UNKNOWN NEW_ANNOUNCEMENT     |  | 2026-12-29 Credit Rating | 
+TRAVELPLUS   DIP        EVENT_UNKNOWN                      |  | 2026-12-29 Earnings Call Transcript | 
+TONBO        DIP        EVENT_UNKNOWN                      |  |  | 
+GMMPFAUDLR   DIP        EVENT_UNKNOWN                      |  |  | 
+BLUECLOUDS   DIP        EVENT_UNKNOWN NEW_ANNOUNCEMENT     |  | 2026-12-28 Outcome without intimation | 
+RATEGAIN     DIP        EVENT_UNKNOWN                      |  | 2026-12-28 Closure of Trading Window | 
+TEGA         DIP        EVENT_UNKNOWN                      |  |  | 
+FINCABLES    DIP        EVENT_UNKNOWN NEW_ANNOUNCEMENT     |  | 2026-12-29 General | 
+VOGL         DIP        EVENT_UNKNOWN NEW_ANNOUNCEMENT     |  | 2026-12-28 Resignation of Chief Financial Officer (CFO) | 
+HIRECT       DIP        EVENT_UNKNOWN                      |  | 2026-12-29 Closure of Trading Window | 
+ASIANTILES   DIP        EVENT_UNKNOWN                      |  | 2026-12-28 Closure of Trading Window | 
+SOUTHBANK    DIP        EVENT_UNKNOWN NEW_ANNOUNCEMENT     |  | 2026-12-28 Allotment of ESOP / ESPS | 
+THELEELA     DIP        EVENT_UNKNOWN                      |  | 2026-12-29 Closure of Trading Window | 
+ACI          DIP        EVENT_UNKNOWN                      |  |  | 
+METROPOLIS   DIP        EVENT_UNKNOWN                      |  |  | 
+ECLERX       DIP        EVENT_UNKNOWN                      |  | 2026-12-29 Closure of Trading Window | 
+SUDEEPPHRM   DIP        EVENT_UNKNOWN NEW_ANNOUNCEMENT     |  | 2026-12-28 Press Release / Media Release | 
+PASHUPATI    LOCKED     EVENT_UNKNOWN                      |  |  | 
+AURUM        LOCKED     EVENT_UNKNOWN                      |  |  | 
+Symbols with no flags: 0. Top market headlines:
+  [ET Markets] Motilal Oswal spots the next big winners for 2027! 10 stocks across 4 themes to buy
+  [ET Markets] NSE, Jio Platforms among 50 stocks to see lock-in expiries in January. Do you own any?
+  [ET Markets] Olectra Greentech among 4 stocks showing RSI Trending Up. Do you own any?
+  [ET Markets] Dr. Reddy's Laboratories among 3 stocks showing White Marubozu Pattern. Do you own any?
+  [ET Markets] Top 10 microcap stocks turn multibaggers with gains of up to 400% in 2026! How many do you have?
+  [ET Markets] Syrma SGS Technology among 6 stocks closing above VWAP
+  [ET Markets] Positive Breakout: These 4 stocks closed above their 200-DMAs
+  [ET Markets] Stock Market Live Updates: Sensex drops over 550 pts, Nifty below 25,200; PSU bank stocks drop
   [ET Markets] Contra funds: Smart contrarian bet or value trap? 6 things to know
   [ET Markets] Fine Organic Industries among 4 stocks hitting 52-week highs; stock rallies up to 33% in a month
   [ET Markets] GMDC among 4 stocks showing RSI Trending Up. Own any?
@@ -84,12 +120,4 @@ Symbols with no flags: 21. Top market headlines:
   [ET Markets] Bosch among 4 stocks close crossing below VWAP. Do you own any?
   [ET Markets] Negative Breakout: These 6 stocks closed below their 200-DMAs
   [ET Markets] D-Street's decade-long winning run at risk as AI hedge fades
-  [ET Markets] Stock Market Highlights: Sensex settles 340 pts higher post CAS, Nifty above 25,350; Adani Ports, DRL rise 2% 
-  [ET Markets] Four blind spots for investors in Indian stocks in 2027
-  [ET Markets] After a forgettable 2026 for Nifty, 10 ways investors could make money in 2027
-  [ET Markets] Flat market, wild year: The lesson 2026 offers for 2027
-  [ET Markets] 4 penny stocks plunge up to 71% in six months. Do you own any?
-  [ET Markets] Multibaggers of 2026: 7 largecap stocks rally up to 286% in 1 year despite overall market weakness
-  [ET Markets] Adani Beats Tata &amp; Reliance in 2026: What Went Right?
-  [ET Markets] Cheers to the new year! 3 alcohol stocks to buy before welcoming 2027
 Note: flags come from public feeds and can be incomplete. Verify before acting. Not financial advice.

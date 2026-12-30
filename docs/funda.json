@@ -860,7 +860,7 @@
    "sector": "Technology"
   },
   "ATHERENERG": {
-   "at": "2026-12-23",
+   "at": "2026-12-30",
    "de": 0.22,
    "de_src": "yahoo",
    "eps": -6.12,
@@ -2004,11 +2004,11 @@
    "sector": "Industrials"
   },
   "CROMPTON": {
-   "at": "2026-12-29",
+   "at": "2026-12-30",
    "de": 0.06,
    "de_src": "yahoo",
    "eg": 66.7,
-   "eps": -2.81,
+   "eps": -2.72,
    "err": [
     "pledge"
    ],
@@ -3608,13 +3608,13 @@
    "sector": "Consumer Defensive"
   },
   "HIRECT": {
-   "at": "2026-12-23",
+   "at": "2026-12-30",
    "de": 0.66,
    "de_src": "yahoo",
    "eg": -4.6,
    "eps": 9.91,
    "industry": "Electrical Equipment & Parts",
-   "pe": 64.66,
+   "pe": 56.3,
    "pledge": 8.92,
    "pledge_date": "2026-09-30",
    "prom": 42.59,
@@ -4406,16 +4406,16 @@
    "sector": "Industrials"
   },
   "JYOTISTRUC": {
-   "at": "2026-12-29",
+   "at": "2026-12-30",
    "de": 5.02,
    "de_src": "yahoo",
    "eg": 58.3,
-   "eps": 0.58,
+   "eps": 0.59,
    "err": [
     "pledge"
    ],
    "industry": "Specialty Industrial Machinery",
-   "pe": 15.22,
+   "pe": 14.78,
    "pledge": null,
    "pledge_date": "2026-09-30",
    "prom": 0.0,
@@ -5408,7 +5408,7 @@
    "qv": 3
   },
   "MODEFENCE": {
-   "at": "2026-12-29",
+   "at": "2026-12-30",
    "err": [
     "shp",
     "de"
@@ -6877,7 +6877,7 @@
    "sector": "Industrials"
   },
   "SBIFUNDS": {
-   "at": "2026-12-29",
+   "at": "2026-12-30",
    "err": [
     "de"
    ],
@@ -6889,7 +6889,7 @@
    "qv": 3
   },
   "SBILIFE": {
-   "at": "2026-12-29",
+   "at": "2026-12-30",
    "err": [
     "de"
    ],
@@ -8488,13 +8488,13 @@
    "sector": "Technology"
   },
   "WAAREERTL": {
-   "at": "2026-12-23",
+   "at": "2026-12-30",
    "de": 0.86,
    "de_src": "yahoo",
    "eg": -36.5,
    "eps": 44.6,
    "industry": "Engineering & Construction",
-   "pe": 14.22,
+   "pe": 12.66,
    "pledge": null,
    "pledge_note": "NSE par pledge record nahi",
    "prom": 74.3,
@@ -8718,13 +8718,13 @@
  "log": [
   "candidates: 82",
   "warmup fail: HTTP Error 403: Forbidden",
-  "status: {\"shp\": \"22/23\", \"pledge\": \"21/23\", \"de\": \"20/23\", \"cached\": 59}"
+  "status: {\"shp\": \"7/8\", \"pledge\": \"6/8\", \"de\": \"5/8\", \"cached\": 74}"
  ],
  "status": {
-  "cached": 59,
-  "de": "20/23",
-  "pledge": "21/23",
-  "shp": "22/23"
+  "cached": 74,
+  "de": "5/8",
+  "pledge": "6/8",
+  "shp": "7/8"
  },
- "updated": "2026-12-29 20:59 UTC"
+ "updated": "2026-12-30 22:46 UTC"
 }

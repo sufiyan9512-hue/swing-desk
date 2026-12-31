@@ -1,57 +1,57 @@
-GAP CHECK 2026-12-30 16:49 IST (screen data date from screen_latest.csv)
+GAP CHECK 2026-12-31 17:08 IST (screen data date from screen_latest.csv)
 screen data date: 2026-12-18 | candidates: 53
 setup      symbol         status          trigger      open     gap%     ltp      vwap  note
-PREBREAK   AEGISVOPAK     TRIGGERED        318.77    318.05     1.82  315.95     316.3  below VWAP
-BREAKOUT   AKUMS          TRIGGERED        948.95     960.0     2.39   900.0     910.6  below VWAP
-PULLBACK   GLAND          TRIGGERED       3376.37    3341.9    -0.23  3360.0   3380.91  below VWAP
-BREAKOUT   MEDANTA        TRIGGERED       1621.62    1613.0     1.05  1605.3   1610.55  below VWAP
-BREAKOUT   TEMPSENS       TRIGGERED         598.8    598.55     1.15   580.0    589.51  below VWAP
-PULLBACK   TRENT          TRIGGERED       3289.59    3275.0     2.48  3309.5   3314.87  below VWAP
-PULLBACK   TVSMOTOR       TRIGGERED       4354.65    4308.0    -0.97  4349.0    4379.1  below VWAP
-PULLBACK   UNOMINDA       TRIGGERED       1419.52    1410.0      2.4  1400.2   1414.52  below VWAP
-BREAKOUT   HONASA         WAIT             581.88     565.0    -1.28  573.15    574.05  1.52% below trigger; below VWAP
-PREBREAK   KALYANKJIL     WAIT             734.73     730.0     0.58   715.0    717.62  2.76% below trigger; below VWAP
-BREAKOUT   BIOCON         RUNAWAY          436.84     431.6    -0.78   448.4    439.72  LTP >1.5% above trigger
-BREAKOUT   GROWW          RUNAWAY          247.25     246.8     0.28  253.88    247.82  LTP >1.5% above trigger
-PULLBACK   POWERGRID      RUNAWAY          269.32     267.0     0.23   273.7    272.85  LTP >1.5% above trigger
-PULLBACK   ABCAPITAL      SKIP_STOP_HIT    412.56    404.25    -1.25   395.1     398.0  price at/below stop; below VWAP
-BREAKOUT   ACE            SKIP_GAPDOWN    1408.41    1330.0    -3.69  1313.3   1331.16  gap down; below VWAP
-BREAKOUT   AEGISLOG       SKIP_GAPUP      1479.98    1565.6      6.6  1614.0    1602.8  opened >1.5% above trigger
-BREAKOUT   AETHER         SKIP_GAPUP      2039.04    2100.0     4.19  2118.2   2161.17  opened >1.5% above trigger; below VWAP
-BREAKOUT   ALKEM          SKIP_GAPDOWN    5446.94    5299.5    -1.72  5242.0   5248.95  gap down; below VWAP
-BREAKOUT   ANANDRATHI     SKIP_GAPDOWN    2586.48    2484.9    -2.17  2465.0   2508.12  gap down; below VWAP
-PULLBACK   ASIANPAINT     SKIP_GAPDOWN    2566.36    2449.1    -3.45  2419.9   2422.66  gap down; below VWAP
-BREAKOUT   ATHERENERG     SKIP_GAPDOWN    2255.95    2160.0    -1.82  2100.0   2112.81  gap down; below VWAP
-PULLBACK   AXISBANK       SKIP_STOP_HIT   1437.44    1399.0    -0.46  1395.8   1404.58  price at/below stop; below VWAP
-BREAKOUT   BLS            SKIP_GAPDOWN     295.31     274.8    -5.31   273.0    281.08  gap down; below VWAP
-PULLBACK   BRITANNIA      SKIP_GAPDOWN     4903.1    4710.0    -3.84  4519.9   4552.81  gap down; below VWAP
-BREAKOUT   CENTUM         SKIP_GAPDOWN    5294.39    5151.7    -2.14  5089.0   5120.15  gap down; below VWAP
-PULLBACK   CHOLAFIN       SKIP_STOP_HIT   1771.37    1739.6    -1.19  1712.0   1726.45  price at/below stop; below VWAP
-PULLBACK   DABUR          SKIP_GAPDOWN     396.85     375.7    -4.66   365.0    366.49  gap down; below VWAP
-PULLBACK   ENGINERSIN     SKIP_GAPUP       311.61     341.0    12.39   339.0    334.39  opened >1.5% above trigger
-PULLBACK   GAIL           SKIP_GAPDOWN     189.78    179.15    -5.48  178.88    180.26  gap down; below VWAP
-PULLBACK   GODREJPROP     SKIP_GAPDOWN    1869.87    1744.0    -5.46  1761.7   1758.71  gap down
-BREAKOUT   GRANULES       SKIP_GAPDOWN      904.9     856.3    -1.81   803.0     815.5  gap down; below VWAP
-BREAKOUT   GRAPHITE       SKIP_GAPDOWN     873.87     771.0   -11.21   765.0    765.53  gap down; below VWAP
-PULLBACK   HCLTECH        SKIP_GAPDOWN    1451.35    1404.1     -2.9  1397.0   1401.38  gap down; below VWAP
-PULLBACK   INDIGO         SKIP_GAPDOWN    5611.11    5380.5    -3.61  5363.0   5371.44  gap down; below VWAP
-BREAKOUT   INDOMIM        SKIP_GAPDOWN    1640.54    1528.0    -5.06  1510.0   1505.27  gap down
-BREAKOUT   INDUSINDBK     SKIP_GAPDOWN    1016.47    989.25    -2.58  1020.0   1014.41  gap down
-PULLBACK   JSWSTEEL       SKIP_STOP_HIT   1326.73    1312.0    -1.01  1286.8   1297.77  price at/below stop; below VWAP
-PULLBACK   LALPATHLAB     SKIP_GAPDOWN    2025.72    1942.4    -2.19  1972.0   1956.75  gap down
-PREBREAK   MODEFENCE      SKIP_GAPDOWN     109.74    103.87    -3.19   104.1    104.09  gap down
-PULLBACK   MOTHERSON      SKIP_STOP_HIT    169.87     167.0      0.5  165.24     165.9  price at/below stop; below VWAP
-BREAKOUT   NATCOPHARM     SKIP_GAPDOWN     901.85     862.5    -2.17  852.55    855.11  gap down; below VWAP
-PULLBACK   NAUKRI         SKIP_GAPDOWN    1266.37    1136.0    -8.42  1136.6   1140.85  gap down; below VWAP
-PULLBACK   OBEROIRLTY     SKIP_GAPDOWN    1862.06    1701.5    -7.54  1689.8   1712.31  gap down; below VWAP
-BREAKOUT   SBIFUNDS       SKIP_GAPDOWN     558.56     498.7    -9.15  493.85    496.86  gap down; below VWAP
-PULLBACK   SBILIFE        SKIP_GAPDOWN    1826.12    1723.9    -4.74  1732.0   1740.29  gap down; below VWAP
-BREAKOUT   SHAILY         SKIP_GAPUP      3863.16    3923.9     3.27  3815.0   3826.51  opened >1.5% above trigger; below VWAP
-BREAKOUT   SHREEJISPG     SKIP_GAPDOWN     969.32    756.25   -21.08  722.05    732.58  gap down; below VWAP
-BREAKOUT   SOLARA         API_BUSY          800.8                                       no candles yet API: HTTP 403 Access denied because of exceeding access rate
-PULLBACK   TCS            SKIP_GAPDOWN    2542.54    2483.1    -2.24  2435.0   2449.77  gap down; below VWAP
-BREAKOUT   UNIMECH        SKIP_GAPDOWN    2056.05    1920.0    -4.33  1937.5   1952.26  gap down; below VWAP
-PULLBACK   UNIONBANK      SKIP_GAPDOWN     206.71     195.5    -5.33  198.46    198.73  gap down; below VWAP
-PULLBACK   UNITDSPR       SKIP_GAPDOWN    1445.44    1315.0    -8.36  1309.5   1325.49  gap down; below VWAP
-BREAKOUT   URBANCO        SKIP_GAPDOWN     207.91    201.31     -2.4   200.0     201.3  gap down; below VWAP
+PULLBACK   GLAND          TRIGGERED       3376.37    3374.3     0.74  3362.9   3359.08  
+BREAKOUT   GROWW          TRIGGERED        247.25    248.38     0.92   249.0    246.63  
+BREAKOUT   HONASA         TRIGGERED        581.88     576.0     0.65   581.0    573.23  
+BREAKOUT   INDUSINDBK     TRIGGERED       1016.47    1001.0    -1.42  1008.3   1004.95  
+PULLBACK   POWERGRID      TRIGGERED        269.32     270.0     1.35   272.9    272.23  
+PULLBACK   UNOMINDA       TRIGGERED       1419.52    1401.9     1.81  1420.0   1411.67  
+PREBREAK   AEGISVOPAK     WAIT             318.77     317.0     1.49  311.95    310.81  2.19% below trigger
+PREBREAK   KALYANKJIL     WAIT             734.73     715.6    -1.41  694.75    689.07  5.75% below trigger
+PULLBACK   LALPATHLAB     WAIT            2025.72    1964.6    -1.07  1982.0   1964.56  2.21% below trigger
+BREAKOUT   MEDANTA        WAIT            1621.62    1597.0     0.05  1598.0   1602.14  1.48% below trigger; below VWAP
+BREAKOUT   SHAILY         WAIT            3863.16    3840.0     1.07  3772.5   3737.66  2.40% below trigger
+PULLBACK   TVSMOTOR       WAIT            4354.65    4328.0    -0.51  4328.1   4312.63  0.61% below trigger
+PULLBACK   TRENT          RUNAWAY         3289.59    3322.2     3.95  3378.0   3352.82  LTP >1.5% above trigger
+PULLBACK   ABCAPITAL      SKIP_GAPDOWN     412.56    397.45    -2.91   408.2    404.39  gap down
+BREAKOUT   ACE            SKIP_GAPDOWN    1408.41    1308.7    -5.23  1361.0   1330.19  gap down
+BREAKOUT   AEGISLOG       SKIP_GAPUP      1479.98    1616.2    10.05  1660.0   1640.21  opened >1.5% above trigger
+BREAKOUT   AETHER         SKIP_GAPUP      2039.04    2119.7     5.16  2108.0   2097.87  opened >1.5% above trigger
+BREAKOUT   AKUMS          SKIP_GAPDOWN     948.95     900.0    -4.01  901.05    900.53  gap down
+BREAKOUT   ALKEM          SKIP_GAPDOWN    5446.94    5242.0    -2.79  5304.5   5269.17  gap down
+BREAKOUT   ANANDRATHI     SKIP_GAPDOWN    2586.48    2481.0    -2.32  2490.0    2477.7  gap down
+PULLBACK   ASIANPAINT     SKIP_GAPDOWN    2566.36    2420.0     -4.6  2451.1   2459.13  gap down; below VWAP
+BREAKOUT   ATHERENERG     SKIP_GAPDOWN    2255.95    2120.0    -3.64  2097.7   2072.56  gap down
+PULLBACK   AXISBANK       SKIP_STOP_HIT   1437.44    1399.9    -0.39  1401.7   1402.56  price at/below stop; below VWAP
+BREAKOUT   BIOCON         SKIP_GAPUP       436.84     444.1     2.09   431.1     429.8  opened >1.5% above trigger
+BREAKOUT   BLS            SKIP_GAPDOWN     295.31    273.24    -5.84   278.0    276.52  gap down
+PULLBACK   BRITANNIA      SKIP_GAPDOWN     4903.1    4575.0     -6.6  4594.4   4590.92  gap down
+BREAKOUT   CENTUM         SKIP_GAPDOWN    5294.39    5150.0    -2.17  5079.9   5055.91  gap down
+PULLBACK   CHOLAFIN       SKIP_GAPDOWN    1771.37    1699.0     -3.5  1732.0   1729.35  gap down
+PULLBACK   DABUR          SKIP_GAPDOWN     396.85    366.25    -7.05  376.95    373.52  gap down
+PULLBACK   ENGINERSIN     SKIP_GAPUP       311.61     335.2    10.48   340.4    339.16  opened >1.5% above trigger
+PULLBACK   GAIL           SKIP_GAPDOWN     189.78    179.01    -5.55  182.26    181.07  gap down
+PULLBACK   GODREJPROP     SKIP_GAPDOWN    1869.87    1764.9    -4.33  1767.9   1755.39  gap down
+BREAKOUT   GRANULES       SKIP_GAPDOWN      904.9     807.0    -7.46   812.0    811.34  gap down
+BREAKOUT   GRAPHITE       SKIP_GAPDOWN     873.87     767.0   -11.67  771.25    768.75  gap down
+PULLBACK   HCLTECH        SKIP_GAPDOWN    1451.35    1404.6    -2.87  1434.5   1429.01  gap down
+PULLBACK   INDIGO         SKIP_GAPDOWN    5611.11    5345.0    -4.25  5385.0   5377.72  gap down
+BREAKOUT   INDOMIM        SKIP_GAPDOWN    1640.54    1515.5    -5.83  1508.7   1486.41  gap down
+PULLBACK   JSWSTEEL       SKIP_GAPDOWN    1326.73    1297.5    -2.11  1307.1   1306.74  gap down
+PREBREAK   MODEFENCE      SKIP_GAPDOWN     109.74     103.4    -3.63   105.5    104.26  gap down
+PULLBACK   MOTHERSON      SKIP_STOP_HIT    169.87    165.24    -0.56  164.46    163.81  price at/below stop
+BREAKOUT   NATCOPHARM     SKIP_GAPDOWN     901.85     847.4    -3.88   870.4     864.7  gap down
+PULLBACK   NAUKRI         SKIP_GAPDOWN    1266.37    1133.0    -8.66  1150.0   1136.89  gap down
+PULLBACK   OBEROIRLTY     SKIP_GAPDOWN    1862.06    1701.0    -7.57  1727.8   1712.83  gap down
+BREAKOUT   SBIFUNDS       SKIP_GAPDOWN     558.56     490.0   -10.73  499.05     495.1  gap down
+PULLBACK   SBILIFE        SKIP_GAPDOWN    1826.12    1725.2    -4.67  1725.0   1723.45  gap down
+BREAKOUT   SHREEJISPG     SKIP_GAPDOWN     969.32    685.95   -28.42  685.95    685.95  gap down; below VWAP
+BREAKOUT   SOLARA         SKIP_GAPDOWN      800.8     720.0    -9.61   735.9    723.23  gap down
+PULLBACK   TCS            SKIP_GAPDOWN    2542.54    2470.0    -2.76  2518.9   2514.36  gap down
+BREAKOUT   TEMPSENS       SKIP_GAPDOWN      598.8     580.0    -1.99   581.5    578.28  gap down
+BREAKOUT   UNIMECH        SKIP_GAPDOWN    2056.05    1952.1    -2.73  1937.0   1923.55  gap down
+PULLBACK   UNIONBANK      SKIP_GAPDOWN     206.71     198.3    -3.97  197.15    196.87  gap down
+PULLBACK   UNITDSPR       SKIP_GAPDOWN    1445.44    1318.7     -8.1  1340.0   1340.52  gap down; below VWAP
+BREAKOUT   URBANCO        SKIP_GAPDOWN     207.91    200.91    -2.59   203.7    201.33  gap down
 Status guide: TRIGGERED = price crossed trigger and is within 1.5%; WAIT = not yet; SKIP_* / RUNAWAY = do not enter. Not financial advice.
